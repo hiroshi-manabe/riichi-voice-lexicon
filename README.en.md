@@ -2,9 +2,11 @@
 
 A Japanese pronunciation database for in-game speech in riichi mahjong. It covers player voices and announcements the game can play during a match or at its results screen. Each entry has one provisional preferred reading and can include abbreviations, formal readings, or alternative pronunciations and pitch patterns. [日本語版](README.md)
 
+The companion browser game is [Tsukikage Mahjong](https://github.com/hiroshi-manabe/tsukikage-mahjong).
+
 ## Coverage
 
-The lexicon covers player calls, standard yaku and yakuman, selected optional yaku, abortive and exhaustive draws, score tiers such as mangan, round announcements from East 1 through North 4, honba, dora counts, tile names, gameplay warnings and common announcements. Commentary-only and glossary terms are outside scope. A player claiming a discard for a kan says カン, so 大明槓 is excluded as a separate clip, as are 暗槓 and 加槓. The dataset also omits point-total calls and slang such as *sen, nisen* and *zanku*, as well as player names, arbitrary conversation and game-specific character dialogue. Open-ended counters have finite generated ranges.
+The lexicon covers player calls, standard yaku and yakuman, selected optional yaku, abortive and exhaustive draws, score tiers such as mangan, round announcements from East 1 through North 4, honba, dora counts, tile names, gameplay warnings and common announcements. Commentary-only and glossary terms are outside scope. A player claiming a discard for a kan says カン, so 大明槓 is excluded as a separate clip, as are 暗槓 and 加槓. The dataset also omits point-total calls and slang such as *sen, nisen* and *zanku*, as well as player names, arbitrary conversation and game-specific character dialogue. Honba has individually edited readings for 1 through 8. Other counters have finite generated ranges.
 
 | Entry | Preferred | Kana reading | Pronunciation with downstep |
 | --- | --- | --- | --- |

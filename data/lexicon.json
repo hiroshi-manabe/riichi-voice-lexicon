@@ -242,7 +242,7 @@
           "preferred": true,
           "reading": "てんぱい",
           "pronunciation": "テンパイ",
-          "accented_kana": "テンパイ",
+          "accented_kana": "テꜜンパイ",
           "ipa": "/teɴpai/",
           "pitch_status": "provisional",
           "phrases": [
@@ -254,9 +254,9 @@
                 "パ",
                 "イ"
               ],
-              "accent": 0,
-              "downstep_kana": "テンパイ",
-              "pitch": "LHHH",
+              "accent": 1,
+              "downstep_kana": "テꜜンパイ",
+              "pitch": "HLLL",
               "ipa": "teɴpai"
             }
           ]
@@ -298,29 +298,6 @@
               "ipa": "noːteɴ"
             }
           ]
-        },
-        {
-          "preferred": false,
-          "reading": "のうてん",
-          "pronunciation": "ノウテン",
-          "accented_kana": "ノウテン",
-          "ipa": "/noɯteɴ/",
-          "pitch_status": "provisional",
-          "phrases": [
-            {
-              "kana": "ノウテン",
-              "morae": [
-                "ノ",
-                "ウ",
-                "テ",
-                "ン"
-              ],
-              "accent": 0,
-              "downstep_kana": "ノウテン",
-              "pitch": "LHHH",
-              "ipa": "noɯteɴ"
-            }
-          ]
         }
       ]
     },
@@ -337,35 +314,9 @@
         {
           "preferred": true,
           "reading": "きゅうしゅきゅうはい",
-          "pronunciation": "キューシュキューハイ",
-          "accented_kana": "キューシュキュꜜーハイ",
-          "ipa": "/kjɯːɕɯkjɯːhai/",
-          "pitch_status": "provisional",
-          "phrases": [
-            {
-              "kana": "キューシュキューハイ",
-              "morae": [
-                "キュ",
-                "ー",
-                "シュ",
-                "キュ",
-                "ー",
-                "ハ",
-                "イ"
-              ],
-              "accent": 4,
-              "downstep_kana": "キューシュキュꜜーハイ",
-              "pitch": "LHHHLLL",
-              "ipa": "kjɯːɕɯkjɯːhai"
-            }
-          ]
-        },
-        {
-          "preferred": false,
-          "reading": "きゅうしゅ",
-          "pronunciation": "キューシュ",
-          "accented_kana": "キュꜜーシュ",
-          "ipa": "/kjɯːɕɯ/",
+          "pronunciation": "キューシュ キューハイ",
+          "accented_kana": "キュꜜーシュ キューハイ",
+          "ipa": "/kjɯːɕɯ kjɯːhai/",
           "pitch_status": "provisional",
           "phrases": [
             {
@@ -379,23 +330,45 @@
               "downstep_kana": "キュꜜーシュ",
               "pitch": "HLL",
               "ipa": "kjɯːɕɯ"
+            },
+            {
+              "kana": "キューハイ",
+              "morae": [
+                "キュ",
+                "ー",
+                "ハ",
+                "イ"
+              ],
+              "accent": 0,
+              "downstep_kana": "キューハイ",
+              "pitch": "LHHH",
+              "ipa": "kjɯːhai"
             }
           ]
         },
         {
           "preferred": false,
           "reading": "きゅうしゅきゅうとうはい",
-          "pronunciation": "キューシュキュートーハイ",
-          "accented_kana": "キューシュキュꜜートーハイ",
-          "ipa": "/kjɯːɕɯkjɯːtoːhai/",
+          "pronunciation": "キューシュ キュートーハイ",
+          "accented_kana": "キュꜜーシュ キュートーꜜハイ",
+          "ipa": "/kjɯːɕɯ kjɯːtoːhai/",
           "pitch_status": "provisional",
           "phrases": [
             {
-              "kana": "キューシュキュートーハイ",
+              "kana": "キューシュ",
               "morae": [
                 "キュ",
                 "ー",
-                "シュ",
+                "シュ"
+              ],
+              "accent": 1,
+              "downstep_kana": "キュꜜーシュ",
+              "pitch": "HLL",
+              "ipa": "kjɯːɕɯ"
+            },
+            {
+              "kana": "キュートーハイ",
+              "morae": [
                 "キュ",
                 "ー",
                 "ト",
@@ -404,9 +377,88 @@
                 "イ"
               ],
               "accent": 4,
-              "downstep_kana": "キューシュキュꜜートーハイ",
-              "pitch": "LHHHLLLLL",
-              "ipa": "kjɯːɕɯkjɯːtoːhai"
+              "downstep_kana": "キュートーꜜハイ",
+              "pitch": "LHHHLL",
+              "ipa": "kjɯːtoːhai"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pass",
+      "label": "見送り",
+      "category": "call",
+      "aliases": [],
+      "reading_references": [
+        "npm",
+        "saikouisen"
+      ],
+      "variants": [
+        {
+          "preferred": true,
+          "reading": "ぱす",
+          "pronunciation": "パス",
+          "accented_kana": "パꜜス",
+          "ipa": "/pasɯ/",
+          "pitch_status": "provisional",
+          "phrases": [
+            {
+              "kana": "パス",
+              "morae": [
+                "パ",
+                "ス"
+              ],
+              "accent": 1,
+              "downstep_kana": "パꜜス",
+              "pitch": "HL",
+              "ipa": "pasɯ"
+            }
+          ]
+        },
+        {
+          "preferred": false,
+          "reading": "すきっぷ",
+          "pronunciation": "スキップ",
+          "accented_kana": "スキꜜップ",
+          "ipa": "/sɯkippɯ/",
+          "pitch_status": "provisional",
+          "phrases": [
+            {
+              "kana": "スキップ",
+              "morae": [
+                "ス",
+                "キ",
+                "ッ",
+                "プ"
+              ],
+              "accent": 2,
+              "downstep_kana": "スキꜜップ",
+              "pitch": "LHLL",
+              "ipa": "sɯkippɯ"
+            }
+          ]
+        },
+        {
+          "preferred": false,
+          "reading": "みおくり",
+          "pronunciation": "ミオクリ",
+          "accented_kana": "ミオクリ",
+          "ipa": "/miokɯɾi/",
+          "pitch_status": "provisional",
+          "phrases": [
+            {
+              "kana": "ミオクリ",
+              "morae": [
+                "ミ",
+                "オ",
+                "ク",
+                "リ"
+              ],
+              "accent": 0,
+              "downstep_kana": "ミオクリ",
+              "pitch": "LHHH",
+              "ipa": "miokɯɾi"
             }
           ]
         }
@@ -468,7 +520,7 @@
           "preferred": false,
           "reading": "ぺーぬき",
           "pronunciation": "ペーヌキ",
-          "accented_kana": "ペーꜜヌキ",
+          "accented_kana": "ペーヌꜜキ",
           "ipa": "/peːnɯki/",
           "pitch_status": "provisional",
           "phrases": [
@@ -480,9 +532,9 @@
                 "ヌ",
                 "キ"
               ],
-              "accent": 2,
-              "downstep_kana": "ペーꜜヌキ",
-              "pitch": "LHLL",
+              "accent": 3,
+              "downstep_kana": "ペーヌꜜキ",
+              "pitch": "LHHL",
               "ipa": "peːnɯki"
             }
           ]
@@ -491,7 +543,7 @@
           "preferred": false,
           "reading": "きたぬき",
           "pronunciation": "キタヌキ",
-          "accented_kana": "キタꜜヌキ",
+          "accented_kana": "キタヌꜜキ",
           "ipa": "/kitanɯki/",
           "pitch_status": "provisional",
           "phrases": [
@@ -503,9 +555,9 @@
                 "ヌ",
                 "キ"
               ],
-              "accent": 2,
-              "downstep_kana": "キタꜜヌキ",
-              "pitch": "LHLL",
+              "accent": 3,
+              "downstep_kana": "キタヌꜜキ",
+              "pitch": "LHHL",
               "ipa": "kitanɯki"
             }
           ]
@@ -514,7 +566,7 @@
           "preferred": false,
           "reading": "ぬき",
           "pronunciation": "ヌキ",
-          "accented_kana": "ヌキ",
+          "accented_kana": "ヌꜜキ",
           "ipa": "/nɯki/",
           "pitch_status": "provisional",
           "phrases": [
@@ -524,9 +576,9 @@
                 "ヌ",
                 "キ"
               ],
-              "accent": 0,
-              "downstep_kana": "ヌキ",
-              "pitch": "LH",
+              "accent": 1,
+              "downstep_kana": "ヌꜜキ",
+              "pitch": "HL",
               "ipa": "nɯki"
             }
           ]
@@ -568,7 +620,7 @@
           "preferred": false,
           "reading": "はなぬき",
           "pronunciation": "ハナヌキ",
-          "accented_kana": "ハナꜜヌキ",
+          "accented_kana": "ハナヌꜜキ",
           "ipa": "/hananɯki/",
           "pitch_status": "provisional",
           "phrases": [
@@ -580,9 +632,9 @@
                 "ヌ",
                 "キ"
               ],
-              "accent": 2,
-              "downstep_kana": "ハナꜜヌキ",
-              "pitch": "LHLL",
+              "accent": 3,
+              "downstep_kana": "ハナヌꜜキ",
+              "pitch": "LHHL",
               "ipa": "hananɯki"
             }
           ]
@@ -708,7 +760,7 @@
           "preferred": false,
           "reading": "だぶりー",
           "pronunciation": "ダブリー",
-          "accented_kana": "ダꜜブリー",
+          "accented_kana": "ダブꜜリー",
           "ipa": "/dabɯɾiː/",
           "pitch_status": "provisional",
           "phrases": [
@@ -720,35 +772,10 @@
                 "リ",
                 "ー"
               ],
-              "accent": 1,
-              "downstep_kana": "ダꜜブリー",
-              "pitch": "HLLL",
+              "accent": 2,
+              "downstep_kana": "ダブꜜリー",
+              "pitch": "LHLL",
               "ipa": "dabɯɾiː"
-            }
-          ]
-        },
-        {
-          "preferred": false,
-          "reading": "だぶるりーち",
-          "pronunciation": "ダブルリーチ",
-          "accented_kana": "ダꜜブルリーチ",
-          "ipa": "/dabɯɾɯɾiːtɕi/",
-          "pitch_status": "provisional",
-          "phrases": [
-            {
-              "kana": "ダブルリーチ",
-              "morae": [
-                "ダ",
-                "ブ",
-                "ル",
-                "リ",
-                "ー",
-                "チ"
-              ],
-              "accent": 1,
-              "downstep_kana": "ダꜜブルリーチ",
-              "pitch": "HLLLLL",
-              "ipa": "dabɯɾɯɾiːtɕi"
             }
           ]
         }
@@ -809,6 +836,27 @@
       "variants": [
         {
           "preferred": true,
+          "reading": "つも",
+          "pronunciation": "ツモ",
+          "accented_kana": "ツꜜモ",
+          "ipa": "/tsɯmo/",
+          "pitch_status": "provisional",
+          "phrases": [
+            {
+              "kana": "ツモ",
+              "morae": [
+                "ツ",
+                "モ"
+              ],
+              "accent": 1,
+              "downstep_kana": "ツꜜモ",
+              "pitch": "HL",
+              "ipa": "tsɯmo"
+            }
+          ]
+        },
+        {
+          "preferred": false,
           "reading": "めんぜんつも",
           "pronunciation": "メンゼンツモ",
           "accented_kana": "メンゼンツꜜモ",
@@ -835,77 +883,74 @@
         {
           "preferred": false,
           "reading": "めんぜんちんつもほう",
-          "pronunciation": "メンゼンチンツモホー",
-          "accented_kana": "メンゼンチンツモꜜホー",
-          "ipa": "/meɴzeɴtɕiɴtsɯmohoː/",
+          "pronunciation": "メンゼンチン ツモホー",
+          "accented_kana": "メンゼꜜンチン ツモホー",
+          "ipa": "/meɴzeɴtɕiɴ tsɯmohoː/",
           "pitch_status": "provisional",
           "phrases": [
             {
-              "kana": "メンゼンチンツモホー",
+              "kana": "メンゼンチン",
               "morae": [
                 "メ",
                 "ン",
                 "ゼ",
                 "ン",
                 "チ",
-                "ン",
+                "ン"
+              ],
+              "accent": 3,
+              "downstep_kana": "メンゼꜜンチン",
+              "pitch": "LHHLLL",
+              "ipa": "meɴzeɴtɕiɴ"
+            },
+            {
+              "kana": "ツモホー",
+              "morae": [
                 "ツ",
                 "モ",
                 "ホ",
                 "ー"
               ],
-              "accent": 8,
-              "downstep_kana": "メンゼンチンツモꜜホー",
-              "pitch": "LHHHHHHHLL",
-              "ipa": "meɴzeɴtɕiɴtsɯmohoː"
+              "accent": 0,
+              "downstep_kana": "ツモホー",
+              "pitch": "LHHH",
+              "ipa": "tsɯmohoː"
             }
           ]
         },
         {
           "preferred": false,
           "reading": "めんぜんつもほう",
-          "pronunciation": "メンゼンツモホー",
-          "accented_kana": "メンゼンツモホꜜー",
-          "ipa": "/meɴzeɴtsɯmohoː/",
+          "pronunciation": "メンゼン ツモホー",
+          "accented_kana": "メンゼン ツモꜜホー",
+          "ipa": "/meɴzeɴ tsɯmohoː/",
           "pitch_status": "provisional",
           "phrases": [
             {
-              "kana": "メンゼンツモホー",
+              "kana": "メンゼン",
               "morae": [
                 "メ",
                 "ン",
                 "ゼ",
-                "ン",
+                "ン"
+              ],
+              "accent": 0,
+              "downstep_kana": "メンゼン",
+              "pitch": "LHHH",
+              "ipa": "meɴzeɴ"
+            },
+            {
+              "kana": "ツモホー",
+              "morae": [
                 "ツ",
                 "モ",
                 "ホ",
                 "ー"
               ],
-              "accent": 7,
-              "downstep_kana": "メンゼンツモホꜜー",
-              "pitch": "LHHHHHHL",
-              "ipa": "meɴzeɴtsɯmohoː"
-            }
-          ]
-        },
-        {
-          "preferred": false,
-          "reading": "つも",
-          "pronunciation": "ツモ",
-          "accented_kana": "ツꜜモ",
-          "ipa": "/tsɯmo/",
-          "pitch_status": "provisional",
-          "phrases": [
-            {
-              "kana": "ツモ",
-              "morae": [
-                "ツ",
-                "モ"
-              ],
-              "accent": 1,
-              "downstep_kana": "ツꜜモ",
-              "pitch": "HL",
-              "ipa": "tsɯmo"
+              "accent": 2,
+              "downstep_kana": "ツモꜜホー",
+              "pitch": "LHLL",
+              "ipa": "tsɯmohoː"
             }
           ]
         }
@@ -925,28 +970,6 @@
       "variants": [
         {
           "preferred": true,
-          "reading": "ぴんふ",
-          "pronunciation": "ピンフ",
-          "accented_kana": "ピꜜンフ",
-          "ipa": "/piɴɸɯ/",
-          "pitch_status": "provisional",
-          "phrases": [
-            {
-              "kana": "ピンフ",
-              "morae": [
-                "ピ",
-                "ン",
-                "フ"
-              ],
-              "accent": 1,
-              "downstep_kana": "ピꜜンフ",
-              "pitch": "HLL",
-              "ipa": "piɴɸɯ"
-            }
-          ]
-        },
-        {
-          "preferred": false,
           "reading": "ぴんふ",
           "pronunciation": "ピンフ",
           "accented_kana": "ピンフ",
@@ -1011,7 +1034,7 @@
           "preferred": false,
           "reading": "たんやおちゅー",
           "pronunciation": "タンヤオチュー",
-          "accented_kana": "タンヤオチュꜜー",
+          "accented_kana": "タンヤꜜオチュー",
           "ipa": "/taɴjaotɕɯː/",
           "pitch_status": "provisional",
           "phrases": [
@@ -1025,35 +1048,10 @@
                 "チュ",
                 "ー"
               ],
-              "accent": 5,
-              "downstep_kana": "タンヤオチュꜜー",
-              "pitch": "LHHHHL",
+              "accent": 3,
+              "downstep_kana": "タンヤꜜオチュー",
+              "pitch": "LHHLLL",
               "ipa": "taɴjaotɕɯː"
-            }
-          ]
-        },
-        {
-          "preferred": false,
-          "reading": "たんやおちゅう",
-          "pronunciation": "タンヤオチュウ",
-          "accented_kana": "タンヤオチュꜜウ",
-          "ipa": "/taɴjaotɕɯɯ/",
-          "pitch_status": "provisional",
-          "phrases": [
-            {
-              "kana": "タンヤオチュウ",
-              "morae": [
-                "タ",
-                "ン",
-                "ヤ",
-                "オ",
-                "チュ",
-                "ウ"
-              ],
-              "accent": 5,
-              "downstep_kana": "タンヤオチュꜜウ",
-              "pitch": "LHHHHL",
-              "ipa": "taɴjaotɕɯɯ"
             }
           ]
         }
@@ -1092,31 +1090,6 @@
               "accent": 3,
               "downstep_kana": "イーペꜜーコー",
               "pitch": "LHHLLL",
-              "ipa": "iːpeːkoː"
-            }
-          ]
-        },
-        {
-          "preferred": false,
-          "reading": "いーぺーこー",
-          "pronunciation": "イーペーコー",
-          "accented_kana": "イーペーコー",
-          "ipa": "/iːpeːkoː/",
-          "pitch_status": "provisional",
-          "phrases": [
-            {
-              "kana": "イーペーコー",
-              "morae": [
-                "イ",
-                "ー",
-                "ペ",
-                "ー",
-                "コ",
-                "ー"
-              ],
-              "accent": 0,
-              "downstep_kana": "イーペーコー",
-              "pitch": "LHHHHH",
               "ipa": "iːpeːkoː"
             }
           ]
@@ -1166,7 +1139,7 @@
           "preferred": false,
           "reading": "りんしゃん",
           "pronunciation": "リンシャン",
-          "accented_kana": "リꜜンシャン",
+          "accented_kana": "リンシャン",
           "ipa": "/ɾiɴɕaɴ/",
           "pitch_status": "provisional",
           "phrases": [
@@ -1178,9 +1151,9 @@
                 "シャ",
                 "ン"
               ],
-              "accent": 1,
-              "downstep_kana": "リꜜンシャン",
-              "pitch": "HLLL",
+              "accent": 0,
+              "downstep_kana": "リンシャン",
+              "pitch": "LHHH",
               "ipa": "ɾiɴɕaɴ"
             }
           ]
@@ -1218,29 +1191,6 @@
               "accent": 0,
               "downstep_kana": "チャンカン",
               "pitch": "LHHH",
-              "ipa": "tɕaɴkaɴ"
-            }
-          ]
-        },
-        {
-          "preferred": false,
-          "reading": "ちゃんかん",
-          "pronunciation": "チャンカン",
-          "accented_kana": "チャꜜンカン",
-          "ipa": "/tɕaɴkaɴ/",
-          "pitch_status": "provisional",
-          "phrases": [
-            {
-              "kana": "チャンカン",
-              "morae": [
-                "チャ",
-                "ン",
-                "カ",
-                "ン"
-              ],
-              "accent": 1,
-              "downstep_kana": "チャꜜンカン",
-              "pitch": "HLLL",
               "ipa": "tɕaɴkaɴ"
             }
           ]
@@ -1469,7 +1419,7 @@
           "preferred": false,
           "reading": "ふぁんぱい",
           "pronunciation": "ファンパイ",
-          "accented_kana": "ファンパイ",
+          "accented_kana": "ファꜜンパイ",
           "ipa": "/ɸaɴpai/",
           "pitch_status": "provisional",
           "phrases": [
@@ -1481,9 +1431,9 @@
                 "パ",
                 "イ"
               ],
-              "accent": 0,
-              "downstep_kana": "ファンパイ",
-              "pitch": "LHHH",
+              "accent": 1,
+              "downstep_kana": "ファꜜンパイ",
+              "pitch": "HLLL",
               "ipa": "ɸaɴpai"
             }
           ]
@@ -1492,7 +1442,7 @@
           "preferred": false,
           "reading": "はんぱい",
           "pronunciation": "ハンパイ",
-          "accented_kana": "ハンパイ",
+          "accented_kana": "ハꜜンパイ",
           "ipa": "/haɴpai/",
           "pitch_status": "provisional",
           "phrases": [
@@ -1504,9 +1454,9 @@
                 "パ",
                 "イ"
               ],
-              "accent": 0,
-              "downstep_kana": "ハンパイ",
-              "pitch": "LHHH",
+              "accent": 1,
+              "downstep_kana": "ハꜜンパイ",
+              "pitch": "HLLL",
               "ipa": "haɴpai"
             }
           ]
@@ -1793,60 +1743,6 @@
               "ipa": "doːdʑɯɴ"
             }
           ]
-        },
-        {
-          "preferred": false,
-          "reading": "さんしょくどうじゅん",
-          "pronunciation": "サンショクドージュン",
-          "accented_kana": "サンショクドꜜージュン",
-          "ipa": "/saɴɕokɯdoːdʑɯɴ/",
-          "pitch_status": "provisional",
-          "phrases": [
-            {
-              "kana": "サンショクドージュン",
-              "morae": [
-                "サ",
-                "ン",
-                "ショ",
-                "ク",
-                "ド",
-                "ー",
-                "ジュ",
-                "ン"
-              ],
-              "accent": 5,
-              "downstep_kana": "サンショクドꜜージュン",
-              "pitch": "LHHHHLLL",
-              "ipa": "saɴɕokɯdoːdʑɯɴ"
-            }
-          ]
-        },
-        {
-          "preferred": false,
-          "reading": "さんそーとんしゅん",
-          "pronunciation": "サンソートンシュン",
-          "accented_kana": "サンソートꜜンシュン",
-          "ipa": "/saɴsoːtoɴɕɯɴ/",
-          "pitch_status": "provisional",
-          "phrases": [
-            {
-              "kana": "サンソートンシュン",
-              "morae": [
-                "サ",
-                "ン",
-                "ソ",
-                "ー",
-                "ト",
-                "ン",
-                "シュ",
-                "ン"
-              ],
-              "accent": 5,
-              "downstep_kana": "サンソートꜜンシュン",
-              "pitch": "LHHHHLLL",
-              "ipa": "saɴsoːtoɴɕɯɴ"
-            }
-          ]
         }
       ]
     },
@@ -1865,35 +1761,8 @@
         {
           "preferred": true,
           "reading": "さんしょくどうこう",
-          "pronunciation": "サンショクドーコー",
-          "accented_kana": "サンショクドꜜーコー",
-          "ipa": "/saɴɕokɯdoːkoː/",
-          "pitch_status": "provisional",
-          "phrases": [
-            {
-              "kana": "サンショクドーコー",
-              "morae": [
-                "サ",
-                "ン",
-                "ショ",
-                "ク",
-                "ド",
-                "ー",
-                "コ",
-                "ー"
-              ],
-              "accent": 5,
-              "downstep_kana": "サンショクドꜜーコー",
-              "pitch": "LHHHHLLL",
-              "ipa": "saɴɕokɯdoːkoː"
-            }
-          ]
-        },
-        {
-          "preferred": false,
-          "reading": "さんしょくどうこう",
           "pronunciation": "サンショク ドーコー",
-          "accented_kana": "サꜜンショク ドꜜーコー",
+          "accented_kana": "サꜜンショク ドーコー",
           "ipa": "/saɴɕokɯ doːkoː/",
           "pitch_status": "provisional",
           "phrases": [
@@ -1918,62 +1787,71 @@
                 "コ",
                 "ー"
               ],
-              "accent": 1,
-              "downstep_kana": "ドꜜーコー",
-              "pitch": "HLLL",
+              "accent": 0,
+              "downstep_kana": "ドーコー",
+              "pitch": "LHHH",
               "ipa": "doːkoː"
             }
           ]
         },
         {
           "preferred": false,
-          "reading": "さんそーとんこー",
-          "pronunciation": "サンソートンコー",
-          "accented_kana": "サンソートꜜンコー",
-          "ipa": "/saɴsoːtoɴkoː/",
+          "reading": "さんしょくどーぽん",
+          "pronunciation": "サンショク ドーポン",
+          "accented_kana": "サꜜンショク ドーポン",
+          "ipa": "/saɴɕokɯ doːpoɴ/",
           "pitch_status": "provisional",
           "phrases": [
             {
-              "kana": "サンソートンコー",
+              "kana": "サンショク",
               "morae": [
                 "サ",
                 "ン",
-                "ソ",
-                "ー",
-                "ト",
-                "ン",
-                "コ",
-                "ー"
+                "ショ",
+                "ク"
               ],
-              "accent": 5,
-              "downstep_kana": "サンソートꜜンコー",
-              "pitch": "LHHHHLLL",
-              "ipa": "saɴsoːtoɴkoː"
+              "accent": 1,
+              "downstep_kana": "サꜜンショク",
+              "pitch": "HLLL",
+              "ipa": "saɴɕokɯ"
+            },
+            {
+              "kana": "ドーポン",
+              "morae": [
+                "ド",
+                "ー",
+                "ポ",
+                "ン"
+              ],
+              "accent": 0,
+              "downstep_kana": "ドーポン",
+              "pitch": "LHHH",
+              "ipa": "doːpoɴ"
             }
           ]
         },
         {
           "preferred": false,
-          "reading": "さんどうこう",
-          "pronunciation": "サンドーコー",
-          "accented_kana": "サンドꜜーコー",
-          "ipa": "/saɴdoːkoː/",
+          "reading": "さんどーぽん",
+          "pronunciation": "サンドーポン",
+          "accented_kana": "サンドꜜーポン",
+          "ipa": "/saɴdoːpoɴ/",
           "pitch_status": "provisional",
           "phrases": [
             {
-              "kana": "サンドーコー",
+              "kana": "サンドーポン",
               "morae": [
                 "サ",
                 "ン",
                 "ド",
                 "ー",
-                "コ",
-                "ー"
+                "ポ",
+                "ン"
               ],
               "accent": 3,
-              "downstep_kana": "サンドꜜーコー",
+              "downstep_kana": "サンドꜜーポン",
               "pitch": "LHHLLL",
-              "ipa": "saɴdoːkoː"
+              "ipa": "saɴdoːpoɴ"
             }
           ]
         }
@@ -1993,6 +1871,41 @@
       "variants": [
         {
           "preferred": true,
+          "reading": "いっきつうかん",
+          "pronunciation": "イッキ ツーカン",
+          "accented_kana": "イꜜッキ ツーカン",
+          "ipa": "/ikki tsɯːkaɴ/",
+          "pitch_status": "provisional",
+          "phrases": [
+            {
+              "kana": "イッキ",
+              "morae": [
+                "イ",
+                "ッ",
+                "キ"
+              ],
+              "accent": 1,
+              "downstep_kana": "イꜜッキ",
+              "pitch": "HLL",
+              "ipa": "ikki"
+            },
+            {
+              "kana": "ツーカン",
+              "morae": [
+                "ツ",
+                "ー",
+                "カ",
+                "ン"
+              ],
+              "accent": 0,
+              "downstep_kana": "ツーカン",
+              "pitch": "LHHH",
+              "ipa": "tsɯːkaɴ"
+            }
+          ]
+        },
+        {
+          "preferred": false,
           "reading": "いっつー",
           "pronunciation": "イッツー",
           "accented_kana": "イッツー",
@@ -2011,32 +1924,6 @@
               "downstep_kana": "イッツー",
               "pitch": "LHHH",
               "ipa": "ittsɯː"
-            }
-          ]
-        },
-        {
-          "preferred": false,
-          "reading": "いっきつうかん",
-          "pronunciation": "イッキツーカン",
-          "accented_kana": "イッキツꜜーカン",
-          "ipa": "/ikkitsɯːkaɴ/",
-          "pitch_status": "provisional",
-          "phrases": [
-            {
-              "kana": "イッキツーカン",
-              "morae": [
-                "イ",
-                "ッ",
-                "キ",
-                "ツ",
-                "ー",
-                "カ",
-                "ン"
-              ],
-              "accent": 4,
-              "downstep_kana": "イッキツꜜーカン",
-              "pitch": "LHHHLLL",
-              "ipa": "ikkitsɯːkaɴ"
             }
           ]
         }
@@ -2109,7 +1996,7 @@
           "preferred": false,
           "reading": "ほんちゃんたいやおちゅー",
           "pronunciation": "ホンチャンタイヤオチュー",
-          "accented_kana": "ホンチャンタイꜜヤオチュー",
+          "accented_kana": "ホンチャンタイヤꜜオチュー",
           "ipa": "/hoɴtɕaɴtaijaotɕɯː/",
           "pitch_status": "provisional",
           "phrases": [
@@ -2127,9 +2014,9 @@
                 "チュ",
                 "ー"
               ],
-              "accent": 6,
-              "downstep_kana": "ホンチャンタイꜜヤオチュー",
-              "pitch": "LHHHHHLLLL",
+              "accent": 7,
+              "downstep_kana": "ホンチャンタイヤꜜオチュー",
+              "pitch": "LHHHHHHLLL",
               "ipa": "hoɴtɕaɴtaijaotɕɯː"
             }
           ]
@@ -2138,7 +2025,7 @@
           "preferred": false,
           "reading": "ちゃんたいやおちゅー",
           "pronunciation": "チャンタイヤオチュー",
-          "accented_kana": "チャンタꜜイヤオチュー",
+          "accented_kana": "チャンタイヤꜜオチュー",
           "ipa": "/tɕaɴtaijaotɕɯː/",
           "pitch_status": "provisional",
           "phrases": [
@@ -2154,9 +2041,9 @@
                 "チュ",
                 "ー"
               ],
-              "accent": 3,
-              "downstep_kana": "チャンタꜜイヤオチュー",
-              "pitch": "LHHLLLLL",
+              "accent": 5,
+              "downstep_kana": "チャンタイヤꜜオチュー",
+              "pitch": "LHHHHLLL",
               "ipa": "tɕaɴtaijaotɕɯː"
             }
           ]
@@ -2206,7 +2093,7 @@
           "preferred": false,
           "reading": "ちーとい",
           "pronunciation": "チートイ",
-          "accented_kana": "チートꜜイ",
+          "accented_kana": "チートイ",
           "ipa": "/tɕiːtoi/",
           "pitch_status": "provisional",
           "phrases": [
@@ -2218,34 +2105,10 @@
                 "ト",
                 "イ"
               ],
-              "accent": 3,
-              "downstep_kana": "チートꜜイ",
-              "pitch": "LHHL",
-              "ipa": "tɕiːtoi"
-            }
-          ]
-        },
-        {
-          "preferred": false,
-          "reading": "ちーといつ",
-          "pronunciation": "チートイツ",
-          "accented_kana": "チートイツ",
-          "ipa": "/tɕiːtoitsɯ/",
-          "pitch_status": "provisional",
-          "phrases": [
-            {
-              "kana": "チートイツ",
-              "morae": [
-                "チ",
-                "ー",
-                "ト",
-                "イ",
-                "ツ"
-              ],
               "accent": 0,
-              "downstep_kana": "チートイツ",
-              "pitch": "LHHHH",
-              "ipa": "tɕiːtoitsɯ"
+              "downstep_kana": "チートイ",
+              "pitch": "LHHH",
+              "ipa": "tɕiːtoi"
             }
           ]
         }
@@ -2270,7 +2133,7 @@
           "preferred": true,
           "reading": "といとい",
           "pronunciation": "トイトイ",
-          "accented_kana": "トꜜイトイ",
+          "accented_kana": "トイトイ",
           "ipa": "/toitoi/",
           "pitch_status": "provisional",
           "phrases": [
@@ -2282,9 +2145,9 @@
                 "ト",
                 "イ"
               ],
-              "accent": 1,
-              "downstep_kana": "トꜜイトイ",
-              "pitch": "HLLL",
+              "accent": 0,
+              "downstep_kana": "トイトイ",
+              "pitch": "LHHH",
               "ipa": "toitoi"
             }
           ]
@@ -2310,31 +2173,6 @@
               "accent": 3,
               "downstep_kana": "トイトꜜイホー",
               "pitch": "LHHLLL",
-              "ipa": "toitoihoː"
-            }
-          ]
-        },
-        {
-          "preferred": false,
-          "reading": "といといほう",
-          "pronunciation": "トイトイホー",
-          "accented_kana": "トイトイホꜜー",
-          "ipa": "/toitoihoː/",
-          "pitch_status": "provisional",
-          "phrases": [
-            {
-              "kana": "トイトイホー",
-              "morae": [
-                "ト",
-                "イ",
-                "ト",
-                "イ",
-                "ホ",
-                "ー"
-              ],
-              "accent": 5,
-              "downstep_kana": "トイトイホꜜー",
-              "pitch": "LHHHHL",
               "ipa": "toitoihoː"
             }
           ]
@@ -2677,7 +2515,7 @@
           "preferred": false,
           "reading": "じゅんちゃんたいやおちゅー",
           "pronunciation": "ジュンチャンタイヤオチュー",
-          "accented_kana": "ジュンチャンタꜜイヤオチュー",
+          "accented_kana": "ジュンチャンタイヤꜜオチュー",
           "ipa": "/dʑɯɴtɕaɴtaijaotɕɯː/",
           "pitch_status": "provisional",
           "phrases": [
@@ -2695,9 +2533,9 @@
                 "チュ",
                 "ー"
               ],
-              "accent": 5,
-              "downstep_kana": "ジュンチャンタꜜイヤオチュー",
-              "pitch": "LHHHHLLLLL",
+              "accent": 7,
+              "downstep_kana": "ジュンチャンタイヤꜜオチュー",
+              "pitch": "LHHHHHHLLL",
               "ipa": "dʑɯɴtɕaɴtaijaotɕɯː"
             }
           ]
@@ -2737,31 +2575,6 @@
               "accent": 3,
               "downstep_kana": "リャンペꜜーコー",
               "pitch": "LHHLLL",
-              "ipa": "ɾjaɴpeːkoː"
-            }
-          ]
-        },
-        {
-          "preferred": false,
-          "reading": "りゃんぺーこー",
-          "pronunciation": "リャンペーコー",
-          "accented_kana": "リャンペーコー",
-          "ipa": "/ɾjaɴpeːkoː/",
-          "pitch_status": "provisional",
-          "phrases": [
-            {
-              "kana": "リャンペーコー",
-              "morae": [
-                "リャ",
-                "ン",
-                "ペ",
-                "ー",
-                "コ",
-                "ー"
-              ],
-              "accent": 0,
-              "downstep_kana": "リャンペーコー",
-              "pitch": "LHHHHH",
               "ipa": "ɾjaɴpeːkoː"
             }
           ]
@@ -2848,7 +2661,7 @@
           "preferred": true,
           "reading": "てんほう",
           "pronunciation": "テンホー",
-          "accented_kana": "テンホー",
+          "accented_kana": "テꜜンホー",
           "ipa": "/teɴhoː/",
           "pitch_status": "provisional",
           "phrases": [
@@ -2860,9 +2673,9 @@
                 "ホ",
                 "ー"
               ],
-              "accent": 0,
-              "downstep_kana": "テンホー",
-              "pitch": "LHHH",
+              "accent": 1,
+              "downstep_kana": "テꜜンホー",
+              "pitch": "HLLL",
               "ipa": "teɴhoː"
             }
           ]
@@ -2980,7 +2793,7 @@
           "preferred": true,
           "reading": "こくしむそうじゅうさんめんまち",
           "pronunciation": "コクシムソー ジューサンメンマチ",
-          "accented_kana": "コクシムꜜソー ジューサンメンマꜜチ",
+          "accented_kana": "コクシムꜜソー ジューサンメンマチ",
           "ipa": "/kokɯɕimɯsoː dʑɯːsaɴmeɴmatɕi/",
           "pitch_status": "provisional",
           "phrases": [
@@ -3011,19 +2824,19 @@
                 "マ",
                 "チ"
               ],
-              "accent": 7,
-              "downstep_kana": "ジューサンメンマꜜチ",
-              "pitch": "LHHHHHHL",
+              "accent": 0,
+              "downstep_kana": "ジューサンメンマチ",
+              "pitch": "LHHHHHHH",
               "ipa": "dʑɯːsaɴmeɴmatɕi"
             }
           ]
         },
         {
           "preferred": false,
-          "reading": "こくしじゅうさんめん",
-          "pronunciation": "コクシ ジューサンメン",
-          "accented_kana": "コꜜクシ ジューサンメꜜン",
-          "ipa": "/kokɯɕi dʑɯːsaɴmeɴ/",
+          "reading": "こくしじゅうさんめんまち",
+          "pronunciation": "コクシ ジューサンメンマチ",
+          "accented_kana": "コꜜクシ ジューサンメンマチ",
+          "ipa": "/kokɯɕi dʑɯːsaɴmeɴmatɕi/",
           "pitch_status": "provisional",
           "phrases": [
             {
@@ -3039,59 +2852,21 @@
               "ipa": "kokɯɕi"
             },
             {
-              "kana": "ジューサンメン",
+              "kana": "ジューサンメンマチ",
               "morae": [
                 "ジュ",
                 "ー",
                 "サ",
                 "ン",
                 "メ",
-                "ン"
-              ],
-              "accent": 5,
-              "downstep_kana": "ジューサンメꜜン",
-              "pitch": "LHHHHL",
-              "ipa": "dʑɯːsaɴmeɴ"
-            }
-          ]
-        },
-        {
-          "preferred": false,
-          "reading": "こくしむそうじゅうさんめん",
-          "pronunciation": "コクシムソー ジューサンメン",
-          "accented_kana": "コクシムꜜソー ジューサンメꜜン",
-          "ipa": "/kokɯɕimɯsoː dʑɯːsaɴmeɴ/",
-          "pitch_status": "provisional",
-          "phrases": [
-            {
-              "kana": "コクシムソー",
-              "morae": [
-                "コ",
-                "ク",
-                "シ",
-                "ム",
-                "ソ",
-                "ー"
-              ],
-              "accent": 4,
-              "downstep_kana": "コクシムꜜソー",
-              "pitch": "LHHHLL",
-              "ipa": "kokɯɕimɯsoː"
-            },
-            {
-              "kana": "ジューサンメン",
-              "morae": [
-                "ジュ",
-                "ー",
-                "サ",
                 "ン",
-                "メ",
-                "ン"
+                "マ",
+                "チ"
               ],
-              "accent": 5,
-              "downstep_kana": "ジューサンメꜜン",
-              "pitch": "LHHHHL",
-              "ipa": "dʑɯːsaɴmeɴ"
+              "accent": 0,
+              "downstep_kana": "ジューサンメンマチ",
+              "pitch": "LHHHHHHH",
+              "ipa": "dʑɯːsaɴmeɴmatɕi"
             }
           ]
         }
@@ -3174,7 +2949,7 @@
           "preferred": true,
           "reading": "すーあんこうたんき",
           "pronunciation": "スーアンコー タンキ",
-          "accented_kana": "スーアꜜンコー タꜜンキ",
+          "accented_kana": "スーアンコー タꜜンキ",
           "ipa": "/sɯːaɴkoː taɴki/",
           "pitch_status": "provisional",
           "phrases": [
@@ -3188,9 +2963,9 @@
                 "コ",
                 "ー"
               ],
-              "accent": 3,
-              "downstep_kana": "スーアꜜンコー",
-              "pitch": "LHHLLL",
+              "accent": 0,
+              "downstep_kana": "スーアンコー",
+              "pitch": "LHHHHH",
               "ipa": "sɯːaɴkoː"
             },
             {
@@ -3209,27 +2984,37 @@
         },
         {
           "preferred": false,
-          "reading": "すーあんたんき",
-          "pronunciation": "スーアンタンキ",
-          "accented_kana": "スーアンタꜜンキ",
-          "ipa": "/sɯːaɴtaɴki/",
+          "reading": "すーあんこたんき",
+          "pronunciation": "スーアンコ タンキ",
+          "accented_kana": "スーアンコ タꜜンキ",
+          "ipa": "/sɯːaɴko taɴki/",
           "pitch_status": "provisional",
           "phrases": [
             {
-              "kana": "スーアンタンキ",
+              "kana": "スーアンコ",
               "morae": [
                 "ス",
                 "ー",
                 "ア",
                 "ン",
+                "コ"
+              ],
+              "accent": 0,
+              "downstep_kana": "スーアンコ",
+              "pitch": "LHHHH",
+              "ipa": "sɯːaɴko"
+            },
+            {
+              "kana": "タンキ",
+              "morae": [
                 "タ",
                 "ン",
                 "キ"
               ],
-              "accent": 5,
-              "downstep_kana": "スーアンタꜜンキ",
-              "pitch": "LHHHHLL",
-              "ipa": "sɯːaɴtaɴki"
+              "accent": 1,
+              "downstep_kana": "タꜜンキ",
+              "pitch": "HLL",
+              "ipa": "taɴki"
             }
           ]
         }
@@ -3308,31 +3093,6 @@
               "ipa": "daisɯːɕiː"
             }
           ]
-        },
-        {
-          "preferred": false,
-          "reading": "だいすーしー",
-          "pronunciation": "ダイスーシー",
-          "accented_kana": "ダイスーシꜜー",
-          "ipa": "/daisɯːɕiː/",
-          "pitch_status": "provisional",
-          "phrases": [
-            {
-              "kana": "ダイスーシー",
-              "morae": [
-                "ダ",
-                "イ",
-                "ス",
-                "ー",
-                "シ",
-                "ー"
-              ],
-              "accent": 5,
-              "downstep_kana": "ダイスーシꜜー",
-              "pitch": "LHHHHL",
-              "ipa": "daisɯːɕiː"
-            }
-          ]
         }
       ]
     },
@@ -3368,31 +3128,6 @@
               "accent": 3,
               "downstep_kana": "ショースꜜーシー",
               "pitch": "LHHLLL",
-              "ipa": "ɕoːsɯːɕiː"
-            }
-          ]
-        },
-        {
-          "preferred": false,
-          "reading": "しょうすーしー",
-          "pronunciation": "ショースーシー",
-          "accented_kana": "ショースーシꜜー",
-          "ipa": "/ɕoːsɯːɕiː/",
-          "pitch_status": "provisional",
-          "phrases": [
-            {
-              "kana": "ショースーシー",
-              "morae": [
-                "ショ",
-                "ー",
-                "ス",
-                "ー",
-                "シ",
-                "ー"
-              ],
-              "accent": 5,
-              "downstep_kana": "ショースーシꜜー",
-              "pitch": "LHHHHL",
               "ipa": "ɕoːsɯːɕiː"
             }
           ]
@@ -3432,30 +3167,6 @@
               "downstep_kana": "ツーイꜜーソー",
               "pitch": "LHHLLL",
               "ipa": "tsɯːiːsoː"
-            }
-          ]
-        },
-        {
-          "preferred": false,
-          "reading": "じいっしょく",
-          "pronunciation": "ジイッショク",
-          "accented_kana": "ジイッꜜショク",
-          "ipa": "/dʑiiɕɕokɯ/",
-          "pitch_status": "provisional",
-          "phrases": [
-            {
-              "kana": "ジイッショク",
-              "morae": [
-                "ジ",
-                "イ",
-                "ッ",
-                "ショ",
-                "ク"
-              ],
-              "accent": 3,
-              "downstep_kana": "ジイッꜜショク",
-              "pitch": "LHHLL",
-              "ipa": "dʑiiɕɕokɯ"
             }
           ]
         }
@@ -3499,34 +3210,9 @@
         },
         {
           "preferred": false,
-          "reading": "りゅういっしょく",
-          "pronunciation": "リューイッショク",
-          "accented_kana": "リューイꜜッショク",
-          "ipa": "/ɾjɯːiɕɕokɯ/",
-          "pitch_status": "provisional",
-          "phrases": [
-            {
-              "kana": "リューイッショク",
-              "morae": [
-                "リュ",
-                "ー",
-                "イ",
-                "ッ",
-                "ショ",
-                "ク"
-              ],
-              "accent": 3,
-              "downstep_kana": "リューイꜜッショク",
-              "pitch": "LHHLLL",
-              "ipa": "ɾjɯːiɕɕokɯ"
-            }
-          ]
-        },
-        {
-          "preferred": false,
           "reading": "おーるぐりーん",
           "pronunciation": "オールグリーン",
-          "accented_kana": "オールグꜜリーン",
+          "accented_kana": "オールグリꜜーン",
           "ipa": "/oːɾɯɡɯɾiːɴ/",
           "pitch_status": "provisional",
           "phrases": [
@@ -3541,9 +3227,9 @@
                 "ー",
                 "ン"
               ],
-              "accent": 4,
-              "downstep_kana": "オールグꜜリーン",
-              "pitch": "LHHHLLL",
+              "accent": 5,
+              "downstep_kana": "オールグリꜜーン",
+              "pitch": "LHHHHLL",
               "ipa": "oːɾɯɡɯɾiːɴ"
             }
           ]
@@ -3693,7 +3379,7 @@
           "preferred": false,
           "reading": "ちゅーれん",
           "pronunciation": "チューレン",
-          "accented_kana": "チューレン",
+          "accented_kana": "チュꜜーレン",
           "ipa": "/tɕɯːɾeɴ/",
           "pitch_status": "provisional",
           "phrases": [
@@ -3705,9 +3391,9 @@
                 "レ",
                 "ン"
               ],
-              "accent": 0,
-              "downstep_kana": "チューレン",
-              "pitch": "LHHH",
+              "accent": 1,
+              "downstep_kana": "チュꜜーレン",
+              "pitch": "HLLL",
               "ipa": "tɕɯːɾeɴ"
             }
           ]
@@ -3771,7 +3457,7 @@
           "preferred": false,
           "reading": "じゅんせいちゅーれん",
           "pronunciation": "ジュンセイ チューレン",
-          "accented_kana": "ジュンセイ チューレン",
+          "accented_kana": "ジュンセイ チュꜜーレン",
           "ipa": "/dʑɯɴsei tɕɯːɾeɴ/",
           "pitch_status": "provisional",
           "phrases": [
@@ -3796,9 +3482,9 @@
                 "レ",
                 "ン"
               ],
-              "accent": 0,
-              "downstep_kana": "チューレン",
-              "pitch": "LHHH",
+              "accent": 1,
+              "downstep_kana": "チュꜜーレン",
+              "pitch": "HLLL",
               "ipa": "tɕɯːɾeɴ"
             }
           ]
@@ -3807,7 +3493,7 @@
           "preferred": false,
           "reading": "ちゅーれんぽーとーきゅうめんまち",
           "pronunciation": "チューレンポートー キューメンマチ",
-          "accented_kana": "チューレンポꜜートー キューメンマꜜチ",
+          "accented_kana": "チューレンポꜜートー キューメンマチ",
           "ipa": "/tɕɯːɾeɴpoːtoː kjɯːmeɴmatɕi/",
           "pitch_status": "provisional",
           "phrases": [
@@ -3838,9 +3524,9 @@
                 "マ",
                 "チ"
               ],
-              "accent": 5,
-              "downstep_kana": "キューメンマꜜチ",
-              "pitch": "LHHHHL",
+              "accent": 0,
+              "downstep_kana": "キューメンマチ",
+              "pitch": "LHHHHH",
               "ipa": "kjɯːmeɴmatɕi"
             }
           ]
@@ -3861,29 +3547,6 @@
       "variants": [
         {
           "preferred": true,
-          "reading": "れんほう",
-          "pronunciation": "レンホー",
-          "accented_kana": "レンホー",
-          "ipa": "/ɾeɴhoː/",
-          "pitch_status": "provisional",
-          "phrases": [
-            {
-              "kana": "レンホー",
-              "morae": [
-                "レ",
-                "ン",
-                "ホ",
-                "ー"
-              ],
-              "accent": 0,
-              "downstep_kana": "レンホー",
-              "pitch": "LHHH",
-              "ipa": "ɾeɴhoː"
-            }
-          ]
-        },
-        {
-          "preferred": false,
           "reading": "れんほう",
           "pronunciation": "レンホー",
           "accented_kana": "レꜜンホー",
@@ -3984,64 +3647,6 @@
               "ipa": "oːpɯɴɾiːtɕi"
             }
           ]
-        },
-        {
-          "preferred": false,
-          "reading": "おーぷんりーち",
-          "pronunciation": "オープン リーチ",
-          "accented_kana": "オꜜープン リꜜーチ",
-          "ipa": "/oːpɯɴ ɾiːtɕi/",
-          "pitch_status": "provisional",
-          "phrases": [
-            {
-              "kana": "オープン",
-              "morae": [
-                "オ",
-                "ー",
-                "プ",
-                "ン"
-              ],
-              "accent": 1,
-              "downstep_kana": "オꜜープン",
-              "pitch": "HLLL",
-              "ipa": "oːpɯɴ"
-            },
-            {
-              "kana": "リーチ",
-              "morae": [
-                "リ",
-                "ー",
-                "チ"
-              ],
-              "accent": 1,
-              "downstep_kana": "リꜜーチ",
-              "pitch": "HLL",
-              "ipa": "ɾiːtɕi"
-            }
-          ]
-        },
-        {
-          "preferred": false,
-          "reading": "おーぷん",
-          "pronunciation": "オープン",
-          "accented_kana": "オꜜープン",
-          "ipa": "/oːpɯɴ/",
-          "pitch_status": "provisional",
-          "phrases": [
-            {
-              "kana": "オープン",
-              "morae": [
-                "オ",
-                "ー",
-                "プ",
-                "ン"
-              ],
-              "accent": 1,
-              "downstep_kana": "オꜜープン",
-              "pitch": "HLLL",
-              "ipa": "oːpɯɴ"
-            }
-          ]
         }
       ]
     },
@@ -4061,7 +3666,7 @@
           "preferred": true,
           "reading": "おーぷんだぶるりーち",
           "pronunciation": "オープン ダブルリーチ",
-          "accented_kana": "オꜜープン ダブルリꜜーチ",
+          "accented_kana": "オープン ダブルリꜜーチ",
           "ipa": "/oːpɯɴ dabɯɾɯɾiːtɕi/",
           "pitch_status": "provisional",
           "phrases": [
@@ -4073,9 +3678,9 @@
                 "プ",
                 "ン"
               ],
-              "accent": 1,
-              "downstep_kana": "オꜜープン",
-              "pitch": "HLLL",
+              "accent": 0,
+              "downstep_kana": "オープン",
+              "pitch": "LHHH",
               "ipa": "oːpɯɴ"
             },
             {
@@ -4099,7 +3704,7 @@
           "preferred": false,
           "reading": "だぶるおーぷんりーち",
           "pronunciation": "ダブル オープンリーチ",
-          "accented_kana": "ダꜜブル オープンリꜜーチ",
+          "accented_kana": "ダブル オープンリꜜーチ",
           "ipa": "/dabɯɾɯ oːpɯɴɾiːtɕi/",
           "pitch_status": "provisional",
           "phrases": [
@@ -4110,9 +3715,9 @@
                 "ブ",
                 "ル"
               ],
-              "accent": 1,
-              "downstep_kana": "ダꜜブル",
-              "pitch": "HLL",
+              "accent": 0,
+              "downstep_kana": "ダブル",
+              "pitch": "LHH",
               "ipa": "dabɯɾɯ"
             },
             {
@@ -4254,14 +3859,14 @@
         },
         {
           "preferred": false,
-          "reading": "いーそーさんしゅん",
-          "pronunciation": "イーソーサンシュン",
-          "accented_kana": "イーソーサꜜンシュン",
-          "ipa": "/iːsoːsaɴɕɯɴ/",
+          "reading": "いーそーさんじゅん",
+          "pronunciation": "イーソーサンジュン",
+          "accented_kana": "イーソーサꜜンジュン",
+          "ipa": "/iːsoːsaɴdʑɯɴ/",
           "pitch_status": "provisional",
           "phrases": [
             {
-              "kana": "イーソーサンシュン",
+              "kana": "イーソーサンジュン",
               "morae": [
                 "イ",
                 "ー",
@@ -4269,13 +3874,13 @@
                 "ー",
                 "サ",
                 "ン",
-                "シュ",
+                "ジュ",
                 "ン"
               ],
               "accent": 5,
-              "downstep_kana": "イーソーサꜜンシュン",
+              "downstep_kana": "イーソーサꜜンジュン",
               "pitch": "LHHHHLLL",
-              "ipa": "iːsoːsaɴɕɯɴ"
+              "ipa": "iːsoːsaɴdʑɯɴ"
             }
           ]
         }
@@ -4319,6 +3924,33 @@
               "ipa": "iɕɕokɯjoɴdʑɯɴ"
             }
           ]
+        },
+        {
+          "preferred": false,
+          "reading": "いーそーよんじゅん",
+          "pronunciation": "イーソーヨンジュン",
+          "accented_kana": "イーソーヨꜜンジュン",
+          "ipa": "/iːsoːjoɴdʑɯɴ/",
+          "pitch_status": "provisional",
+          "phrases": [
+            {
+              "kana": "イーソーヨンジュン",
+              "morae": [
+                "イ",
+                "ー",
+                "ソ",
+                "ー",
+                "ヨ",
+                "ン",
+                "ジュ",
+                "ン"
+              ],
+              "accent": 5,
+              "downstep_kana": "イーソーヨꜜンジュン",
+              "pitch": "LHHHHLLL",
+              "ipa": "iːsoːjoɴdʑɯɴ"
+            }
+          ]
         }
       ]
     },
@@ -4355,84 +3987,6 @@
               "downstep_kana": "ダイシャꜜリン",
               "pitch": "LHHLL",
               "ipa": "daiɕaɾiɴ"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "daisuurin",
-      "label": "大数隣",
-      "category": "optional_yaku",
-      "aliases": [],
-      "reading_references": [
-        "toryu",
-        "local",
-        "college",
-        "dofu"
-      ],
-      "variants": [
-        {
-          "preferred": true,
-          "reading": "だいすうりん",
-          "pronunciation": "ダイスーリン",
-          "accented_kana": "ダイスꜜーリン",
-          "ipa": "/daisɯːɾiɴ/",
-          "pitch_status": "provisional",
-          "phrases": [
-            {
-              "kana": "ダイスーリン",
-              "morae": [
-                "ダ",
-                "イ",
-                "ス",
-                "ー",
-                "リ",
-                "ン"
-              ],
-              "accent": 3,
-              "downstep_kana": "ダイスꜜーリン",
-              "pitch": "LHHLLL",
-              "ipa": "daisɯːɾiɴ"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "daisouchiku",
-      "label": "大竹林",
-      "category": "optional_yaku",
-      "aliases": [],
-      "reading_references": [
-        "toryu",
-        "local",
-        "college",
-        "dofu"
-      ],
-      "variants": [
-        {
-          "preferred": true,
-          "reading": "だいちくりん",
-          "pronunciation": "ダイチクリン",
-          "accented_kana": "ダイチꜜクリン",
-          "ipa": "/daitɕikɯɾiɴ/",
-          "pitch_status": "provisional",
-          "phrases": [
-            {
-              "kana": "ダイチクリン",
-              "morae": [
-                "ダ",
-                "イ",
-                "チ",
-                "ク",
-                "リ",
-                "ン"
-              ],
-              "accent": 3,
-              "downstep_kana": "ダイチꜜクリン",
-              "pitch": "LHHLLL",
-              "ipa": "daitɕikɯɾiɴ"
             }
           ]
         }
@@ -4517,7 +4071,7 @@
           "preferred": false,
           "reading": "はちれんちゃん",
           "pronunciation": "ハチレンチャン",
-          "accented_kana": "ハチレンꜜチャン",
+          "accented_kana": "ハチレꜜンチャン",
           "ipa": "/hatɕiɾeɴtɕaɴ/",
           "pitch_status": "provisional",
           "phrases": [
@@ -4531,9 +4085,9 @@
                 "チャ",
                 "ン"
               ],
-              "accent": 4,
-              "downstep_kana": "ハチレンꜜチャン",
-              "pitch": "LHHHLL",
+              "accent": 3,
+              "downstep_kana": "ハチレꜜンチャン",
+              "pitch": "LHHLLL",
               "ipa": "hatɕiɾeɴtɕaɴ"
             }
           ]
@@ -4581,27 +4135,27 @@
         },
         {
           "preferred": false,
-          "reading": "しーさんぷたー",
-          "pronunciation": "シーサンプター",
-          "accented_kana": "シーサンプꜜター",
-          "ipa": "/ɕiːsaɴpɯtaː/",
+          "reading": "しーさんぷとー",
+          "pronunciation": "シーサンプトー",
+          "accented_kana": "シーサンプꜜトー",
+          "ipa": "/ɕiːsaɴpɯtoː/",
           "pitch_status": "provisional",
           "phrases": [
             {
-              "kana": "シーサンプター",
+              "kana": "シーサンプトー",
               "morae": [
                 "シ",
                 "ー",
                 "サ",
                 "ン",
                 "プ",
-                "タ",
+                "ト",
                 "ー"
               ],
               "accent": 5,
-              "downstep_kana": "シーサンプꜜター",
+              "downstep_kana": "シーサンプꜜトー",
               "pitch": "LHHHHLL",
-              "ipa": "ɕiːsaɴpɯtaː"
+              "ipa": "ɕiːsaɴpɯtoː"
             }
           ]
         }
@@ -4623,7 +4177,7 @@
           "preferred": true,
           "reading": "ひゃくまんごく",
           "pronunciation": "ヒャクマンゴク",
-          "accented_kana": "ヒャクマꜜンゴク",
+          "accented_kana": "ヒャクマンゴク",
           "ipa": "/çakɯmaɴɡokɯ/",
           "pitch_status": "provisional",
           "phrases": [
@@ -4637,307 +4191,10 @@
                 "ゴ",
                 "ク"
               ],
-              "accent": 3,
-              "downstep_kana": "ヒャクマꜜンゴク",
-              "pitch": "LHHLLL",
+              "accent": 0,
+              "downstep_kana": "ヒャクマンゴク",
+              "pitch": "LHHHHH",
               "ipa": "çakɯmaɴɡokɯ"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "benikujaku",
-      "label": "紅孔雀",
-      "category": "optional_yaku",
-      "aliases": [],
-      "reading_references": [
-        "toryu",
-        "local",
-        "college",
-        "dofu"
-      ],
-      "variants": [
-        {
-          "preferred": true,
-          "reading": "べにくじゃく",
-          "pronunciation": "ベニクジャク",
-          "accented_kana": "ベニクꜜジャク",
-          "ipa": "/beɲikɯdʑakɯ/",
-          "pitch_status": "provisional",
-          "phrases": [
-            {
-              "kana": "ベニクジャク",
-              "morae": [
-                "ベ",
-                "ニ",
-                "ク",
-                "ジャ",
-                "ク"
-              ],
-              "accent": 3,
-              "downstep_kana": "ベニクꜜジャク",
-              "pitch": "LHHLL",
-              "ipa": "beɲikɯdʑakɯ"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "uumensai",
-      "label": "五門斉",
-      "category": "optional_yaku",
-      "aliases": [],
-      "reading_references": [
-        "toryu",
-        "local",
-        "college",
-        "dofu"
-      ],
-      "variants": [
-        {
-          "preferred": true,
-          "reading": "うーめんさい",
-          "pronunciation": "ウーメンサイ",
-          "accented_kana": "ウーメꜜンサイ",
-          "ipa": "/ɯːmeɴsai/",
-          "pitch_status": "provisional",
-          "phrases": [
-            {
-              "kana": "ウーメンサイ",
-              "morae": [
-                "ウ",
-                "ー",
-                "メ",
-                "ン",
-                "サ",
-                "イ"
-              ],
-              "accent": 3,
-              "downstep_kana": "ウーメꜜンサイ",
-              "pitch": "LHHLLL",
-              "ipa": "ɯːmeɴsai"
-            }
-          ]
-        },
-        {
-          "preferred": false,
-          "reading": "ごもんさい",
-          "pronunciation": "ゴモンサイ",
-          "accented_kana": "ゴモンꜜサイ",
-          "ipa": "/ɡomoɴsai/",
-          "pitch_status": "provisional",
-          "phrases": [
-            {
-              "kana": "ゴモンサイ",
-              "morae": [
-                "ゴ",
-                "モ",
-                "ン",
-                "サ",
-                "イ"
-              ],
-              "accent": 3,
-              "downstep_kana": "ゴモンꜜサイ",
-              "pitch": "LHHLL",
-              "ipa": "ɡomoɴsai"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "sanfonkou",
-      "label": "三風刻",
-      "category": "optional_yaku",
-      "aliases": [],
-      "reading_references": [
-        "toryu",
-        "local",
-        "college",
-        "dofu"
-      ],
-      "variants": [
-        {
-          "preferred": true,
-          "reading": "さんふぉんこー",
-          "pronunciation": "サンフォンコー",
-          "accented_kana": "サンフォꜜンコー",
-          "ipa": "/saɴɸoɴkoː/",
-          "pitch_status": "provisional",
-          "phrases": [
-            {
-              "kana": "サンフォンコー",
-              "morae": [
-                "サ",
-                "ン",
-                "フォ",
-                "ン",
-                "コ",
-                "ー"
-              ],
-              "accent": 3,
-              "downstep_kana": "サンフォꜜンコー",
-              "pitch": "LHHLLL",
-              "ipa": "saɴɸoɴkoː"
-            }
-          ]
-        },
-        {
-          "preferred": false,
-          "reading": "さんぷーこー",
-          "pronunciation": "サンプーコー",
-          "accented_kana": "サンプꜜーコー",
-          "ipa": "/saɴpɯːkoː/",
-          "pitch_status": "provisional",
-          "phrases": [
-            {
-              "kana": "サンプーコー",
-              "morae": [
-                "サ",
-                "ン",
-                "プ",
-                "ー",
-                "コ",
-                "ー"
-              ],
-              "accent": 3,
-              "downstep_kana": "サンプꜜーコー",
-              "pitch": "LHHLLL",
-              "ipa": "saɴpɯːkoː"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "isousanjun",
-      "label": "三色通貫",
-      "category": "optional_yaku",
-      "aliases": [],
-      "reading_references": [
-        "toryu",
-        "local",
-        "college",
-        "dofu"
-      ],
-      "variants": [
-        {
-          "preferred": true,
-          "reading": "さんしょくつうかん",
-          "pronunciation": "サンショクツーカン",
-          "accented_kana": "サンショクツꜜーカン",
-          "ipa": "/saɴɕokɯtsɯːkaɴ/",
-          "pitch_status": "provisional",
-          "phrases": [
-            {
-              "kana": "サンショクツーカン",
-              "morae": [
-                "サ",
-                "ン",
-                "ショ",
-                "ク",
-                "ツ",
-                "ー",
-                "カ",
-                "ン"
-              ],
-              "accent": 5,
-              "downstep_kana": "サンショクツꜜーカン",
-              "pitch": "LHHHHLLL",
-              "ipa": "saɴɕokɯtsɯːkaɴ"
-            }
-          ]
-        },
-        {
-          "preferred": false,
-          "reading": "さんしょくいっつー",
-          "pronunciation": "サンショクイッツー",
-          "accented_kana": "サンショクイꜜッツー",
-          "ipa": "/saɴɕokɯittsɯː/",
-          "pitch_status": "provisional",
-          "phrases": [
-            {
-              "kana": "サンショクイッツー",
-              "morae": [
-                "サ",
-                "ン",
-                "ショ",
-                "ク",
-                "イ",
-                "ッ",
-                "ツ",
-                "ー"
-              ],
-              "accent": 5,
-              "downstep_kana": "サンショクイꜜッツー",
-              "pitch": "LHHHHLLL",
-              "ipa": "saɴɕokɯittsɯː"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "daishichisei",
-      "label": "大七星",
-      "category": "optional_yaku",
-      "aliases": [],
-      "reading_references": [
-        "toryu",
-        "local",
-        "college",
-        "dofu"
-      ],
-      "variants": [
-        {
-          "preferred": true,
-          "reading": "だいちーしん",
-          "pronunciation": "ダイチーシン",
-          "accented_kana": "ダイチꜜーシン",
-          "ipa": "/daitɕiːɕiɴ/",
-          "pitch_status": "provisional",
-          "phrases": [
-            {
-              "kana": "ダイチーシン",
-              "morae": [
-                "ダ",
-                "イ",
-                "チ",
-                "ー",
-                "シ",
-                "ン"
-              ],
-              "accent": 3,
-              "downstep_kana": "ダイチꜜーシン",
-              "pitch": "LHHLLL",
-              "ipa": "daitɕiːɕiɴ"
-            }
-          ]
-        },
-        {
-          "preferred": false,
-          "reading": "だいしちせい",
-          "pronunciation": "ダイシチセイ",
-          "accented_kana": "ダイシꜜチセイ",
-          "ipa": "/daiɕitɕisei/",
-          "pitch_status": "provisional",
-          "phrases": [
-            {
-              "kana": "ダイシチセイ",
-              "morae": [
-                "ダ",
-                "イ",
-                "シ",
-                "チ",
-                "セ",
-                "イ"
-              ],
-              "accent": 3,
-              "downstep_kana": "ダイシꜜチセイ",
-              "pitch": "LHHLLL",
-              "ipa": "daiɕitɕisei"
             }
           ]
         }
@@ -4959,7 +4216,7 @@
           "preferred": true,
           "reading": "とうほくしんかんせん",
           "pronunciation": "トーホクシンカンセン",
-          "accented_kana": "トーホクシꜜンカンセン",
+          "accented_kana": "トーホクシンカꜜンセン",
           "ipa": "/toːhokɯɕiɴkaɴseɴ/",
           "pitch_status": "provisional",
           "phrases": [
@@ -4977,353 +4234,10 @@
                 "セ",
                 "ン"
               ],
-              "accent": 5,
-              "downstep_kana": "トーホクシꜜンカンセン",
-              "pitch": "LHHHHLLLLL",
+              "accent": 7,
+              "downstep_kana": "トーホクシンカꜜンセン",
+              "pitch": "LHHHHHHLLL",
               "ipa": "toːhokɯɕiɴkaɴseɴ"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "fuuren",
-      "label": "風花雪月",
-      "category": "optional_yaku",
-      "aliases": [],
-      "reading_references": [
-        "toryu",
-        "local",
-        "college",
-        "dofu"
-      ],
-      "variants": [
-        {
-          "preferred": true,
-          "reading": "ふうかせつげつ",
-          "pronunciation": "フーカセツゲツ",
-          "accented_kana": "フーカセツꜜゲツ",
-          "ipa": "/ɸɯːkasetsɯɡetsɯ/",
-          "pitch_status": "provisional",
-          "phrases": [
-            {
-              "kana": "フーカセツゲツ",
-              "morae": [
-                "フ",
-                "ー",
-                "カ",
-                "セ",
-                "ツ",
-                "ゲ",
-                "ツ"
-              ],
-              "accent": 5,
-              "downstep_kana": "フーカセツꜜゲツ",
-              "pitch": "LHHHHLL",
-              "ipa": "ɸɯːkasetsɯɡetsɯ"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "kachoufuugetsu",
-      "label": "花鳥風月",
-      "category": "optional_yaku",
-      "aliases": [],
-      "reading_references": [
-        "toryu",
-        "local",
-        "college",
-        "dofu"
-      ],
-      "variants": [
-        {
-          "preferred": true,
-          "reading": "かちょうふうげつ",
-          "pronunciation": "カチョーフーゲツ",
-          "accented_kana": "カチョーフーꜜゲツ",
-          "ipa": "/katɕoːɸɯːɡetsɯ/",
-          "pitch_status": "provisional",
-          "phrases": [
-            {
-              "kana": "カチョーフーゲツ",
-              "morae": [
-                "カ",
-                "チョ",
-                "ー",
-                "フ",
-                "ー",
-                "ゲ",
-                "ツ"
-              ],
-              "accent": 5,
-              "downstep_kana": "カチョーフーꜜゲツ",
-              "pitch": "LHHHHLL",
-              "ipa": "katɕoːɸɯːɡetsɯ"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "tsuki",
-      "label": "一筒摸月",
-      "category": "optional_yaku",
-      "aliases": [],
-      "reading_references": [
-        "toryu",
-        "local",
-        "college",
-        "dofu"
-      ],
-      "variants": [
-        {
-          "preferred": true,
-          "reading": "いーとんもーゆえ",
-          "pronunciation": "イートンモーユエ",
-          "accented_kana": "イートンモꜜーユエ",
-          "ipa": "/iːtoɴmoːjɯe/",
-          "pitch_status": "provisional",
-          "phrases": [
-            {
-              "kana": "イートンモーユエ",
-              "morae": [
-                "イ",
-                "ー",
-                "ト",
-                "ン",
-                "モ",
-                "ー",
-                "ユ",
-                "エ"
-              ],
-              "accent": 5,
-              "downstep_kana": "イートンモꜜーユエ",
-              "pitch": "LHHHHLLL",
-              "ipa": "iːtoɴmoːjɯe"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "sakana",
-      "label": "九筒撈魚",
-      "category": "optional_yaku",
-      "aliases": [],
-      "reading_references": [
-        "toryu",
-        "local",
-        "college",
-        "dofu"
-      ],
-      "variants": [
-        {
-          "preferred": true,
-          "reading": "きゅうとんらおゆい",
-          "pronunciation": "キュートンラオユイ",
-          "accented_kana": "キュートンラꜜオユイ",
-          "ipa": "/kjɯːtoɴɾaojɯi/",
-          "pitch_status": "provisional",
-          "phrases": [
-            {
-              "kana": "キュートンラオユイ",
-              "morae": [
-                "キュ",
-                "ー",
-                "ト",
-                "ン",
-                "ラ",
-                "オ",
-                "ユ",
-                "イ"
-              ],
-              "accent": 5,
-              "downstep_kana": "キュートンラꜜオユイ",
-              "pitch": "LHHHHLLL",
-              "ipa": "kjɯːtoɴɾaojɯi"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "gokushimusou",
-      "label": "黒一色",
-      "category": "optional_yaku",
-      "aliases": [],
-      "reading_references": [
-        "toryu",
-        "local",
-        "college",
-        "dofu"
-      ],
-      "variants": [
-        {
-          "preferred": true,
-          "reading": "こくいーそー",
-          "pronunciation": "コクイーソー",
-          "accented_kana": "コクイꜜーソー",
-          "ipa": "/kokɯiːsoː/",
-          "pitch_status": "provisional",
-          "phrases": [
-            {
-              "kana": "コクイーソー",
-              "morae": [
-                "コ",
-                "ク",
-                "イ",
-                "ー",
-                "ソ",
-                "ー"
-              ],
-              "accent": 3,
-              "downstep_kana": "コクイꜜーソー",
-              "pitch": "LHHLLL",
-              "ipa": "kokɯiːsoː"
-            }
-          ]
-        },
-        {
-          "preferred": false,
-          "reading": "くろいっしょく",
-          "pronunciation": "クロイッショク",
-          "accented_kana": "クロイッꜜショク",
-          "ipa": "/kɯɾoiɕɕokɯ/",
-          "pitch_status": "provisional",
-          "phrases": [
-            {
-              "kana": "クロイッショク",
-              "morae": [
-                "ク",
-                "ロ",
-                "イ",
-                "ッ",
-                "ショ",
-                "ク"
-              ],
-              "accent": 4,
-              "downstep_kana": "クロイッꜜショク",
-              "pitch": "LHHHLL",
-              "ipa": "kɯɾoiɕɕokɯ"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "hongyisou",
-      "label": "紅一色",
-      "category": "optional_yaku",
-      "aliases": [],
-      "reading_references": [
-        "toryu",
-        "local",
-        "college",
-        "dofu"
-      ],
-      "variants": [
-        {
-          "preferred": true,
-          "reading": "ほんいーそー",
-          "pronunciation": "ホンイーソー",
-          "accented_kana": "ホンイꜜーソー",
-          "ipa": "/hoɴiːsoː/",
-          "pitch_status": "provisional",
-          "phrases": [
-            {
-              "kana": "ホンイーソー",
-              "morae": [
-                "ホ",
-                "ン",
-                "イ",
-                "ー",
-                "ソ",
-                "ー"
-              ],
-              "accent": 3,
-              "downstep_kana": "ホンイꜜーソー",
-              "pitch": "LHHLLL",
-              "ipa": "hoɴiːsoː"
-            }
-          ]
-        },
-        {
-          "preferred": false,
-          "reading": "べにいっしょく",
-          "pronunciation": "ベニイッショク",
-          "accented_kana": "ベニイッꜜショク",
-          "ipa": "/beɲiiɕɕokɯ/",
-          "pitch_status": "provisional",
-          "phrases": [
-            {
-              "kana": "ベニイッショク",
-              "morae": [
-                "ベ",
-                "ニ",
-                "イ",
-                "ッ",
-                "ショ",
-                "ク"
-              ],
-              "accent": 4,
-              "downstep_kana": "ベニイッꜜショク",
-              "pitch": "LHHHLL",
-              "ipa": "beɲiiɕɕokɯ"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "seikan",
-      "label": "石の上にも三年",
-      "category": "optional_yaku",
-      "aliases": [],
-      "reading_references": [
-        "toryu",
-        "local",
-        "college",
-        "dofu"
-      ],
-      "variants": [
-        {
-          "preferred": true,
-          "reading": "いしのうえにもさんねん",
-          "pronunciation": "イシノウエニモ サンネン",
-          "accented_kana": "イシノウエꜜニモ サンネꜜン",
-          "ipa": "/iɕinoɯeɲimo saɴneɴ/",
-          "pitch_status": "provisional",
-          "phrases": [
-            {
-              "kana": "イシノウエニモ",
-              "morae": [
-                "イ",
-                "シ",
-                "ノ",
-                "ウ",
-                "エ",
-                "ニ",
-                "モ"
-              ],
-              "accent": 5,
-              "downstep_kana": "イシノウエꜜニモ",
-              "pitch": "LHHHHLL",
-              "ipa": "iɕinoɯeɲimo"
-            },
-            {
-              "kana": "サンネン",
-              "morae": [
-                "サ",
-                "ン",
-                "ネ",
-                "ン"
-              ],
-              "accent": 3,
-              "downstep_kana": "サンネꜜン",
-              "pitch": "LHHL",
-              "ipa": "saɴneɴ"
             }
           ]
         }
@@ -5378,66 +4292,48 @@
       "variants": [
         {
           "preferred": true,
-          "reading": "こうはいりゅうきょく",
-          "pronunciation": "コーハイリューキョク",
-          "accented_kana": "コーハイリュꜜーキョク",
-          "ipa": "/koːhaiɾjɯːkjokɯ/",
-          "pitch_status": "provisional",
-          "phrases": [
-            {
-              "kana": "コーハイリューキョク",
-              "morae": [
-                "コ",
-                "ー",
-                "ハ",
-                "イ",
-                "リュ",
-                "ー",
-                "キョ",
-                "ク"
-              ],
-              "accent": 5,
-              "downstep_kana": "コーハイリュꜜーキョク",
-              "pitch": "LHHHHLLL",
-              "ipa": "koːhaiɾjɯːkjokɯ"
-            }
-          ]
-        },
-        {
-          "preferred": false,
-          "reading": "こうはいへいきょく",
-          "pronunciation": "コーハイヘイキョク",
-          "accented_kana": "コーハイヘꜜイキョク",
-          "ipa": "/koːhaiheikjokɯ/",
-          "pitch_status": "provisional",
-          "phrases": [
-            {
-              "kana": "コーハイヘイキョク",
-              "morae": [
-                "コ",
-                "ー",
-                "ハ",
-                "イ",
-                "ヘ",
-                "イ",
-                "キョ",
-                "ク"
-              ],
-              "accent": 5,
-              "downstep_kana": "コーハイヘꜜイキョク",
-              "pitch": "LHHHHLLL",
-              "ipa": "koːhaiheikjokɯ"
-            }
-          ]
-        },
-        {
-          "preferred": false,
           "reading": "りゅうきょく",
           "pronunciation": "リューキョク",
           "accented_kana": "リューキョク",
           "ipa": "/ɾjɯːkjokɯ/",
           "pitch_status": "provisional",
           "phrases": [
+            {
+              "kana": "リューキョク",
+              "morae": [
+                "リュ",
+                "ー",
+                "キョ",
+                "ク"
+              ],
+              "accent": 0,
+              "downstep_kana": "リューキョク",
+              "pitch": "LHHH",
+              "ipa": "ɾjɯːkjokɯ"
+            }
+          ]
+        },
+        {
+          "preferred": false,
+          "reading": "こうはいりゅうきょく",
+          "pronunciation": "コーハイ リューキョク",
+          "accented_kana": "コꜜーハイ リューキョク",
+          "ipa": "/koːhai ɾjɯːkjokɯ/",
+          "pitch_status": "provisional",
+          "phrases": [
+            {
+              "kana": "コーハイ",
+              "morae": [
+                "コ",
+                "ー",
+                "ハ",
+                "イ"
+              ],
+              "accent": 1,
+              "downstep_kana": "コꜜーハイ",
+              "pitch": "HLLL",
+              "ipa": "koːhai"
+            },
             {
               "kana": "リューキョク",
               "morae": [
@@ -5508,85 +4404,44 @@
         {
           "preferred": true,
           "reading": "きゅうしゅきゅうはい",
-          "pronunciation": "キューシュキューハイ",
-          "accented_kana": "キューシュキュꜜーハイ",
-          "ipa": "/kjɯːɕɯkjɯːhai/",
+          "pronunciation": "キューシュ キューハイ",
+          "accented_kana": "キュꜜーシュ キューハイ",
+          "ipa": "/kjɯːɕɯ kjɯːhai/",
           "pitch_status": "provisional",
           "phrases": [
             {
-              "kana": "キューシュキューハイ",
+              "kana": "キューシュ",
               "morae": [
                 "キュ",
                 "ー",
-                "シュ",
+                "シュ"
+              ],
+              "accent": 1,
+              "downstep_kana": "キュꜜーシュ",
+              "pitch": "HLL",
+              "ipa": "kjɯːɕɯ"
+            },
+            {
+              "kana": "キューハイ",
+              "morae": [
                 "キュ",
                 "ー",
                 "ハ",
                 "イ"
               ],
-              "accent": 4,
-              "downstep_kana": "キューシュキュꜜーハイ",
-              "pitch": "LHHHLLL",
-              "ipa": "kjɯːɕɯkjɯːhai"
+              "accent": 0,
+              "downstep_kana": "キューハイ",
+              "pitch": "LHHH",
+              "ipa": "kjɯːhai"
             }
           ]
         },
         {
           "preferred": false,
           "reading": "きゅうしゅきゅうとうはい",
-          "pronunciation": "キューシュキュートーハイ",
-          "accented_kana": "キューシュキュꜜートーハイ",
-          "ipa": "/kjɯːɕɯkjɯːtoːhai/",
-          "pitch_status": "provisional",
-          "phrases": [
-            {
-              "kana": "キューシュキュートーハイ",
-              "morae": [
-                "キュ",
-                "ー",
-                "シュ",
-                "キュ",
-                "ー",
-                "ト",
-                "ー",
-                "ハ",
-                "イ"
-              ],
-              "accent": 4,
-              "downstep_kana": "キューシュキュꜜートーハイ",
-              "pitch": "LHHHLLLLL",
-              "ipa": "kjɯːɕɯkjɯːtoːhai"
-            }
-          ]
-        },
-        {
-          "preferred": false,
-          "reading": "きゅうしゅ",
-          "pronunciation": "キューシュ",
-          "accented_kana": "キュꜜーシュ",
-          "ipa": "/kjɯːɕɯ/",
-          "pitch_status": "provisional",
-          "phrases": [
-            {
-              "kana": "キューシュ",
-              "morae": [
-                "キュ",
-                "ー",
-                "シュ"
-              ],
-              "accent": 1,
-              "downstep_kana": "キュꜜーシュ",
-              "pitch": "HLL",
-              "ipa": "kjɯːɕɯ"
-            }
-          ]
-        },
-        {
-          "preferred": false,
-          "reading": "きゅうしゅやおちゅーはいとうはい",
-          "pronunciation": "キューシュ ヤオチューハイ トーハイ",
-          "accented_kana": "キュꜜーシュ ヤオチューハꜜイ トーハイ",
-          "ipa": "/kjɯːɕɯ jaotɕɯːhai toːhai/",
+          "pronunciation": "キューシュ キュートーハイ",
+          "accented_kana": "キュꜜーシュ キュートꜜーハイ",
+          "ipa": "/kjɯːɕɯ kjɯːtoːhai/",
           "pitch_status": "provisional",
           "phrases": [
             {
@@ -5602,32 +4457,19 @@
               "ipa": "kjɯːɕɯ"
             },
             {
-              "kana": "ヤオチューハイ",
+              "kana": "キュートーハイ",
               "morae": [
-                "ヤ",
-                "オ",
-                "チュ",
+                "キュ",
                 "ー",
-                "ハ",
-                "イ"
-              ],
-              "accent": 5,
-              "downstep_kana": "ヤオチューハꜜイ",
-              "pitch": "LHHHHL",
-              "ipa": "jaotɕɯːhai"
-            },
-            {
-              "kana": "トーハイ",
-              "morae": [
                 "ト",
                 "ー",
                 "ハ",
                 "イ"
               ],
-              "accent": 0,
-              "downstep_kana": "トーハイ",
-              "pitch": "LHHH",
-              "ipa": "toːhai"
+              "accent": 3,
+              "downstep_kana": "キュートꜜーハイ",
+              "pitch": "LHHLLL",
+              "ipa": "kjɯːtoːhai"
             }
           ]
         }
@@ -5695,32 +4537,6 @@
               "ipa": "sɯːɸoɴɾeɴda"
             }
           ]
-        },
-        {
-          "preferred": false,
-          "reading": "すーふーれんた",
-          "pronunciation": "スーフーレンタ",
-          "accented_kana": "スーフーレꜜンタ",
-          "ipa": "/sɯːɸɯːɾeɴta/",
-          "pitch_status": "provisional",
-          "phrases": [
-            {
-              "kana": "スーフーレンタ",
-              "morae": [
-                "ス",
-                "ー",
-                "フ",
-                "ー",
-                "レ",
-                "ン",
-                "タ"
-              ],
-              "accent": 5,
-              "downstep_kana": "スーフーレꜜンタ",
-              "pitch": "LHHHHLL",
-              "ipa": "sɯːɸɯːɾeɴta"
-            }
-          ]
         }
       ]
     },
@@ -5759,85 +4575,6 @@
               "downstep_kana": "スーカꜜイカン",
               "pitch": "LHHLLL",
               "ipa": "sɯːkaikaɴ"
-            }
-          ]
-        },
-        {
-          "preferred": false,
-          "reading": "すーかんながれ",
-          "pronunciation": "スーカンナガレ",
-          "accented_kana": "スーカンナꜜガレ",
-          "ipa": "/sɯːkaɴnaɡaɾe/",
-          "pitch_status": "provisional",
-          "phrases": [
-            {
-              "kana": "スーカンナガレ",
-              "morae": [
-                "ス",
-                "ー",
-                "カ",
-                "ン",
-                "ナ",
-                "ガ",
-                "レ"
-              ],
-              "accent": 5,
-              "downstep_kana": "スーカンナꜜガレ",
-              "pitch": "LHHHHLL",
-              "ipa": "sɯːkaɴnaɡaɾe"
-            }
-          ]
-        },
-        {
-          "preferred": false,
-          "reading": "よんかんさんりょう",
-          "pronunciation": "ヨンカンサンリョー",
-          "accented_kana": "ヨンカンサꜜンリョー",
-          "ipa": "/joɴkaɴsaɴɾjoː/",
-          "pitch_status": "provisional",
-          "phrases": [
-            {
-              "kana": "ヨンカンサンリョー",
-              "morae": [
-                "ヨ",
-                "ン",
-                "カ",
-                "ン",
-                "サ",
-                "ン",
-                "リョ",
-                "ー"
-              ],
-              "accent": 5,
-              "downstep_kana": "ヨンカンサꜜンリョー",
-              "pitch": "LHHHHLLL",
-              "ipa": "joɴkaɴsaɴɾjoː"
-            }
-          ]
-        },
-        {
-          "preferred": false,
-          "reading": "すーかんさんら",
-          "pronunciation": "スーカンサンラ",
-          "accented_kana": "スーカンサꜜンラ",
-          "ipa": "/sɯːkaɴsaɴɾa/",
-          "pitch_status": "provisional",
-          "phrases": [
-            {
-              "kana": "スーカンサンラ",
-              "morae": [
-                "ス",
-                "ー",
-                "カ",
-                "ン",
-                "サ",
-                "ン",
-                "ラ"
-              ],
-              "accent": 5,
-              "downstep_kana": "スーカンサꜜンラ",
-              "pitch": "LHHHHLL",
-              "ipa": "sɯːkaɴsaɴɾa"
             }
           ]
         }
@@ -5901,31 +4638,6 @@
               "downstep_kana": "ヨニンリꜜーチ",
               "pitch": "LHHHLL",
               "ipa": "joɲiɴɾiːtɕi"
-            }
-          ]
-        },
-        {
-          "preferred": false,
-          "reading": "よんちゃりーち",
-          "pronunciation": "ヨンチャリーチ",
-          "accented_kana": "ヨンチャリーꜜチ",
-          "ipa": "/joɴtɕaɾiːtɕi/",
-          "pitch_status": "provisional",
-          "phrases": [
-            {
-              "kana": "ヨンチャリーチ",
-              "morae": [
-                "ヨ",
-                "ン",
-                "チャ",
-                "リ",
-                "ー",
-                "チ"
-              ],
-              "accent": 5,
-              "downstep_kana": "ヨンチャリーꜜチ",
-              "pitch": "LHHHHL",
-              "ipa": "joɴtɕaɾiːtɕi"
             }
           ]
         }
@@ -5992,31 +4704,6 @@
               "ipa": "toɾipɯɾɯɾoɴ"
             }
           ]
-        },
-        {
-          "preferred": false,
-          "reading": "さんにんろん",
-          "pronunciation": "サンニンロン",
-          "accented_kana": "サンニンロꜜン",
-          "ipa": "/saɴɲiɴɾoɴ/",
-          "pitch_status": "provisional",
-          "phrases": [
-            {
-              "kana": "サンニンロン",
-              "morae": [
-                "サ",
-                "ン",
-                "ニ",
-                "ン",
-                "ロ",
-                "ン"
-              ],
-              "accent": 5,
-              "downstep_kana": "サンニンロꜜン",
-              "pitch": "LHHHHL",
-              "ipa": "saɴɲiɴɾoɴ"
-            }
-          ]
         }
       ]
     },
@@ -6053,53 +4740,6 @@
               "ipa": "dabɯɾoɴ"
             }
           ]
-        },
-        {
-          "preferred": false,
-          "reading": "だぶるろん",
-          "pronunciation": "ダブルロン",
-          "accented_kana": "ダブルロꜜン",
-          "ipa": "/dabɯɾɯɾoɴ/",
-          "pitch_status": "provisional",
-          "phrases": [
-            {
-              "kana": "ダブルロン",
-              "morae": [
-                "ダ",
-                "ブ",
-                "ル",
-                "ロ",
-                "ン"
-              ],
-              "accent": 4,
-              "downstep_kana": "ダブルロꜜン",
-              "pitch": "LHHHL",
-              "ipa": "dabɯɾɯɾoɴ"
-            }
-          ]
-        },
-        {
-          "preferred": false,
-          "reading": "にちゃほう",
-          "pronunciation": "ニチャホー",
-          "accented_kana": "ニチャホꜜー",
-          "ipa": "/ɲitɕahoː/",
-          "pitch_status": "provisional",
-          "phrases": [
-            {
-              "kana": "ニチャホー",
-              "morae": [
-                "ニ",
-                "チャ",
-                "ホ",
-                "ー"
-              ],
-              "accent": 3,
-              "downstep_kana": "ニチャホꜜー",
-              "pitch": "LHHL",
-              "ipa": "ɲitɕahoː"
-            }
-          ]
         }
       ]
     },
@@ -6118,7 +4758,7 @@
           "preferred": true,
           "reading": "ぜんいんてんぱい",
           "pronunciation": "ゼンイン テンパイ",
-          "accented_kana": "ゼンイン テンパイ",
+          "accented_kana": "ゼンイン テꜜンパイ",
           "ipa": "/zeɴiɴ teɴpai/",
           "pitch_status": "provisional",
           "phrases": [
@@ -6143,9 +4783,9 @@
                 "パ",
                 "イ"
               ],
-              "accent": 0,
-              "downstep_kana": "テンパイ",
-              "pitch": "LHHH",
+              "accent": 1,
+              "downstep_kana": "テꜜンパイ",
+              "pitch": "HLLL",
               "ipa": "teɴpai"
             }
           ]
@@ -6154,7 +4794,7 @@
           "preferred": false,
           "reading": "よにんてんぱい",
           "pronunciation": "ヨニンテンパイ",
-          "accented_kana": "ヨニンテンꜜパイ",
+          "accented_kana": "ヨニンテꜜンパイ",
           "ipa": "/joɲiɴteɴpai/",
           "pitch_status": "provisional",
           "phrases": [
@@ -6169,9 +4809,9 @@
                 "パ",
                 "イ"
               ],
-              "accent": 5,
-              "downstep_kana": "ヨニンテンꜜパイ",
-              "pitch": "LHHHHLL",
+              "accent": 4,
+              "downstep_kana": "ヨニンテꜜンパイ",
+              "pitch": "LHHHLLL",
               "ipa": "joɲiɴteɴpai"
             }
           ]
@@ -6229,7 +4869,7 @@
           "preferred": false,
           "reading": "よにんのーてん",
           "pronunciation": "ヨニンノーテン",
-          "accented_kana": "ヨニンノーꜜテン",
+          "accented_kana": "ヨニンノꜜーテン",
           "ipa": "/joɲiɴnoːteɴ/",
           "pitch_status": "provisional",
           "phrases": [
@@ -6244,9 +4884,9 @@
                 "テ",
                 "ン"
               ],
-              "accent": 5,
-              "downstep_kana": "ヨニンノーꜜテン",
-              "pitch": "LHHHHLL",
+              "accent": 4,
+              "downstep_kana": "ヨニンノꜜーテン",
+              "pitch": "LHHHLLL",
               "ipa": "joɲiɴnoːteɴ"
             }
           ]
@@ -6268,7 +4908,7 @@
           "preferred": true,
           "reading": "ひとりてんぱい",
           "pronunciation": "ヒトリ テンパイ",
-          "accented_kana": "ヒトꜜリ テンパイ",
+          "accented_kana": "ヒトリ テꜜンパイ",
           "ipa": "/çitoɾi teɴpai/",
           "pitch_status": "provisional",
           "phrases": [
@@ -6279,9 +4919,9 @@
                 "ト",
                 "リ"
               ],
-              "accent": 2,
-              "downstep_kana": "ヒトꜜリ",
-              "pitch": "LHL",
+              "accent": 0,
+              "downstep_kana": "ヒトリ",
+              "pitch": "LHH",
               "ipa": "çitoɾi"
             },
             {
@@ -6292,9 +4932,9 @@
                 "パ",
                 "イ"
               ],
-              "accent": 0,
-              "downstep_kana": "テンパイ",
-              "pitch": "LHHH",
+              "accent": 1,
+              "downstep_kana": "テꜜンパイ",
+              "pitch": "HLLL",
               "ipa": "teɴpai"
             }
           ]
@@ -6342,7 +4982,7 @@
           "preferred": true,
           "reading": "ふたりてんぱい",
           "pronunciation": "フタリ テンパイ",
-          "accented_kana": "フタリꜜ テンパイ",
+          "accented_kana": "フタリ テꜜンパイ",
           "ipa": "/ɸɯtaɾi teɴpai/",
           "pitch_status": "provisional",
           "phrases": [
@@ -6353,8 +4993,8 @@
                 "タ",
                 "リ"
               ],
-              "accent": 3,
-              "downstep_kana": "フタリꜜ",
+              "accent": 0,
+              "downstep_kana": "フタリ",
               "pitch": "LHH",
               "ipa": "ɸɯtaɾi"
             },
@@ -6366,9 +5006,9 @@
                 "パ",
                 "イ"
               ],
-              "accent": 0,
-              "downstep_kana": "テンパイ",
-              "pitch": "LHHH",
+              "accent": 1,
+              "downstep_kana": "テꜜンパイ",
+              "pitch": "HLLL",
               "ipa": "teɴpai"
             }
           ]
@@ -6377,7 +5017,7 @@
           "preferred": false,
           "reading": "りゃんちゃてんぱい",
           "pronunciation": "リャンチャテンパイ",
-          "accented_kana": "リャンチャテンꜜパイ",
+          "accented_kana": "リャンチャテꜜンパイ",
           "ipa": "/ɾjaɴtɕateɴpai/",
           "pitch_status": "provisional",
           "phrases": [
@@ -6392,9 +5032,9 @@
                 "パ",
                 "イ"
               ],
-              "accent": 5,
-              "downstep_kana": "リャンチャテンꜜパイ",
-              "pitch": "LHHHHLL",
+              "accent": 4,
+              "downstep_kana": "リャンチャテꜜンパイ",
+              "pitch": "LHHHLLL",
               "ipa": "ɾjaɴtɕateɴpai"
             }
           ]
@@ -6416,7 +5056,7 @@
           "preferred": true,
           "reading": "さんにんてんぱい",
           "pronunciation": "サンニン テンパイ",
-          "accented_kana": "サンニꜜン テンパイ",
+          "accented_kana": "サンニン テꜜンパイ",
           "ipa": "/saɴɲiɴ teɴpai/",
           "pitch_status": "provisional",
           "phrases": [
@@ -6428,9 +5068,9 @@
                 "ニ",
                 "ン"
               ],
-              "accent": 3,
-              "downstep_kana": "サンニꜜン",
-              "pitch": "LHHL",
+              "accent": 0,
+              "downstep_kana": "サンニン",
+              "pitch": "LHHH",
               "ipa": "saɴɲiɴ"
             },
             {
@@ -6441,9 +5081,9 @@
                 "パ",
                 "イ"
               ],
-              "accent": 0,
-              "downstep_kana": "テンパイ",
-              "pitch": "LHHH",
+              "accent": 1,
+              "downstep_kana": "テꜜンパイ",
+              "pitch": "HLLL",
               "ipa": "teɴpai"
             }
           ]
@@ -6452,7 +5092,7 @@
           "preferred": false,
           "reading": "さんちゃてんぱい",
           "pronunciation": "サンチャテンパイ",
-          "accented_kana": "サンチャテンꜜパイ",
+          "accented_kana": "サンチャテꜜンパイ",
           "ipa": "/saɴtɕateɴpai/",
           "pitch_status": "provisional",
           "phrases": [
@@ -6467,9 +5107,9 @@
                 "パ",
                 "イ"
               ],
-              "accent": 5,
-              "downstep_kana": "サンチャテンꜜパイ",
-              "pitch": "LHHHHLL",
+              "accent": 4,
+              "downstep_kana": "サンチャテꜜンパイ",
+              "pitch": "LHHHLLL",
               "ipa": "saɴtɕateɴpai"
             }
           ]
@@ -6512,41 +5152,6 @@
               "ipa": "noːteɴbappɯ"
             }
           ]
-        },
-        {
-          "preferred": false,
-          "reading": "のーてんばっぷ",
-          "pronunciation": "ノーテン バップ",
-          "accented_kana": "ノꜜーテン バップ",
-          "ipa": "/noːteɴ bappɯ/",
-          "pitch_status": "provisional",
-          "phrases": [
-            {
-              "kana": "ノーテン",
-              "morae": [
-                "ノ",
-                "ー",
-                "テ",
-                "ン"
-              ],
-              "accent": 1,
-              "downstep_kana": "ノꜜーテン",
-              "pitch": "HLLL",
-              "ipa": "noːteɴ"
-            },
-            {
-              "kana": "バップ",
-              "morae": [
-                "バ",
-                "ッ",
-                "プ"
-              ],
-              "accent": 0,
-              "downstep_kana": "バップ",
-              "pitch": "LHH",
-              "ipa": "bappɯ"
-            }
-          ]
         }
       ]
     },
@@ -6581,29 +5186,6 @@
               "accent": 0,
               "downstep_kana": "マンガン",
               "pitch": "LHHH",
-              "ipa": "maɴɡaɴ"
-            }
-          ]
-        },
-        {
-          "preferred": false,
-          "reading": "まんがん",
-          "pronunciation": "マンガン",
-          "accented_kana": "マꜜンガン",
-          "ipa": "/maɴɡaɴ/",
-          "pitch_status": "provisional",
-          "phrases": [
-            {
-              "kana": "マンガン",
-              "morae": [
-                "マ",
-                "ン",
-                "ガ",
-                "ン"
-              ],
-              "accent": 1,
-              "downstep_kana": "マꜜンガン",
-              "pitch": "HLLL",
               "ipa": "maɴɡaɴ"
             }
           ]
@@ -6886,41 +5468,6 @@
               "ipa": "kazoejakɯmaɴ"
             }
           ]
-        },
-        {
-          "preferred": false,
-          "reading": "かぞえやくまん",
-          "pronunciation": "カゾエ ヤクマン",
-          "accented_kana": "カゾꜜエ ヤクマン",
-          "ipa": "/kazoe jakɯmaɴ/",
-          "pitch_status": "provisional",
-          "phrases": [
-            {
-              "kana": "カゾエ",
-              "morae": [
-                "カ",
-                "ゾ",
-                "エ"
-              ],
-              "accent": 2,
-              "downstep_kana": "カゾꜜエ",
-              "pitch": "LHL",
-              "ipa": "kazoe"
-            },
-            {
-              "kana": "ヤクマン",
-              "morae": [
-                "ヤ",
-                "ク",
-                "マ",
-                "ン"
-              ],
-              "accent": 0,
-              "downstep_kana": "ヤクマン",
-              "pitch": "LHHH",
-              "ipa": "jakɯmaɴ"
-            }
-          ]
         }
       ]
     },
@@ -6959,67 +5506,6 @@
               "downstep_kana": "ダブルヤꜜクマン",
               "pitch": "LHHHLLL",
               "ipa": "dabɯɾɯjakɯmaɴ"
-            }
-          ]
-        },
-        {
-          "preferred": false,
-          "reading": "にばいやくまん",
-          "pronunciation": "ニバイヤクマン",
-          "accented_kana": "ニバイヤꜜクマン",
-          "ipa": "/ɲibaijakɯmaɴ/",
-          "pitch_status": "provisional",
-          "phrases": [
-            {
-              "kana": "ニバイヤクマン",
-              "morae": [
-                "ニ",
-                "バ",
-                "イ",
-                "ヤ",
-                "ク",
-                "マ",
-                "ン"
-              ],
-              "accent": 4,
-              "downstep_kana": "ニバイヤꜜクマン",
-              "pitch": "LHHHLLL",
-              "ipa": "ɲibaijakɯmaɴ"
-            }
-          ]
-        },
-        {
-          "preferred": false,
-          "reading": "だぶるやくまん",
-          "pronunciation": "ダブル ヤクマン",
-          "accented_kana": "ダꜜブル ヤクマン",
-          "ipa": "/dabɯɾɯ jakɯmaɴ/",
-          "pitch_status": "provisional",
-          "phrases": [
-            {
-              "kana": "ダブル",
-              "morae": [
-                "ダ",
-                "ブ",
-                "ル"
-              ],
-              "accent": 1,
-              "downstep_kana": "ダꜜブル",
-              "pitch": "HLL",
-              "ipa": "dabɯɾɯ"
-            },
-            {
-              "kana": "ヤクマン",
-              "morae": [
-                "ヤ",
-                "ク",
-                "マ",
-                "ン"
-              ],
-              "accent": 0,
-              "downstep_kana": "ヤクマン",
-              "pitch": "LHHH",
-              "ipa": "jakɯmaɴ"
             }
           ]
         }
@@ -7063,33 +5549,6 @@
               "ipa": "toɾipɯɾɯjakɯmaɴ"
             }
           ]
-        },
-        {
-          "preferred": false,
-          "reading": "さんばいやくまん",
-          "pronunciation": "サンバイヤクマン",
-          "accented_kana": "サンバイヤꜜクマン",
-          "ipa": "/saɴbaijakɯmaɴ/",
-          "pitch_status": "provisional",
-          "phrases": [
-            {
-              "kana": "サンバイヤクマン",
-              "morae": [
-                "サ",
-                "ン",
-                "バ",
-                "イ",
-                "ヤ",
-                "ク",
-                "マ",
-                "ン"
-              ],
-              "accent": 5,
-              "downstep_kana": "サンバイヤꜜクマン",
-              "pitch": "LHHHHLLL",
-              "ipa": "saɴbaijakɯmaɴ"
-            }
-          ]
         }
       ]
     },
@@ -7129,35 +5588,6 @@
               "downstep_kana": "ヨンバイヤꜜクマン",
               "pitch": "LHHHHLLL",
               "ipa": "joɴbaijakɯmaɴ"
-            }
-          ]
-        },
-        {
-          "preferred": false,
-          "reading": "くあどらぷるやくまん",
-          "pronunciation": "クアドラプルヤクマン",
-          "accented_kana": "クアドラプルヤꜜクマン",
-          "ipa": "/kɯadoɾapɯɾɯjakɯmaɴ/",
-          "pitch_status": "provisional",
-          "phrases": [
-            {
-              "kana": "クアドラプルヤクマン",
-              "morae": [
-                "ク",
-                "ア",
-                "ド",
-                "ラ",
-                "プ",
-                "ル",
-                "ヤ",
-                "ク",
-                "マ",
-                "ン"
-              ],
-              "accent": 7,
-              "downstep_kana": "クアドラプルヤꜜクマン",
-              "pitch": "LHHHHHHLLL",
-              "ipa": "kɯadoɾapɯɾɯjakɯmaɴ"
             }
           ]
         }
@@ -7202,7 +5632,7 @@
           "preferred": false,
           "reading": "ふぁんぱい",
           "pronunciation": "ファンパイ",
-          "accented_kana": "ファンパイ",
+          "accented_kana": "ファꜜンパイ",
           "ipa": "/ɸaɴpai/",
           "pitch_status": "provisional",
           "phrases": [
@@ -7214,9 +5644,9 @@
                 "パ",
                 "イ"
               ],
-              "accent": 0,
-              "downstep_kana": "ファンパイ",
-              "pitch": "LHHH",
+              "accent": 1,
+              "downstep_kana": "ファꜜンパイ",
+              "pitch": "HLLL",
               "ipa": "ɸaɴpai"
             }
           ]
@@ -7225,7 +5655,7 @@
           "preferred": false,
           "reading": "はんぱい",
           "pronunciation": "ハンパイ",
-          "accented_kana": "ハンパイ",
+          "accented_kana": "ハꜜンパイ",
           "ipa": "/haɴpai/",
           "pitch_status": "provisional",
           "phrases": [
@@ -7237,9 +5667,9 @@
                 "パ",
                 "イ"
               ],
-              "accent": 0,
-              "downstep_kana": "ハンパイ",
-              "pitch": "LHHH",
+              "accent": 1,
+              "downstep_kana": "ハꜜンパイ",
+              "pitch": "HLLL",
               "ipa": "haɴpai"
             }
           ]
@@ -7260,27 +5690,6 @@
       "variants": [
         {
           "preferred": true,
-          "reading": "とび",
-          "pronunciation": "トビ",
-          "accented_kana": "トビ",
-          "ipa": "/tobi/",
-          "pitch_status": "provisional",
-          "phrases": [
-            {
-              "kana": "トビ",
-              "morae": [
-                "ト",
-                "ビ"
-              ],
-              "accent": 0,
-              "downstep_kana": "トビ",
-              "pitch": "LH",
-              "ipa": "tobi"
-            }
-          ]
-        },
-        {
-          "preferred": false,
           "reading": "はこてん",
           "pronunciation": "ハコテン",
           "accented_kana": "ハコテン",
@@ -7304,35 +5713,22 @@
         },
         {
           "preferred": false,
-          "reading": "とんでおわり",
-          "pronunciation": "トンデ オワリ",
-          "accented_kana": "トンデ オワリ",
-          "ipa": "/toɴde owaɾi/",
+          "reading": "とび",
+          "pronunciation": "トビ",
+          "accented_kana": "トビ",
+          "ipa": "/tobi/",
           "pitch_status": "provisional",
           "phrases": [
             {
-              "kana": "トンデ",
+              "kana": "トビ",
               "morae": [
                 "ト",
-                "ン",
-                "デ"
+                "ビ"
               ],
               "accent": 0,
-              "downstep_kana": "トンデ",
-              "pitch": "LHH",
-              "ipa": "toɴde"
-            },
-            {
-              "kana": "オワリ",
-              "morae": [
-                "オ",
-                "ワ",
-                "リ"
-              ],
-              "accent": 0,
-              "downstep_kana": "オワリ",
-              "pitch": "LHH",
-              "ipa": "owaɾi"
+              "downstep_kana": "トビ",
+              "pitch": "LH",
+              "ipa": "tobi"
             }
           ]
         }
@@ -7413,27 +5809,36 @@
         {
           "preferred": false,
           "reading": "たいきょくしゅうりょう",
-          "pronunciation": "タイキョクシューリョー",
-          "accented_kana": "タイキョクシュꜜーリョー",
-          "ipa": "/taikjokɯɕɯːɾjoː/",
+          "pronunciation": "タイキョク シューリョー",
+          "accented_kana": "タイキョク シューリョー",
+          "ipa": "/taikjokɯ ɕɯːɾjoː/",
           "pitch_status": "provisional",
           "phrases": [
             {
-              "kana": "タイキョクシューリョー",
+              "kana": "タイキョク",
               "morae": [
                 "タ",
                 "イ",
                 "キョ",
-                "ク",
+                "ク"
+              ],
+              "accent": 0,
+              "downstep_kana": "タイキョク",
+              "pitch": "LHHH",
+              "ipa": "taikjokɯ"
+            },
+            {
+              "kana": "シューリョー",
+              "morae": [
                 "シュ",
                 "ー",
                 "リョ",
                 "ー"
               ],
-              "accent": 5,
-              "downstep_kana": "タイキョクシュꜜーリョー",
-              "pitch": "LHHHHLLL",
-              "ipa": "taikjokɯɕɯːɾjoː"
+              "accent": 0,
+              "downstep_kana": "シューリョー",
+              "pitch": "LHHH",
+              "ipa": "ɕɯːɾjoː"
             }
           ]
         }
@@ -7492,7 +5897,7 @@
           "preferred": true,
           "reading": "とんぷーせん",
           "pronunciation": "トンプーセン",
-          "accented_kana": "トンプꜜーセン",
+          "accented_kana": "トンプーセン",
           "ipa": "/toɴpɯːseɴ/",
           "pitch_status": "provisional",
           "phrases": [
@@ -7506,33 +5911,10 @@
                 "セ",
                 "ン"
               ],
-              "accent": 3,
-              "downstep_kana": "トンプꜜーセン",
-              "pitch": "LHHLLL",
-              "ipa": "toɴpɯːseɴ"
-            }
-          ]
-        },
-        {
-          "preferred": false,
-          "reading": "とんぷー",
-          "pronunciation": "トンプー",
-          "accented_kana": "トンプー",
-          "ipa": "/toɴpɯː/",
-          "pitch_status": "provisional",
-          "phrases": [
-            {
-              "kana": "トンプー",
-              "morae": [
-                "ト",
-                "ン",
-                "プ",
-                "ー"
-              ],
               "accent": 0,
-              "downstep_kana": "トンプー",
-              "pitch": "LHHH",
-              "ipa": "toɴpɯː"
+              "downstep_kana": "トンプーセン",
+              "pitch": "LHHHHH",
+              "ipa": "toɴpɯːseɴ"
             }
           ]
         }
@@ -7554,7 +5936,7 @@
           "preferred": true,
           "reading": "なんぷーせん",
           "pronunciation": "ナンプーセン",
-          "accented_kana": "ナンプꜜーセン",
+          "accented_kana": "ナンプーセン",
           "ipa": "/naɴpɯːseɴ/",
           "pitch_status": "provisional",
           "phrases": [
@@ -7568,33 +5950,10 @@
                 "セ",
                 "ン"
               ],
-              "accent": 3,
-              "downstep_kana": "ナンプꜜーセン",
-              "pitch": "LHHLLL",
-              "ipa": "naɴpɯːseɴ"
-            }
-          ]
-        },
-        {
-          "preferred": false,
-          "reading": "なんぷー",
-          "pronunciation": "ナンプー",
-          "accented_kana": "ナンプー",
-          "ipa": "/naɴpɯː/",
-          "pitch_status": "provisional",
-          "phrases": [
-            {
-              "kana": "ナンプー",
-              "morae": [
-                "ナ",
-                "ン",
-                "プ",
-                "ー"
-              ],
               "accent": 0,
-              "downstep_kana": "ナンプー",
-              "pitch": "LHHH",
-              "ipa": "naɴpɯː"
+              "downstep_kana": "ナンプーセン",
+              "pitch": "LHHHHH",
+              "ipa": "naɴpɯːseɴ"
             }
           ]
         }
@@ -7616,7 +5975,7 @@
           "preferred": true,
           "reading": "とんなんせん",
           "pronunciation": "トンナンセン",
-          "accented_kana": "トンナꜜンセン",
+          "accented_kana": "トンナンセン",
           "ipa": "/toɴnaɴseɴ/",
           "pitch_status": "provisional",
           "phrases": [
@@ -7630,9 +5989,9 @@
                 "セ",
                 "ン"
               ],
-              "accent": 3,
-              "downstep_kana": "トンナꜜンセン",
-              "pitch": "LHHLLL",
+              "accent": 0,
+              "downstep_kana": "トンナンセン",
+              "pitch": "LHHHHH",
               "ipa": "toɴnaɴseɴ"
             }
           ]
@@ -7641,7 +6000,7 @@
           "preferred": false,
           "reading": "はんちゃんせん",
           "pronunciation": "ハンチャンセン",
-          "accented_kana": "ハンチャンセꜜン",
+          "accented_kana": "ハンチャンセン",
           "ipa": "/haɴtɕaɴseɴ/",
           "pitch_status": "provisional",
           "phrases": [
@@ -7655,9 +6014,9 @@
                 "セ",
                 "ン"
               ],
-              "accent": 5,
-              "downstep_kana": "ハンチャンセꜜン",
-              "pitch": "LHHHHL",
+              "accent": 0,
+              "downstep_kana": "ハンチャンセン",
+              "pitch": "LHHHHH",
               "ipa": "haɴtɕaɴseɴ"
             }
           ]
@@ -7680,7 +6039,7 @@
           "preferred": true,
           "reading": "いっきょくせん",
           "pronunciation": "イッキョクセン",
-          "accented_kana": "イッキョクꜜセン",
+          "accented_kana": "イッキョクセン",
           "ipa": "/ikkjokɯseɴ/",
           "pitch_status": "provisional",
           "phrases": [
@@ -7694,9 +6053,9 @@
                 "セ",
                 "ン"
               ],
-              "accent": 4,
-              "downstep_kana": "イッキョクꜜセン",
-              "pitch": "LHHHLL",
+              "accent": 0,
+              "downstep_kana": "イッキョクセン",
+              "pitch": "LHHHHH",
               "ipa": "ikkjokɯseɴ"
             }
           ]
@@ -7797,54 +6156,6 @@
               "ipa": "oːɾasɯ"
             }
           ]
-        },
-        {
-          "preferred": false,
-          "reading": "おーらす",
-          "pronunciation": "オーラス",
-          "accented_kana": "オꜜーラス",
-          "ipa": "/oːɾasɯ/",
-          "pitch_status": "provisional",
-          "phrases": [
-            {
-              "kana": "オーラス",
-              "morae": [
-                "オ",
-                "ー",
-                "ラ",
-                "ス"
-              ],
-              "accent": 1,
-              "downstep_kana": "オꜜーラス",
-              "pitch": "HLLL",
-              "ipa": "oːɾasɯ"
-            }
-          ]
-        },
-        {
-          "preferred": false,
-          "reading": "おーるらすと",
-          "pronunciation": "オールラスト",
-          "accented_kana": "オールラꜜスト",
-          "ipa": "/oːɾɯɾasɯto/",
-          "pitch_status": "provisional",
-          "phrases": [
-            {
-              "kana": "オールラスト",
-              "morae": [
-                "オ",
-                "ー",
-                "ル",
-                "ラ",
-                "ス",
-                "ト"
-              ],
-              "accent": 4,
-              "downstep_kana": "オールラꜜスト",
-              "pitch": "LHHHLL",
-              "ipa": "oːɾɯɾasɯto"
-            }
-          ]
         }
       ]
     },
@@ -7880,31 +6191,6 @@
               "downstep_kana": "レンチャン",
               "pitch": "LHHH",
               "ipa": "ɾeɴtɕaɴ"
-            }
-          ]
-        },
-        {
-          "preferred": false,
-          "reading": "おやれんちゃん",
-          "pronunciation": "オヤレンチャン",
-          "accented_kana": "オヤレꜜンチャン",
-          "ipa": "/ojaɾeɴtɕaɴ/",
-          "pitch_status": "provisional",
-          "phrases": [
-            {
-              "kana": "オヤレンチャン",
-              "morae": [
-                "オ",
-                "ヤ",
-                "レ",
-                "ン",
-                "チャ",
-                "ン"
-              ],
-              "accent": 3,
-              "downstep_kana": "オヤレꜜンチャン",
-              "pitch": "LHHLLL",
-              "ipa": "ojaɾeɴtɕaɴ"
             }
           ]
         }
@@ -7982,29 +6268,6 @@
               "ipa": "naɴɲɯː"
             }
           ]
-        },
-        {
-          "preferred": false,
-          "reading": "なんいり",
-          "pronunciation": "ナンイリ",
-          "accented_kana": "ナンイリ",
-          "ipa": "/naɴiɾi/",
-          "pitch_status": "provisional",
-          "phrases": [
-            {
-              "kana": "ナンイリ",
-              "morae": [
-                "ナ",
-                "ン",
-                "イ",
-                "リ"
-              ],
-              "accent": 0,
-              "downstep_kana": "ナンイリ",
-              "pitch": "LHHH",
-              "ipa": "naɴiɾi"
-            }
-          ]
         }
       ]
     },
@@ -8040,52 +6303,6 @@
               "downstep_kana": "シャーニュー",
               "pitch": "LHHH",
               "ipa": "ɕaːɲɯː"
-            }
-          ]
-        },
-        {
-          "preferred": false,
-          "reading": "しゃーいり",
-          "pronunciation": "シャーイリ",
-          "accented_kana": "シャーイリ",
-          "ipa": "/ɕaːiɾi/",
-          "pitch_status": "provisional",
-          "phrases": [
-            {
-              "kana": "シャーイリ",
-              "morae": [
-                "シャ",
-                "ー",
-                "イ",
-                "リ"
-              ],
-              "accent": 0,
-              "downstep_kana": "シャーイリ",
-              "pitch": "LHHH",
-              "ipa": "ɕaːiɾi"
-            }
-          ]
-        },
-        {
-          "preferred": false,
-          "reading": "にしいり",
-          "pronunciation": "ニシイリ",
-          "accented_kana": "ニシイリ",
-          "ipa": "/ɲiɕiiɾi/",
-          "pitch_status": "provisional",
-          "phrases": [
-            {
-              "kana": "ニシイリ",
-              "morae": [
-                "ニ",
-                "シ",
-                "イ",
-                "リ"
-              ],
-              "accent": 0,
-              "downstep_kana": "ニシイリ",
-              "pitch": "LHHH",
-              "ipa": "ɲiɕiiɾi"
             }
           ]
         }
@@ -8125,52 +6342,6 @@
               "ipa": "peːɲɯː"
             }
           ]
-        },
-        {
-          "preferred": false,
-          "reading": "ぺーいり",
-          "pronunciation": "ペーイリ",
-          "accented_kana": "ペーイリ",
-          "ipa": "/peːiɾi/",
-          "pitch_status": "provisional",
-          "phrases": [
-            {
-              "kana": "ペーイリ",
-              "morae": [
-                "ペ",
-                "ー",
-                "イ",
-                "リ"
-              ],
-              "accent": 0,
-              "downstep_kana": "ペーイリ",
-              "pitch": "LHHH",
-              "ipa": "peːiɾi"
-            }
-          ]
-        },
-        {
-          "preferred": false,
-          "reading": "きたいり",
-          "pronunciation": "キタイリ",
-          "accented_kana": "キタイリ",
-          "ipa": "/kitaiɾi/",
-          "pitch_status": "provisional",
-          "phrases": [
-            {
-              "kana": "キタイリ",
-              "morae": [
-                "キ",
-                "タ",
-                "イ",
-                "リ"
-              ],
-              "accent": 0,
-              "downstep_kana": "キタイリ",
-              "pitch": "LHHH",
-              "ipa": "kitaiɾi"
-            }
-          ]
         }
       ]
     },
@@ -8190,7 +6361,7 @@
           "preferred": true,
           "reading": "えんちょうせん",
           "pronunciation": "エンチョーセン",
-          "accented_kana": "エンチョꜜーセン",
+          "accented_kana": "エンチョーセン",
           "ipa": "/eɴtɕoːseɴ/",
           "pitch_status": "provisional",
           "phrases": [
@@ -8204,110 +6375,10 @@
                 "セ",
                 "ン"
               ],
-              "accent": 3,
-              "downstep_kana": "エンチョꜜーセン",
-              "pitch": "LHHLLL",
-              "ipa": "eɴtɕoːseɴ"
-            }
-          ]
-        },
-        {
-          "preferred": false,
-          "reading": "えんちょう",
-          "pronunciation": "エンチョー",
-          "accented_kana": "エンチョー",
-          "ipa": "/eɴtɕoː/",
-          "pitch_status": "provisional",
-          "phrases": [
-            {
-              "kana": "エンチョー",
-              "morae": [
-                "エ",
-                "ン",
-                "チョ",
-                "ー"
-              ],
               "accent": 0,
-              "downstep_kana": "エンチョー",
-              "pitch": "LHHH",
-              "ipa": "eɴtɕoː"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "agariyame",
-      "label": "和了止め",
-      "category": "round",
-      "aliases": [],
-      "reading_references": [
-        "npm",
-        "saikouisen",
-        "tenhou",
-        "jpml"
-      ],
-      "variants": [
-        {
-          "preferred": true,
-          "reading": "あがりやめ",
-          "pronunciation": "アガリヤメ",
-          "accented_kana": "アガリヤメ",
-          "ipa": "/aɡaɾijame/",
-          "pitch_status": "provisional",
-          "phrases": [
-            {
-              "kana": "アガリヤメ",
-              "morae": [
-                "ア",
-                "ガ",
-                "リ",
-                "ヤ",
-                "メ"
-              ],
-              "accent": 0,
-              "downstep_kana": "アガリヤメ",
-              "pitch": "LHHHH",
-              "ipa": "aɡaɾijame"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "tenpai-yame",
-      "label": "聴牌止め",
-      "category": "round",
-      "aliases": [],
-      "reading_references": [
-        "npm",
-        "saikouisen",
-        "tenhou",
-        "jpml"
-      ],
-      "variants": [
-        {
-          "preferred": true,
-          "reading": "てんぱいやめ",
-          "pronunciation": "テンパイヤメ",
-          "accented_kana": "テンパイヤメ",
-          "ipa": "/teɴpaijame/",
-          "pitch_status": "provisional",
-          "phrases": [
-            {
-              "kana": "テンパイヤメ",
-              "morae": [
-                "テ",
-                "ン",
-                "パ",
-                "イ",
-                "ヤ",
-                "メ"
-              ],
-              "accent": 0,
-              "downstep_kana": "テンパイヤメ",
+              "downstep_kana": "エンチョーセン",
               "pitch": "LHHHHH",
-              "ipa": "teɴpaijame"
+              "ipa": "eɴtɕoːseɴ"
             }
           ]
         }
@@ -8346,29 +6417,6 @@
               "ipa": "bakaze"
             }
           ]
-        },
-        {
-          "preferred": false,
-          "reading": "ちゃんふぉん",
-          "pronunciation": "チャンフォン",
-          "accented_kana": "チャンフォꜜン",
-          "ipa": "/tɕaɴɸoɴ/",
-          "pitch_status": "provisional",
-          "phrases": [
-            {
-              "kana": "チャンフォン",
-              "morae": [
-                "チャ",
-                "ン",
-                "フォ",
-                "ン"
-              ],
-              "accent": 3,
-              "downstep_kana": "チャンフォꜜン",
-              "pitch": "LHHL",
-              "ipa": "tɕaɴɸoɴ"
-            }
-          ]
         }
       ]
     },
@@ -8403,29 +6451,6 @@
               "downstep_kana": "ジカゼ",
               "pitch": "LHH",
               "ipa": "dʑikaze"
-            }
-          ]
-        },
-        {
-          "preferred": false,
-          "reading": "めんふぉん",
-          "pronunciation": "メンフォン",
-          "accented_kana": "メンフォꜜン",
-          "ipa": "/meɴɸoɴ/",
-          "pitch_status": "provisional",
-          "phrases": [
-            {
-              "kana": "メンフォン",
-              "morae": [
-                "メ",
-                "ン",
-                "フォ",
-                "ン"
-              ],
-              "accent": 3,
-              "downstep_kana": "メンフォꜜン",
-              "pitch": "LHHL",
-              "ipa": "meɴɸoɴ"
             }
           ]
         }
@@ -8465,55 +6490,6 @@
               "ipa": "dabɯtoɴ"
             }
           ]
-        },
-        {
-          "preferred": false,
-          "reading": "だぶるとん",
-          "pronunciation": "ダブルトン",
-          "accented_kana": "ダブルトꜜン",
-          "ipa": "/dabɯɾɯtoɴ/",
-          "pitch_status": "provisional",
-          "phrases": [
-            {
-              "kana": "ダブルトン",
-              "morae": [
-                "ダ",
-                "ブ",
-                "ル",
-                "ト",
-                "ン"
-              ],
-              "accent": 4,
-              "downstep_kana": "ダブルトꜜン",
-              "pitch": "LHHHL",
-              "ipa": "dabɯɾɯtoɴ"
-            }
-          ]
-        },
-        {
-          "preferred": false,
-          "reading": "れんふぉんとん",
-          "pronunciation": "レンフォントン",
-          "accented_kana": "レンフォントꜜン",
-          "ipa": "/ɾeɴɸoɴtoɴ/",
-          "pitch_status": "provisional",
-          "phrases": [
-            {
-              "kana": "レンフォントン",
-              "morae": [
-                "レ",
-                "ン",
-                "フォ",
-                "ン",
-                "ト",
-                "ン"
-              ],
-              "accent": 5,
-              "downstep_kana": "レンフォントꜜン",
-              "pitch": "LHHHHL",
-              "ipa": "ɾeɴɸoɴtoɴ"
-            }
-          ]
         }
       ]
     },
@@ -8551,55 +6527,6 @@
               "ipa": "dabɯnaɴ"
             }
           ]
-        },
-        {
-          "preferred": false,
-          "reading": "だぶるなん",
-          "pronunciation": "ダブルナン",
-          "accented_kana": "ダブルナꜜン",
-          "ipa": "/dabɯɾɯnaɴ/",
-          "pitch_status": "provisional",
-          "phrases": [
-            {
-              "kana": "ダブルナン",
-              "morae": [
-                "ダ",
-                "ブ",
-                "ル",
-                "ナ",
-                "ン"
-              ],
-              "accent": 4,
-              "downstep_kana": "ダブルナꜜン",
-              "pitch": "LHHHL",
-              "ipa": "dabɯɾɯnaɴ"
-            }
-          ]
-        },
-        {
-          "preferred": false,
-          "reading": "れんふぉんなん",
-          "pronunciation": "レンフォンナン",
-          "accented_kana": "レンフォンナꜜン",
-          "ipa": "/ɾeɴɸoɴnaɴ/",
-          "pitch_status": "provisional",
-          "phrases": [
-            {
-              "kana": "レンフォンナン",
-              "morae": [
-                "レ",
-                "ン",
-                "フォ",
-                "ン",
-                "ナ",
-                "ン"
-              ],
-              "accent": 5,
-              "downstep_kana": "レンフォンナꜜン",
-              "pitch": "LHHHHL",
-              "ipa": "ɾeɴɸoɴnaɴ"
-            }
-          ]
         }
       ]
     },
@@ -8619,7 +6546,7 @@
           "preferred": true,
           "reading": "だぶしゃー",
           "pronunciation": "ダブシャー",
-          "accented_kana": "ダブシャー",
+          "accented_kana": "ダブꜜシャー",
           "ipa": "/dabɯɕaː/",
           "pitch_status": "provisional",
           "phrases": [
@@ -8631,34 +6558,10 @@
                 "シャ",
                 "ー"
               ],
-              "accent": 0,
-              "downstep_kana": "ダブシャー",
-              "pitch": "LHHH",
+              "accent": 2,
+              "downstep_kana": "ダブꜜシャー",
+              "pitch": "LHLL",
               "ipa": "dabɯɕaː"
-            }
-          ]
-        },
-        {
-          "preferred": false,
-          "reading": "だぶるしゃー",
-          "pronunciation": "ダブルシャー",
-          "accented_kana": "ダブルシャꜜー",
-          "ipa": "/dabɯɾɯɕaː/",
-          "pitch_status": "provisional",
-          "phrases": [
-            {
-              "kana": "ダブルシャー",
-              "morae": [
-                "ダ",
-                "ブ",
-                "ル",
-                "シャ",
-                "ー"
-              ],
-              "accent": 4,
-              "downstep_kana": "ダブルシャꜜー",
-              "pitch": "LHHHL",
-              "ipa": "dabɯɾɯɕaː"
             }
           ]
         }
@@ -8680,7 +6583,7 @@
           "preferred": true,
           "reading": "だぶぺー",
           "pronunciation": "ダブペー",
-          "accented_kana": "ダブペー",
+          "accented_kana": "ダブꜜペー",
           "ipa": "/dabɯpeː/",
           "pitch_status": "provisional",
           "phrases": [
@@ -8692,34 +6595,10 @@
                 "ペ",
                 "ー"
               ],
-              "accent": 0,
-              "downstep_kana": "ダブペー",
-              "pitch": "LHHH",
+              "accent": 2,
+              "downstep_kana": "ダブꜜペー",
+              "pitch": "LHLL",
               "ipa": "dabɯpeː"
-            }
-          ]
-        },
-        {
-          "preferred": false,
-          "reading": "だぶるぺー",
-          "pronunciation": "ダブルペー",
-          "accented_kana": "ダブルペꜜー",
-          "ipa": "/dabɯɾɯpeː/",
-          "pitch_status": "provisional",
-          "phrases": [
-            {
-              "kana": "ダブルペー",
-              "morae": [
-                "ダ",
-                "ブ",
-                "ル",
-                "ペ",
-                "ー"
-              ],
-              "accent": 4,
-              "downstep_kana": "ダブルペꜜー",
-              "pitch": "LHHHL",
-              "ipa": "dabɯɾɯpeː"
             }
           ]
         }
@@ -8738,27 +6617,6 @@
       "variants": [
         {
           "preferred": true,
-          "reading": "どら",
-          "pronunciation": "ドラ",
-          "accented_kana": "ドꜜラ",
-          "ipa": "/doɾa/",
-          "pitch_status": "provisional",
-          "phrases": [
-            {
-              "kana": "ドラ",
-              "morae": [
-                "ド",
-                "ラ"
-              ],
-              "accent": 1,
-              "downstep_kana": "ドꜜラ",
-              "pitch": "HL",
-              "ipa": "doɾa"
-            }
-          ]
-        },
-        {
-          "preferred": false,
           "reading": "どら",
           "pronunciation": "ドラ",
           "accented_kana": "ドラ",
@@ -8795,7 +6653,7 @@
           "preferred": true,
           "reading": "おもてどら",
           "pronunciation": "オモテドラ",
-          "accented_kana": "オモテドꜜラ",
+          "accented_kana": "オモテドラ",
           "ipa": "/omotedoɾa/",
           "pitch_status": "provisional",
           "phrases": [
@@ -8808,9 +6666,9 @@
                 "ド",
                 "ラ"
               ],
-              "accent": 4,
-              "downstep_kana": "オモテドꜜラ",
-              "pitch": "LHHHL",
+              "accent": 0,
+              "downstep_kana": "オモテドラ",
+              "pitch": "LHHHH",
               "ipa": "omotedoɾa"
             }
           ]
@@ -8850,29 +6708,6 @@
               "ipa": "ɯɾadoɾa"
             }
           ]
-        },
-        {
-          "preferred": false,
-          "reading": "うらどら",
-          "pronunciation": "ウラドラ",
-          "accented_kana": "ウラドꜜラ",
-          "ipa": "/ɯɾadoɾa/",
-          "pitch_status": "provisional",
-          "phrases": [
-            {
-              "kana": "ウラドラ",
-              "morae": [
-                "ウ",
-                "ラ",
-                "ド",
-                "ラ"
-              ],
-              "accent": 3,
-              "downstep_kana": "ウラドꜜラ",
-              "pitch": "LHHL",
-              "ipa": "ɯɾadoɾa"
-            }
-          ]
         }
       ]
     },
@@ -8909,29 +6744,6 @@
               "ipa": "kaɴdoɾa"
             }
           ]
-        },
-        {
-          "preferred": false,
-          "reading": "かんどら",
-          "pronunciation": "カンドラ",
-          "accented_kana": "カンドꜜラ",
-          "ipa": "/kaɴdoɾa/",
-          "pitch_status": "provisional",
-          "phrases": [
-            {
-              "kana": "カンドラ",
-              "morae": [
-                "カ",
-                "ン",
-                "ド",
-                "ラ"
-              ],
-              "accent": 3,
-              "downstep_kana": "カンドꜜラ",
-              "pitch": "LHHL",
-              "ipa": "kaɴdoɾa"
-            }
-          ]
         }
       ]
     },
@@ -8948,31 +6760,6 @@
       "variants": [
         {
           "preferred": true,
-          "reading": "かんうらどら",
-          "pronunciation": "カンウラドラ",
-          "accented_kana": "カンウラドꜜラ",
-          "ipa": "/kaɴɯɾadoɾa/",
-          "pitch_status": "provisional",
-          "phrases": [
-            {
-              "kana": "カンウラドラ",
-              "morae": [
-                "カ",
-                "ン",
-                "ウ",
-                "ラ",
-                "ド",
-                "ラ"
-              ],
-              "accent": 5,
-              "downstep_kana": "カンウラドꜜラ",
-              "pitch": "LHHHHL",
-              "ipa": "kaɴɯɾadoɾa"
-            }
-          ]
-        },
-        {
-          "preferred": false,
           "reading": "かんうら",
           "pronunciation": "カンウラ",
           "accented_kana": "カンウラ",
@@ -8991,6 +6778,31 @@
               "downstep_kana": "カンウラ",
               "pitch": "LHHH",
               "ipa": "kaɴɯɾa"
+            }
+          ]
+        },
+        {
+          "preferred": false,
+          "reading": "かんうらどら",
+          "pronunciation": "カンウラドラ",
+          "accented_kana": "カンウラꜜドラ",
+          "ipa": "/kaɴɯɾadoɾa/",
+          "pitch_status": "provisional",
+          "phrases": [
+            {
+              "kana": "カンウラドラ",
+              "morae": [
+                "カ",
+                "ン",
+                "ウ",
+                "ラ",
+                "ド",
+                "ラ"
+              ],
+              "accent": 4,
+              "downstep_kana": "カンウラꜜドラ",
+              "pitch": "LHHHLL",
+              "ipa": "kaɴɯɾadoɾa"
             }
           ]
         }
@@ -9034,7 +6846,7 @@
           "preferred": false,
           "reading": "あかどら",
           "pronunciation": "アカドラ",
-          "accented_kana": "アカドꜜラ",
+          "accented_kana": "アカꜜドラ",
           "ipa": "/akadoɾa/",
           "pitch_status": "provisional",
           "phrases": [
@@ -9046,9 +6858,9 @@
                 "ド",
                 "ラ"
               ],
-              "accent": 3,
-              "downstep_kana": "アカドꜜラ",
-              "pitch": "LHHL",
+              "accent": 2,
+              "downstep_kana": "アカꜜドラ",
+              "pitch": "LHLL",
               "ipa": "akadoɾa"
             }
           ]
@@ -9114,7 +6926,7 @@
           "preferred": false,
           "reading": "ぺーどら",
           "pronunciation": "ペードラ",
-          "accented_kana": "ペードꜜラ",
+          "accented_kana": "ペードラ",
           "ipa": "/peːdoɾa/",
           "pitch_status": "provisional",
           "phrases": [
@@ -9126,33 +6938,10 @@
                 "ド",
                 "ラ"
               ],
-              "accent": 3,
-              "downstep_kana": "ペードꜜラ",
-              "pitch": "LHHL",
+              "accent": 0,
+              "downstep_kana": "ペードラ",
+              "pitch": "LHHH",
               "ipa": "peːdoɾa"
-            }
-          ]
-        },
-        {
-          "preferred": false,
-          "reading": "きたどら",
-          "pronunciation": "キタドラ",
-          "accented_kana": "キタドꜜラ",
-          "ipa": "/kitadoɾa/",
-          "pitch_status": "provisional",
-          "phrases": [
-            {
-              "kana": "キタドラ",
-              "morae": [
-                "キ",
-                "タ",
-                "ド",
-                "ラ"
-              ],
-              "accent": 3,
-              "downstep_kana": "キタドꜜラ",
-              "pitch": "LHHL",
-              "ipa": "kitadoɾa"
             }
           ]
         }
@@ -9190,49 +6979,298 @@
               "ipa": "hoɴba"
             }
           ]
-        },
+        }
+      ]
+    },
+    {
+      "id": "honba-1",
+      "label": "1本場",
+      "category": "dora",
+      "aliases": [],
+      "reading_references": [
+        "tenhou",
+        "npm",
+        "jpml"
+      ],
+      "variants": [
         {
-          "preferred": false,
-          "reading": "つみぼう",
-          "pronunciation": "ツミボー",
-          "accented_kana": "ツミボー",
-          "ipa": "/tsɯmiboː/",
+          "preferred": true,
+          "reading": "いっぽんば",
+          "pronunciation": "イッポンバ",
+          "accented_kana": "イッポꜜンバ",
+          "ipa": "/ippoɴba/",
           "pitch_status": "provisional",
           "phrases": [
             {
-              "kana": "ツミボー",
+              "kana": "イッポンバ",
               "morae": [
-                "ツ",
-                "ミ",
-                "ボ",
-                "ー"
+                "イ",
+                "ッ",
+                "ポ",
+                "ン",
+                "バ"
               ],
-              "accent": 0,
-              "downstep_kana": "ツミボー",
-              "pitch": "LHHH",
-              "ipa": "tsɯmiboː"
+              "accent": 3,
+              "downstep_kana": "イッポꜜンバ",
+              "pitch": "LHHLL",
+              "ipa": "ippoɴba"
             }
           ]
-        },
+        }
+      ]
+    },
+    {
+      "id": "honba-2",
+      "label": "2本場",
+      "category": "dora",
+      "aliases": [],
+      "reading_references": [
+        "tenhou",
+        "npm",
+        "jpml"
+      ],
+      "variants": [
         {
-          "preferred": false,
-          "reading": "しゃぼー",
-          "pronunciation": "シャボー",
-          "accented_kana": "シャボー",
-          "ipa": "/ɕaboː/",
+          "preferred": true,
+          "reading": "にほんば",
+          "pronunciation": "ニホンバ",
+          "accented_kana": "ニホꜜンバ",
+          "ipa": "/ɲihoɴba/",
           "pitch_status": "provisional",
           "phrases": [
             {
-              "kana": "シャボー",
+              "kana": "ニホンバ",
               "morae": [
-                "シャ",
-                "ボ",
-                "ー"
+                "ニ",
+                "ホ",
+                "ン",
+                "バ"
               ],
-              "accent": 0,
-              "downstep_kana": "シャボー",
-              "pitch": "LHH",
-              "ipa": "ɕaboː"
+              "accent": 2,
+              "downstep_kana": "ニホꜜンバ",
+              "pitch": "LHLL",
+              "ipa": "ɲihoɴba"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "honba-3",
+      "label": "3本場",
+      "category": "dora",
+      "aliases": [],
+      "reading_references": [
+        "tenhou",
+        "npm",
+        "jpml"
+      ],
+      "variants": [
+        {
+          "preferred": true,
+          "reading": "さんほんば",
+          "pronunciation": "サンホンバ",
+          "accented_kana": "サンホꜜンバ",
+          "ipa": "/saɴhoɴba/",
+          "pitch_status": "provisional",
+          "phrases": [
+            {
+              "kana": "サンホンバ",
+              "morae": [
+                "サ",
+                "ン",
+                "ホ",
+                "ン",
+                "バ"
+              ],
+              "accent": 3,
+              "downstep_kana": "サンホꜜンバ",
+              "pitch": "LHHLL",
+              "ipa": "saɴhoɴba"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "honba-4",
+      "label": "4本場",
+      "category": "dora",
+      "aliases": [],
+      "reading_references": [
+        "tenhou",
+        "npm",
+        "jpml"
+      ],
+      "variants": [
+        {
+          "preferred": true,
+          "reading": "よんほんば",
+          "pronunciation": "ヨンホンバ",
+          "accented_kana": "ヨンホꜜンバ",
+          "ipa": "/joɴhoɴba/",
+          "pitch_status": "provisional",
+          "phrases": [
+            {
+              "kana": "ヨンホンバ",
+              "morae": [
+                "ヨ",
+                "ン",
+                "ホ",
+                "ン",
+                "バ"
+              ],
+              "accent": 3,
+              "downstep_kana": "ヨンホꜜンバ",
+              "pitch": "LHHLL",
+              "ipa": "joɴhoɴba"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "honba-5",
+      "label": "5本場",
+      "category": "dora",
+      "aliases": [],
+      "reading_references": [
+        "tenhou",
+        "npm",
+        "jpml"
+      ],
+      "variants": [
+        {
+          "preferred": true,
+          "reading": "ごほんば",
+          "pronunciation": "ゴホンバ",
+          "accented_kana": "ゴホꜜンバ",
+          "ipa": "/ɡohoɴba/",
+          "pitch_status": "provisional",
+          "phrases": [
+            {
+              "kana": "ゴホンバ",
+              "morae": [
+                "ゴ",
+                "ホ",
+                "ン",
+                "バ"
+              ],
+              "accent": 2,
+              "downstep_kana": "ゴホꜜンバ",
+              "pitch": "LHLL",
+              "ipa": "ɡohoɴba"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "honba-6",
+      "label": "6本場",
+      "category": "dora",
+      "aliases": [],
+      "reading_references": [
+        "tenhou",
+        "npm",
+        "jpml"
+      ],
+      "variants": [
+        {
+          "preferred": true,
+          "reading": "ろくほんば",
+          "pronunciation": "ロクホンバ",
+          "accented_kana": "ロクホꜜンバ",
+          "ipa": "/ɾokɯhoɴba/",
+          "pitch_status": "provisional",
+          "phrases": [
+            {
+              "kana": "ロクホンバ",
+              "morae": [
+                "ロ",
+                "ク",
+                "ホ",
+                "ン",
+                "バ"
+              ],
+              "accent": 3,
+              "downstep_kana": "ロクホꜜンバ",
+              "pitch": "LHHLL",
+              "ipa": "ɾokɯhoɴba"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "honba-7",
+      "label": "7本場",
+      "category": "dora",
+      "aliases": [],
+      "reading_references": [
+        "tenhou",
+        "npm",
+        "jpml"
+      ],
+      "variants": [
+        {
+          "preferred": true,
+          "reading": "ななほんば",
+          "pronunciation": "ナナホンバ",
+          "accented_kana": "ナナホꜜンバ",
+          "ipa": "/nanahoɴba/",
+          "pitch_status": "provisional",
+          "phrases": [
+            {
+              "kana": "ナナホンバ",
+              "morae": [
+                "ナ",
+                "ナ",
+                "ホ",
+                "ン",
+                "バ"
+              ],
+              "accent": 3,
+              "downstep_kana": "ナナホꜜンバ",
+              "pitch": "LHHLL",
+              "ipa": "nanahoɴba"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "honba-8",
+      "label": "8本場",
+      "category": "dora",
+      "aliases": [],
+      "reading_references": [
+        "tenhou",
+        "npm",
+        "jpml"
+      ],
+      "variants": [
+        {
+          "preferred": true,
+          "reading": "はちほんば",
+          "pronunciation": "ハチホンバ",
+          "accented_kana": "ハチホꜜンバ",
+          "ipa": "/hatɕihoɴba/",
+          "pitch_status": "provisional",
+          "phrases": [
+            {
+              "kana": "ハチホンバ",
+              "morae": [
+                "ハ",
+                "チ",
+                "ホ",
+                "ン",
+                "バ"
+              ],
+              "accent": 3,
+              "downstep_kana": "ハチホꜜンバ",
+              "pitch": "LHHLL",
+              "ipa": "hatɕihoɴba"
             }
           ]
         }
@@ -9271,31 +7309,6 @@
               "ipa": "kjoːtakɯ"
             }
           ]
-        },
-        {
-          "preferred": false,
-          "reading": "きょうたくぼう",
-          "pronunciation": "キョータクボー",
-          "accented_kana": "キョータクボꜜー",
-          "ipa": "/kjoːtakɯboː/",
-          "pitch_status": "provisional",
-          "phrases": [
-            {
-              "kana": "キョータクボー",
-              "morae": [
-                "キョ",
-                "ー",
-                "タ",
-                "ク",
-                "ボ",
-                "ー"
-              ],
-              "accent": 5,
-              "downstep_kana": "キョータクボꜜー",
-              "pitch": "LHHHHL",
-              "ipa": "kjoːtakɯboː"
-            }
-          ]
         }
       ]
     },
@@ -9314,7 +7327,7 @@
           "preferred": true,
           "reading": "やくなし",
           "pronunciation": "ヤクナシ",
-          "accented_kana": "ヤクꜜナシ",
+          "accented_kana": "ヤクナシ",
           "ipa": "/jakɯnaɕi/",
           "pitch_status": "provisional",
           "phrases": [
@@ -9326,9 +7339,9 @@
                 "ナ",
                 "シ"
               ],
-              "accent": 2,
-              "downstep_kana": "ヤクꜜナシ",
-              "pitch": "LHLL",
+              "accent": 0,
+              "downstep_kana": "ヤクナシ",
+              "pitch": "LHHH",
               "ipa": "jakɯnaɕi"
             }
           ]
@@ -9381,26 +7394,35 @@
         {
           "preferred": true,
           "reading": "たいきょくかいし",
-          "pronunciation": "タイキョクカイシ",
-          "accented_kana": "タイキョクカꜜイシ",
-          "ipa": "/taikjokɯkaiɕi/",
+          "pronunciation": "タイキョク カイシ",
+          "accented_kana": "タイキョク カイシ",
+          "ipa": "/taikjokɯ kaiɕi/",
           "pitch_status": "provisional",
           "phrases": [
             {
-              "kana": "タイキョクカイシ",
+              "kana": "タイキョク",
               "morae": [
                 "タ",
                 "イ",
                 "キョ",
-                "ク",
+                "ク"
+              ],
+              "accent": 0,
+              "downstep_kana": "タイキョク",
+              "pitch": "LHHH",
+              "ipa": "taikjokɯ"
+            },
+            {
+              "kana": "カイシ",
+              "morae": [
                 "カ",
                 "イ",
                 "シ"
               ],
-              "accent": 5,
-              "downstep_kana": "タイキョクカꜜイシ",
-              "pitch": "LHHHHLL",
-              "ipa": "taikjokɯkaiɕi"
+              "accent": 0,
+              "downstep_kana": "カイシ",
+              "pitch": "LHH",
+              "ipa": "kaiɕi"
             }
           ]
         }
@@ -9416,24 +7438,33 @@
         {
           "preferred": true,
           "reading": "きょくかいし",
-          "pronunciation": "キョクカイシ",
-          "accented_kana": "キョクカꜜイシ",
-          "ipa": "/kjokɯkaiɕi/",
+          "pronunciation": "キョク カイシ",
+          "accented_kana": "キョꜜク カイシ",
+          "ipa": "/kjokɯ kaiɕi/",
           "pitch_status": "provisional",
           "phrases": [
             {
-              "kana": "キョクカイシ",
+              "kana": "キョク",
               "morae": [
                 "キョ",
-                "ク",
+                "ク"
+              ],
+              "accent": 1,
+              "downstep_kana": "キョꜜク",
+              "pitch": "HL",
+              "ipa": "kjokɯ"
+            },
+            {
+              "kana": "カイシ",
+              "morae": [
                 "カ",
                 "イ",
                 "シ"
               ],
-              "accent": 3,
-              "downstep_kana": "キョクカꜜイシ",
-              "pitch": "LHHLL",
-              "ipa": "kjokɯkaiɕi"
+              "accent": 0,
+              "downstep_kana": "カイシ",
+              "pitch": "LHH",
+              "ipa": "kaiɕi"
             }
           ]
         }
@@ -9449,27 +7480,36 @@
         {
           "preferred": true,
           "reading": "たいきょくしゅうりょう",
-          "pronunciation": "タイキョクシューリョー",
-          "accented_kana": "タイキョクシュꜜーリョー",
-          "ipa": "/taikjokɯɕɯːɾjoː/",
+          "pronunciation": "タイキョク シューリョー",
+          "accented_kana": "タイキョク シューリョー",
+          "ipa": "/taikjokɯ ɕɯːɾjoː/",
           "pitch_status": "provisional",
           "phrases": [
             {
-              "kana": "タイキョクシューリョー",
+              "kana": "タイキョク",
               "morae": [
                 "タ",
                 "イ",
                 "キョ",
-                "ク",
+                "ク"
+              ],
+              "accent": 0,
+              "downstep_kana": "タイキョク",
+              "pitch": "LHHH",
+              "ipa": "taikjokɯ"
+            },
+            {
+              "kana": "シューリョー",
+              "morae": [
                 "シュ",
                 "ー",
                 "リョ",
                 "ー"
               ],
-              "accent": 5,
-              "downstep_kana": "タイキョクシュꜜーリョー",
-              "pitch": "LHHHHLLL",
-              "ipa": "taikjokɯɕɯːɾjoː"
+              "accent": 0,
+              "downstep_kana": "シューリョー",
+              "pitch": "LHHH",
+              "ipa": "ɕɯːɾjoː"
             }
           ]
         }
@@ -9557,7 +7597,7 @@
           "preferred": true,
           "reading": "ありがとうございました",
           "pronunciation": "アリガトー ゴザイマシタ",
-          "accented_kana": "アリꜜガトー ゴザイマシꜜタ",
+          "accented_kana": "アリꜜガトー ゴザイマꜜシタ",
           "ipa": "/aɾiɡatoː ɡozaimaɕita/",
           "pitch_status": "provisional",
           "phrases": [
@@ -9585,9 +7625,9 @@
                 "シ",
                 "タ"
               ],
-              "accent": 5,
-              "downstep_kana": "ゴザイマシꜜタ",
-              "pitch": "LHHHHL",
+              "accent": 4,
+              "downstep_kana": "ゴザイマꜜシタ",
+              "pitch": "LHHHLL",
               "ipa": "ɡozaimaɕita"
             }
           ]
@@ -9595,37 +7635,28 @@
         {
           "preferred": false,
           "reading": "おつかれさまでした",
-          "pronunciation": "オツカレサマ デシタ",
-          "accented_kana": "オツカレサꜜマ デꜜシタ",
-          "ipa": "/otsɯkaɾesama deɕita/",
+          "pronunciation": "オツカレサマデシタ",
+          "accented_kana": "オツカレサマデꜜシタ",
+          "ipa": "/otsɯkaɾesamadeɕita/",
           "pitch_status": "provisional",
           "phrases": [
             {
-              "kana": "オツカレサマ",
+              "kana": "オツカレサマデシタ",
               "morae": [
                 "オ",
                 "ツ",
                 "カ",
                 "レ",
                 "サ",
-                "マ"
-              ],
-              "accent": 5,
-              "downstep_kana": "オツカレサꜜマ",
-              "pitch": "LHHHHL",
-              "ipa": "otsɯkaɾesama"
-            },
-            {
-              "kana": "デシタ",
-              "morae": [
+                "マ",
                 "デ",
                 "シ",
                 "タ"
               ],
-              "accent": 1,
-              "downstep_kana": "デꜜシタ",
-              "pitch": "HLL",
-              "ipa": "deɕita"
+              "accent": 7,
+              "downstep_kana": "オツカレサマデꜜシタ",
+              "pitch": "LHHHHHHLL",
+              "ipa": "otsɯkaɾesamadeɕita"
             }
           ]
         }
@@ -9742,28 +7773,6 @@
               "ipa": "saɴi"
             }
           ]
-        },
-        {
-          "preferred": false,
-          "reading": "さんちゃ",
-          "pronunciation": "サンチャ",
-          "accented_kana": "サꜜンチャ",
-          "ipa": "/saɴtɕa/",
-          "pitch_status": "provisional",
-          "phrases": [
-            {
-              "kana": "サンチャ",
-              "morae": [
-                "サ",
-                "ン",
-                "チャ"
-              ],
-              "accent": 1,
-              "downstep_kana": "サꜜンチャ",
-              "pitch": "HLL",
-              "ipa": "saɴtɕa"
-            }
-          ]
         }
       ]
     },
@@ -9814,28 +7823,6 @@
               "downstep_kana": "ラꜜス",
               "pitch": "HL",
               "ipa": "ɾasɯ"
-            }
-          ]
-        },
-        {
-          "preferred": false,
-          "reading": "よんちゃ",
-          "pronunciation": "ヨンチャ",
-          "accented_kana": "ヨꜜンチャ",
-          "ipa": "/joɴtɕa/",
-          "pitch_status": "provisional",
-          "phrases": [
-            {
-              "kana": "ヨンチャ",
-              "morae": [
-                "ヨ",
-                "ン",
-                "チャ"
-              ],
-              "accent": 1,
-              "downstep_kana": "ヨꜜンチャ",
-              "pitch": "HLL",
-              "ipa": "joɴtɕa"
             }
           ]
         }
@@ -9904,29 +7891,6 @@
               "ipa": "naɴba"
             }
           ]
-        },
-        {
-          "preferred": false,
-          "reading": "なんちゃん",
-          "pronunciation": "ナンチャン",
-          "accented_kana": "ナンチャン",
-          "ipa": "/naɴtɕaɴ/",
-          "pitch_status": "provisional",
-          "phrases": [
-            {
-              "kana": "ナンチャン",
-              "morae": [
-                "ナ",
-                "ン",
-                "チャ",
-                "ン"
-              ],
-              "accent": 0,
-              "downstep_kana": "ナンチャン",
-              "pitch": "LHHH",
-              "ipa": "naɴtɕaɴ"
-            }
-          ]
         }
       ]
     },
@@ -9959,29 +7923,6 @@
               "downstep_kana": "トンバ",
               "pitch": "LHH",
               "ipa": "toɴba"
-            }
-          ]
-        },
-        {
-          "preferred": false,
-          "reading": "とんちゃん",
-          "pronunciation": "トンチャン",
-          "accented_kana": "トンチャン",
-          "ipa": "/toɴtɕaɴ/",
-          "pitch_status": "provisional",
-          "phrases": [
-            {
-              "kana": "トンチャン",
-              "morae": [
-                "ト",
-                "ン",
-                "チャ",
-                "ン"
-              ],
-              "accent": 0,
-              "downstep_kana": "トンチャン",
-              "pitch": "LHHH",
-              "ipa": "toɴtɕaɴ"
             }
           ]
         }
@@ -10018,29 +7959,6 @@
               "ipa": "ɕaːba"
             }
           ]
-        },
-        {
-          "preferred": false,
-          "reading": "しゃーちゃん",
-          "pronunciation": "シャーチャン",
-          "accented_kana": "シャーチャン",
-          "ipa": "/ɕaːtɕaɴ/",
-          "pitch_status": "provisional",
-          "phrases": [
-            {
-              "kana": "シャーチャン",
-              "morae": [
-                "シャ",
-                "ー",
-                "チャ",
-                "ン"
-              ],
-              "accent": 0,
-              "downstep_kana": "シャーチャン",
-              "pitch": "LHHH",
-              "ipa": "ɕaːtɕaɴ"
-            }
-          ]
         }
       ]
     },
@@ -10075,29 +7993,6 @@
               "ipa": "peːba"
             }
           ]
-        },
-        {
-          "preferred": false,
-          "reading": "ぺーちゃん",
-          "pronunciation": "ペーチャン",
-          "accented_kana": "ペーチャン",
-          "ipa": "/peːtɕaɴ/",
-          "pitch_status": "provisional",
-          "phrases": [
-            {
-              "kana": "ペーチャン",
-              "morae": [
-                "ペ",
-                "ー",
-                "チャ",
-                "ン"
-              ],
-              "accent": 0,
-              "downstep_kana": "ペーチャン",
-              "pitch": "LHHH",
-              "ipa": "peːtɕaɴ"
-            }
-          ]
         }
       ]
     },
@@ -10115,7 +8010,7 @@
           "preferred": true,
           "reading": "おーらすおやのあがり",
           "pronunciation": "オーラス オヤノ アガリ",
-          "accented_kana": "オーラス オヤꜜノ アガリ",
+          "accented_kana": "オーラス オヤノ アガリ",
           "ipa": "/oːɾasɯ ojano aɡaɾi/",
           "pitch_status": "provisional",
           "phrases": [
@@ -10139,9 +8034,9 @@
                 "ヤ",
                 "ノ"
               ],
-              "accent": 2,
-              "downstep_kana": "オヤꜜノ",
-              "pitch": "LHL",
+              "accent": 0,
+              "downstep_kana": "オヤノ",
+              "pitch": "LHH",
               "ipa": "ojano"
             },
             {
@@ -10155,6 +8050,28 @@
               "downstep_kana": "アガリ",
               "pitch": "LHH",
               "ipa": "aɡaɾi"
+            }
+          ]
+        },
+        {
+          "preferred": false,
+          "reading": "まくり",
+          "pronunciation": "マクリ",
+          "accented_kana": "マクリꜜ",
+          "ipa": "/makɯɾi/",
+          "pitch_status": "provisional",
+          "phrases": [
+            {
+              "kana": "マクリ",
+              "morae": [
+                "マ",
+                "ク",
+                "リ"
+              ],
+              "accent": 3,
+              "downstep_kana": "マクリꜜ",
+              "pitch": "LHH",
+              "ipa": "makɯɾi"
             }
           ]
         }
@@ -10221,7 +8138,7 @@
           "preferred": true,
           "reading": "じきょく",
           "pronunciation": "ジキョク",
-          "accented_kana": "ジキョク",
+          "accented_kana": "ジꜜキョク",
           "ipa": "/dʑikjokɯ/",
           "pitch_status": "provisional",
           "phrases": [
@@ -10232,9 +8149,9 @@
                 "キョ",
                 "ク"
               ],
-              "accent": 0,
-              "downstep_kana": "ジキョク",
-              "pitch": "LHH",
+              "accent": 1,
+              "downstep_kana": "ジꜜキョク",
+              "pitch": "HLL",
               "ipa": "dʑikjokɯ"
             }
           ]
@@ -10327,7 +8244,7 @@
           "preferred": true,
           "reading": "てんぱいしました",
           "pronunciation": "テンパイ シマシタ",
-          "accented_kana": "テンパイ シマꜜシタ",
+          "accented_kana": "テꜜンパイ シマꜜシタ",
           "ipa": "/teɴpai ɕimaɕita/",
           "pitch_status": "provisional",
           "phrases": [
@@ -10339,9 +8256,9 @@
                 "パ",
                 "イ"
               ],
-              "accent": 0,
-              "downstep_kana": "テンパイ",
-              "pitch": "LHHH",
+              "accent": 1,
+              "downstep_kana": "テꜜンパイ",
+              "pitch": "HLLL",
               "ipa": "teɴpai"
             },
             {
@@ -10412,7 +8329,7 @@
           "preferred": true,
           "reading": "てんぱいです",
           "pronunciation": "テンパイデス",
-          "accented_kana": "テンパイデꜜス",
+          "accented_kana": "テꜜンパイデス",
           "ipa": "/teɴpaidesɯ/",
           "pitch_status": "provisional",
           "phrases": [
@@ -10426,34 +8343,9 @@
                 "デ",
                 "ス"
               ],
-              "accent": 5,
-              "downstep_kana": "テンパイデꜜス",
-              "pitch": "LHHHHL",
-              "ipa": "teɴpaidesɯ"
-            }
-          ]
-        },
-        {
-          "preferred": false,
-          "reading": "てんぱいです",
-          "pronunciation": "テンパイデス",
-          "accented_kana": "テンパイデス",
-          "ipa": "/teɴpaidesɯ/",
-          "pitch_status": "provisional",
-          "phrases": [
-            {
-              "kana": "テンパイデス",
-              "morae": [
-                "テ",
-                "ン",
-                "パ",
-                "イ",
-                "デ",
-                "ス"
-              ],
-              "accent": 0,
-              "downstep_kana": "テンパイデス",
-              "pitch": "LHHHHH",
+              "accent": 1,
+              "downstep_kana": "テꜜンパイデス",
+              "pitch": "HLLLLL",
               "ipa": "teɴpaidesɯ"
             }
           ]
@@ -10509,6 +8401,31 @@
       "variants": [
         {
           "preferred": true,
+          "reading": "すーかいかん",
+          "pronunciation": "スーカイカン",
+          "accented_kana": "スーカꜜイカン",
+          "ipa": "/sɯːkaikaɴ/",
+          "pitch_status": "provisional",
+          "phrases": [
+            {
+              "kana": "スーカイカン",
+              "morae": [
+                "ス",
+                "ー",
+                "カ",
+                "イ",
+                "カ",
+                "ン"
+              ],
+              "accent": 3,
+              "downstep_kana": "スーカꜜイカン",
+              "pitch": "LHHLLL",
+              "ipa": "sɯːkaikaɴ"
+            }
+          ]
+        },
+        {
+          "preferred": false,
           "reading": "すーかんさんら",
           "pronunciation": "スーカンサンラ",
           "accented_kana": "スーカンサꜜンラ",
@@ -10586,31 +8503,6 @@
               "ipa": "sɯːkaɴsaɴɾjoː"
             }
           ]
-        },
-        {
-          "preferred": false,
-          "reading": "すーかいかん",
-          "pronunciation": "スーカイカン",
-          "accented_kana": "スーカꜜイカン",
-          "ipa": "/sɯːkaikaɴ/",
-          "pitch_status": "provisional",
-          "phrases": [
-            {
-              "kana": "スーカイカン",
-              "morae": [
-                "ス",
-                "ー",
-                "カ",
-                "イ",
-                "カ",
-                "ン"
-              ],
-              "accent": 3,
-              "downstep_kana": "スーカꜜイカン",
-              "pitch": "LHHLLL",
-              "ipa": "sɯːkaikaɴ"
-            }
-          ]
         }
       ]
     },
@@ -10678,7 +8570,7 @@
           "preferred": false,
           "reading": "とりぷるろん",
           "pronunciation": "トリプルロン",
-          "accented_kana": "トリプルロꜜン",
+          "accented_kana": "トリプルꜜロン",
           "ipa": "/toɾipɯɾɯɾoɴ/",
           "pitch_status": "provisional",
           "phrases": [
@@ -10692,9 +8584,9 @@
                 "ロ",
                 "ン"
               ],
-              "accent": 5,
-              "downstep_kana": "トリプルロꜜン",
-              "pitch": "LHHHHL",
+              "accent": 4,
+              "downstep_kana": "トリプルꜜロン",
+              "pitch": "LHHHLL",
               "ipa": "toɾipɯɾɯɾoɴ"
             }
           ]
@@ -10716,7 +8608,7 @@
           "preferred": true,
           "reading": "ひとりのーてん",
           "pronunciation": "ヒトリ ノーテン",
-          "accented_kana": "ヒトꜜリ ノꜜーテン",
+          "accented_kana": "ヒトリ ノꜜーテン",
           "ipa": "/çitoɾi noːteɴ/",
           "pitch_status": "provisional",
           "phrases": [
@@ -10727,9 +8619,9 @@
                 "ト",
                 "リ"
               ],
-              "accent": 2,
-              "downstep_kana": "ヒトꜜリ",
-              "pitch": "LHL",
+              "accent": 0,
+              "downstep_kana": "ヒトリ",
+              "pitch": "LHH",
               "ipa": "çitoɾi"
             },
             {
@@ -10764,7 +8656,7 @@
           "preferred": true,
           "reading": "ふたりのーてん",
           "pronunciation": "フタリ ノーテン",
-          "accented_kana": "フタリꜜ ノꜜーテン",
+          "accented_kana": "フタリ ノꜜーテン",
           "ipa": "/ɸɯtaɾi noːteɴ/",
           "pitch_status": "provisional",
           "phrases": [
@@ -10775,8 +8667,8 @@
                 "タ",
                 "リ"
               ],
-              "accent": 3,
-              "downstep_kana": "フタリꜜ",
+              "accent": 0,
+              "downstep_kana": "フタリ",
               "pitch": "LHH",
               "ipa": "ɸɯtaɾi"
             },
@@ -10812,7 +8704,7 @@
           "preferred": true,
           "reading": "さんにんのーてん",
           "pronunciation": "サンニン ノーテン",
-          "accented_kana": "サンニꜜン ノꜜーテン",
+          "accented_kana": "サンニン ノꜜーテン",
           "ipa": "/saɴɲiɴ noːteɴ/",
           "pitch_status": "provisional",
           "phrases": [
@@ -10824,9 +8716,9 @@
                 "ニ",
                 "ン"
               ],
-              "accent": 3,
-              "downstep_kana": "サンニꜜン",
-              "pitch": "LHHL",
+              "accent": 0,
+              "downstep_kana": "サンニン",
+              "pitch": "LHHH",
               "ipa": "saɴɲiɴ"
             },
             {
@@ -10856,27 +8748,36 @@
         {
           "preferred": true,
           "reading": "たいきょくさいかい",
-          "pronunciation": "タイキョクサイカイ",
-          "accented_kana": "タイキョクサꜜイカイ",
-          "ipa": "/taikjokɯsaikai/",
+          "pronunciation": "タイキョク サイカイ",
+          "accented_kana": "タイキョク サイカイ",
+          "ipa": "/taikjokɯ saikai/",
           "pitch_status": "provisional",
           "phrases": [
             {
-              "kana": "タイキョクサイカイ",
+              "kana": "タイキョク",
               "morae": [
                 "タ",
                 "イ",
                 "キョ",
-                "ク",
+                "ク"
+              ],
+              "accent": 0,
+              "downstep_kana": "タイキョク",
+              "pitch": "LHHH",
+              "ipa": "taikjokɯ"
+            },
+            {
+              "kana": "サイカイ",
+              "morae": [
                 "サ",
                 "イ",
                 "カ",
                 "イ"
               ],
-              "accent": 5,
-              "downstep_kana": "タイキョクサꜜイカイ",
-              "pitch": "LHHHHLLL",
-              "ipa": "taikjokɯsaikai"
+              "accent": 0,
+              "downstep_kana": "サイカイ",
+              "pitch": "LHHH",
+              "ipa": "saikai"
             }
           ]
         }
@@ -10923,156 +8824,6 @@
               "downstep_kana": "シューリョー",
               "pitch": "LHHH",
               "ipa": "ɕɯːɾjoː"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "shousuurin",
-      "label": "小数隣",
-      "category": "optional_yaku",
-      "aliases": [],
-      "reading_references": [
-        "college",
-        "dofu"
-      ],
-      "variants": [
-        {
-          "preferred": true,
-          "reading": "しょうすーりん",
-          "pronunciation": "ショースーリン",
-          "accented_kana": "ショースꜜーリン",
-          "ipa": "/ɕoːsɯːɾiɴ/",
-          "pitch_status": "provisional",
-          "phrases": [
-            {
-              "kana": "ショースーリン",
-              "morae": [
-                "ショ",
-                "ー",
-                "ス",
-                "ー",
-                "リ",
-                "ン"
-              ],
-              "accent": 3,
-              "downstep_kana": "ショースꜜーリン",
-              "pitch": "LHHLLL",
-              "ipa": "ɕoːsɯːɾiɴ"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "shouchikurin",
-      "label": "小竹林",
-      "category": "optional_yaku",
-      "aliases": [],
-      "reading_references": [
-        "college",
-        "dofu"
-      ],
-      "variants": [
-        {
-          "preferred": true,
-          "reading": "しょうちくりん",
-          "pronunciation": "ショーチクリン",
-          "accented_kana": "ショーチꜜクリン",
-          "ipa": "/ɕoːtɕikɯɾiɴ/",
-          "pitch_status": "provisional",
-          "phrases": [
-            {
-              "kana": "ショーチクリン",
-              "morae": [
-                "ショ",
-                "ー",
-                "チ",
-                "ク",
-                "リ",
-                "ン"
-              ],
-              "accent": 3,
-              "downstep_kana": "ショーチꜜクリン",
-              "pitch": "LHHLLL",
-              "ipa": "ɕoːtɕikɯɾiɴ"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "kouitten",
-      "label": "紅一点",
-      "category": "optional_yaku",
-      "aliases": [],
-      "reading_references": [
-        "college",
-        "dofu"
-      ],
-      "variants": [
-        {
-          "preferred": true,
-          "reading": "こーいってん",
-          "pronunciation": "コーイッテン",
-          "accented_kana": "コーイꜜッテン",
-          "ipa": "/koːitteɴ/",
-          "pitch_status": "provisional",
-          "phrases": [
-            {
-              "kana": "コーイッテン",
-              "morae": [
-                "コ",
-                "ー",
-                "イ",
-                "ッ",
-                "テ",
-                "ン"
-              ],
-              "accent": 3,
-              "downstep_kana": "コーイꜜッテン",
-              "pitch": "LHHLLL",
-              "ipa": "koːitteɴ"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "ryuuiisourin",
-      "label": "緑一色輪",
-      "category": "optional_yaku",
-      "aliases": [],
-      "reading_references": [
-        "college",
-        "dofu"
-      ],
-      "variants": [
-        {
-          "preferred": true,
-          "reading": "りゅういーそーりん",
-          "pronunciation": "リューイーソーリン",
-          "accented_kana": "リューイーソꜜーリン",
-          "ipa": "/ɾjɯːiːsoːɾiɴ/",
-          "pitch_status": "provisional",
-          "phrases": [
-            {
-              "kana": "リューイーソーリン",
-              "morae": [
-                "リュ",
-                "ー",
-                "イ",
-                "ー",
-                "ソ",
-                "ー",
-                "リ",
-                "ン"
-              ],
-              "accent": 5,
-              "downstep_kana": "リューイーソꜜーリン",
-              "pitch": "LHHHHLLL",
-              "ipa": "ɾjɯːiːsoːɾiɴ"
             }
           ]
         }
@@ -15251,826 +13002,6 @@
               "downstep_kana": "アꜜカ",
               "pitch": "HL",
               "ipa": "aka"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "honba-0",
-      "label": "0本場",
-      "category": "round",
-      "aliases": [],
-      "reading_references": [
-        "npm",
-        "tenhou"
-      ],
-      "variants": [
-        {
-          "preferred": true,
-          "reading": "ぜろほんば",
-          "pronunciation": "ゼロホンバ",
-          "accented_kana": "ゼロホンバ",
-          "ipa": "/zeɾohoɴba/",
-          "pitch_status": "provisional",
-          "phrases": [
-            {
-              "kana": "ゼロホンバ",
-              "morae": [
-                "ゼ",
-                "ロ",
-                "ホ",
-                "ン",
-                "バ"
-              ],
-              "accent": 0,
-              "downstep_kana": "ゼロホンバ",
-              "pitch": "LHHHH",
-              "ipa": "zeɾohoɴba"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "honba-1",
-      "label": "1本場",
-      "category": "round",
-      "aliases": [],
-      "reading_references": [
-        "npm",
-        "tenhou"
-      ],
-      "variants": [
-        {
-          "preferred": true,
-          "reading": "いっぽんば",
-          "pronunciation": "イッポンバ",
-          "accented_kana": "イッポンバ",
-          "ipa": "/ippoɴba/",
-          "pitch_status": "provisional",
-          "phrases": [
-            {
-              "kana": "イッポンバ",
-              "morae": [
-                "イ",
-                "ッ",
-                "ポ",
-                "ン",
-                "バ"
-              ],
-              "accent": 0,
-              "downstep_kana": "イッポンバ",
-              "pitch": "LHHHH",
-              "ipa": "ippoɴba"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "honba-2",
-      "label": "2本場",
-      "category": "round",
-      "aliases": [],
-      "reading_references": [
-        "npm",
-        "tenhou"
-      ],
-      "variants": [
-        {
-          "preferred": true,
-          "reading": "にほんば",
-          "pronunciation": "ニホンバ",
-          "accented_kana": "ニホンバ",
-          "ipa": "/ɲihoɴba/",
-          "pitch_status": "provisional",
-          "phrases": [
-            {
-              "kana": "ニホンバ",
-              "morae": [
-                "ニ",
-                "ホ",
-                "ン",
-                "バ"
-              ],
-              "accent": 0,
-              "downstep_kana": "ニホンバ",
-              "pitch": "LHHH",
-              "ipa": "ɲihoɴba"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "honba-3",
-      "label": "3本場",
-      "category": "round",
-      "aliases": [],
-      "reading_references": [
-        "npm",
-        "tenhou"
-      ],
-      "variants": [
-        {
-          "preferred": true,
-          "reading": "さんぼんば",
-          "pronunciation": "サンボンバ",
-          "accented_kana": "サンボンバ",
-          "ipa": "/saɴboɴba/",
-          "pitch_status": "provisional",
-          "phrases": [
-            {
-              "kana": "サンボンバ",
-              "morae": [
-                "サ",
-                "ン",
-                "ボ",
-                "ン",
-                "バ"
-              ],
-              "accent": 0,
-              "downstep_kana": "サンボンバ",
-              "pitch": "LHHHH",
-              "ipa": "saɴboɴba"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "honba-4",
-      "label": "4本場",
-      "category": "round",
-      "aliases": [],
-      "reading_references": [
-        "npm",
-        "tenhou"
-      ],
-      "variants": [
-        {
-          "preferred": true,
-          "reading": "よんほんば",
-          "pronunciation": "ヨンホンバ",
-          "accented_kana": "ヨンホンバ",
-          "ipa": "/joɴhoɴba/",
-          "pitch_status": "provisional",
-          "phrases": [
-            {
-              "kana": "ヨンホンバ",
-              "morae": [
-                "ヨ",
-                "ン",
-                "ホ",
-                "ン",
-                "バ"
-              ],
-              "accent": 0,
-              "downstep_kana": "ヨンホンバ",
-              "pitch": "LHHHH",
-              "ipa": "joɴhoɴba"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "honba-5",
-      "label": "5本場",
-      "category": "round",
-      "aliases": [],
-      "reading_references": [
-        "npm",
-        "tenhou"
-      ],
-      "variants": [
-        {
-          "preferred": true,
-          "reading": "ごほんば",
-          "pronunciation": "ゴホンバ",
-          "accented_kana": "ゴホンバ",
-          "ipa": "/ɡohoɴba/",
-          "pitch_status": "provisional",
-          "phrases": [
-            {
-              "kana": "ゴホンバ",
-              "morae": [
-                "ゴ",
-                "ホ",
-                "ン",
-                "バ"
-              ],
-              "accent": 0,
-              "downstep_kana": "ゴホンバ",
-              "pitch": "LHHH",
-              "ipa": "ɡohoɴba"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "honba-6",
-      "label": "6本場",
-      "category": "round",
-      "aliases": [],
-      "reading_references": [
-        "npm",
-        "tenhou"
-      ],
-      "variants": [
-        {
-          "preferred": true,
-          "reading": "ろっぽんば",
-          "pronunciation": "ロッポンバ",
-          "accented_kana": "ロッポンバ",
-          "ipa": "/ɾoppoɴba/",
-          "pitch_status": "provisional",
-          "phrases": [
-            {
-              "kana": "ロッポンバ",
-              "morae": [
-                "ロ",
-                "ッ",
-                "ポ",
-                "ン",
-                "バ"
-              ],
-              "accent": 0,
-              "downstep_kana": "ロッポンバ",
-              "pitch": "LHHHH",
-              "ipa": "ɾoppoɴba"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "honba-7",
-      "label": "7本場",
-      "category": "round",
-      "aliases": [],
-      "reading_references": [
-        "npm",
-        "tenhou"
-      ],
-      "variants": [
-        {
-          "preferred": true,
-          "reading": "ななほんば",
-          "pronunciation": "ナナホンバ",
-          "accented_kana": "ナナホンバ",
-          "ipa": "/nanahoɴba/",
-          "pitch_status": "provisional",
-          "phrases": [
-            {
-              "kana": "ナナホンバ",
-              "morae": [
-                "ナ",
-                "ナ",
-                "ホ",
-                "ン",
-                "バ"
-              ],
-              "accent": 0,
-              "downstep_kana": "ナナホンバ",
-              "pitch": "LHHHH",
-              "ipa": "nanahoɴba"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "honba-8",
-      "label": "8本場",
-      "category": "round",
-      "aliases": [],
-      "reading_references": [
-        "npm",
-        "tenhou"
-      ],
-      "variants": [
-        {
-          "preferred": true,
-          "reading": "はっぽんば",
-          "pronunciation": "ハッポンバ",
-          "accented_kana": "ハッポンバ",
-          "ipa": "/happoɴba/",
-          "pitch_status": "provisional",
-          "phrases": [
-            {
-              "kana": "ハッポンバ",
-              "morae": [
-                "ハ",
-                "ッ",
-                "ポ",
-                "ン",
-                "バ"
-              ],
-              "accent": 0,
-              "downstep_kana": "ハッポンバ",
-              "pitch": "LHHHH",
-              "ipa": "happoɴba"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "honba-9",
-      "label": "9本場",
-      "category": "round",
-      "aliases": [],
-      "reading_references": [
-        "npm",
-        "tenhou"
-      ],
-      "variants": [
-        {
-          "preferred": true,
-          "reading": "きゅうほんば",
-          "pronunciation": "キューホンバ",
-          "accented_kana": "キューホンバ",
-          "ipa": "/kjɯːhoɴba/",
-          "pitch_status": "provisional",
-          "phrases": [
-            {
-              "kana": "キューホンバ",
-              "morae": [
-                "キュ",
-                "ー",
-                "ホ",
-                "ン",
-                "バ"
-              ],
-              "accent": 0,
-              "downstep_kana": "キューホンバ",
-              "pitch": "LHHHH",
-              "ipa": "kjɯːhoɴba"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "honba-10",
-      "label": "10本場",
-      "category": "round",
-      "aliases": [],
-      "reading_references": [
-        "npm",
-        "tenhou"
-      ],
-      "variants": [
-        {
-          "preferred": true,
-          "reading": "じっぽんば",
-          "pronunciation": "ジッポンバ",
-          "accented_kana": "ジッポンバ",
-          "ipa": "/dʑippoɴba/",
-          "pitch_status": "provisional",
-          "phrases": [
-            {
-              "kana": "ジッポンバ",
-              "morae": [
-                "ジ",
-                "ッ",
-                "ポ",
-                "ン",
-                "バ"
-              ],
-              "accent": 0,
-              "downstep_kana": "ジッポンバ",
-              "pitch": "LHHHH",
-              "ipa": "dʑippoɴba"
-            }
-          ]
-        },
-        {
-          "preferred": false,
-          "reading": "じゅっぽんば",
-          "pronunciation": "ジュッポンバ",
-          "accented_kana": "ジュッポンバ",
-          "ipa": "/dʑɯppoɴba/",
-          "pitch_status": "provisional",
-          "phrases": [
-            {
-              "kana": "ジュッポンバ",
-              "morae": [
-                "ジュ",
-                "ッ",
-                "ポ",
-                "ン",
-                "バ"
-              ],
-              "accent": 0,
-              "downstep_kana": "ジュッポンバ",
-              "pitch": "LHHHH",
-              "ipa": "dʑɯppoɴba"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "honba-11",
-      "label": "11本場",
-      "category": "round",
-      "aliases": [],
-      "reading_references": [
-        "npm",
-        "tenhou"
-      ],
-      "variants": [
-        {
-          "preferred": true,
-          "reading": "じゅういちほんば",
-          "pronunciation": "ジューイチホンバ",
-          "accented_kana": "ジューイチホンバ",
-          "ipa": "/dʑɯːitɕihoɴba/",
-          "pitch_status": "provisional",
-          "phrases": [
-            {
-              "kana": "ジューイチホンバ",
-              "morae": [
-                "ジュ",
-                "ー",
-                "イ",
-                "チ",
-                "ホ",
-                "ン",
-                "バ"
-              ],
-              "accent": 0,
-              "downstep_kana": "ジューイチホンバ",
-              "pitch": "LHHHHHH",
-              "ipa": "dʑɯːitɕihoɴba"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "honba-12",
-      "label": "12本場",
-      "category": "round",
-      "aliases": [],
-      "reading_references": [
-        "npm",
-        "tenhou"
-      ],
-      "variants": [
-        {
-          "preferred": true,
-          "reading": "じゅうにほんば",
-          "pronunciation": "ジューニホンバ",
-          "accented_kana": "ジューニホンバ",
-          "ipa": "/dʑɯːɲihoɴba/",
-          "pitch_status": "provisional",
-          "phrases": [
-            {
-              "kana": "ジューニホンバ",
-              "morae": [
-                "ジュ",
-                "ー",
-                "ニ",
-                "ホ",
-                "ン",
-                "バ"
-              ],
-              "accent": 0,
-              "downstep_kana": "ジューニホンバ",
-              "pitch": "LHHHHH",
-              "ipa": "dʑɯːɲihoɴba"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "honba-13",
-      "label": "13本場",
-      "category": "round",
-      "aliases": [],
-      "reading_references": [
-        "npm",
-        "tenhou"
-      ],
-      "variants": [
-        {
-          "preferred": true,
-          "reading": "じゅうさんほんば",
-          "pronunciation": "ジューサンホンバ",
-          "accented_kana": "ジューサンホンバ",
-          "ipa": "/dʑɯːsaɴhoɴba/",
-          "pitch_status": "provisional",
-          "phrases": [
-            {
-              "kana": "ジューサンホンバ",
-              "morae": [
-                "ジュ",
-                "ー",
-                "サ",
-                "ン",
-                "ホ",
-                "ン",
-                "バ"
-              ],
-              "accent": 0,
-              "downstep_kana": "ジューサンホンバ",
-              "pitch": "LHHHHHH",
-              "ipa": "dʑɯːsaɴhoɴba"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "honba-14",
-      "label": "14本場",
-      "category": "round",
-      "aliases": [],
-      "reading_references": [
-        "npm",
-        "tenhou"
-      ],
-      "variants": [
-        {
-          "preferred": true,
-          "reading": "じゅうよんほんば",
-          "pronunciation": "ジューヨンホンバ",
-          "accented_kana": "ジューヨンホンバ",
-          "ipa": "/dʑɯːjoɴhoɴba/",
-          "pitch_status": "provisional",
-          "phrases": [
-            {
-              "kana": "ジューヨンホンバ",
-              "morae": [
-                "ジュ",
-                "ー",
-                "ヨ",
-                "ン",
-                "ホ",
-                "ン",
-                "バ"
-              ],
-              "accent": 0,
-              "downstep_kana": "ジューヨンホンバ",
-              "pitch": "LHHHHHH",
-              "ipa": "dʑɯːjoɴhoɴba"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "honba-15",
-      "label": "15本場",
-      "category": "round",
-      "aliases": [],
-      "reading_references": [
-        "npm",
-        "tenhou"
-      ],
-      "variants": [
-        {
-          "preferred": true,
-          "reading": "じゅうごほんば",
-          "pronunciation": "ジューゴホンバ",
-          "accented_kana": "ジューゴホンバ",
-          "ipa": "/dʑɯːɡohoɴba/",
-          "pitch_status": "provisional",
-          "phrases": [
-            {
-              "kana": "ジューゴホンバ",
-              "morae": [
-                "ジュ",
-                "ー",
-                "ゴ",
-                "ホ",
-                "ン",
-                "バ"
-              ],
-              "accent": 0,
-              "downstep_kana": "ジューゴホンバ",
-              "pitch": "LHHHHH",
-              "ipa": "dʑɯːɡohoɴba"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "honba-16",
-      "label": "16本場",
-      "category": "round",
-      "aliases": [],
-      "reading_references": [
-        "npm",
-        "tenhou"
-      ],
-      "variants": [
-        {
-          "preferred": true,
-          "reading": "じゅうろくほんば",
-          "pronunciation": "ジューロクホンバ",
-          "accented_kana": "ジューロクホンバ",
-          "ipa": "/dʑɯːɾokɯhoɴba/",
-          "pitch_status": "provisional",
-          "phrases": [
-            {
-              "kana": "ジューロクホンバ",
-              "morae": [
-                "ジュ",
-                "ー",
-                "ロ",
-                "ク",
-                "ホ",
-                "ン",
-                "バ"
-              ],
-              "accent": 0,
-              "downstep_kana": "ジューロクホンバ",
-              "pitch": "LHHHHHH",
-              "ipa": "dʑɯːɾokɯhoɴba"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "honba-17",
-      "label": "17本場",
-      "category": "round",
-      "aliases": [],
-      "reading_references": [
-        "npm",
-        "tenhou"
-      ],
-      "variants": [
-        {
-          "preferred": true,
-          "reading": "じゅうななほんば",
-          "pronunciation": "ジューナナホンバ",
-          "accented_kana": "ジューナナホンバ",
-          "ipa": "/dʑɯːnanahoɴba/",
-          "pitch_status": "provisional",
-          "phrases": [
-            {
-              "kana": "ジューナナホンバ",
-              "morae": [
-                "ジュ",
-                "ー",
-                "ナ",
-                "ナ",
-                "ホ",
-                "ン",
-                "バ"
-              ],
-              "accent": 0,
-              "downstep_kana": "ジューナナホンバ",
-              "pitch": "LHHHHHH",
-              "ipa": "dʑɯːnanahoɴba"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "honba-18",
-      "label": "18本場",
-      "category": "round",
-      "aliases": [],
-      "reading_references": [
-        "npm",
-        "tenhou"
-      ],
-      "variants": [
-        {
-          "preferred": true,
-          "reading": "じゅうはちほんば",
-          "pronunciation": "ジューハチホンバ",
-          "accented_kana": "ジューハチホンバ",
-          "ipa": "/dʑɯːhatɕihoɴba/",
-          "pitch_status": "provisional",
-          "phrases": [
-            {
-              "kana": "ジューハチホンバ",
-              "morae": [
-                "ジュ",
-                "ー",
-                "ハ",
-                "チ",
-                "ホ",
-                "ン",
-                "バ"
-              ],
-              "accent": 0,
-              "downstep_kana": "ジューハチホンバ",
-              "pitch": "LHHHHHH",
-              "ipa": "dʑɯːhatɕihoɴba"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "honba-19",
-      "label": "19本場",
-      "category": "round",
-      "aliases": [],
-      "reading_references": [
-        "npm",
-        "tenhou"
-      ],
-      "variants": [
-        {
-          "preferred": true,
-          "reading": "じゅうきゅうほんば",
-          "pronunciation": "ジューキューホンバ",
-          "accented_kana": "ジューキューホンバ",
-          "ipa": "/dʑɯːkjɯːhoɴba/",
-          "pitch_status": "provisional",
-          "phrases": [
-            {
-              "kana": "ジューキューホンバ",
-              "morae": [
-                "ジュ",
-                "ー",
-                "キュ",
-                "ー",
-                "ホ",
-                "ン",
-                "バ"
-              ],
-              "accent": 0,
-              "downstep_kana": "ジューキューホンバ",
-              "pitch": "LHHHHHH",
-              "ipa": "dʑɯːkjɯːhoɴba"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "honba-20",
-      "label": "20本場",
-      "category": "round",
-      "aliases": [],
-      "reading_references": [
-        "npm",
-        "tenhou"
-      ],
-      "variants": [
-        {
-          "preferred": true,
-          "reading": "にじっぽんば",
-          "pronunciation": "ニジッポンバ",
-          "accented_kana": "ニジッポンバ",
-          "ipa": "/ɲidʑippoɴba/",
-          "pitch_status": "provisional",
-          "phrases": [
-            {
-              "kana": "ニジッポンバ",
-              "morae": [
-                "ニ",
-                "ジ",
-                "ッ",
-                "ポ",
-                "ン",
-                "バ"
-              ],
-              "accent": 0,
-              "downstep_kana": "ニジッポンバ",
-              "pitch": "LHHHHH",
-              "ipa": "ɲidʑippoɴba"
-            }
-          ]
-        },
-        {
-          "preferred": false,
-          "reading": "にじゅっぽんば",
-          "pronunciation": "ニジュッポンバ",
-          "accented_kana": "ニジュッポンバ",
-          "ipa": "/ɲidʑɯppoɴba/",
-          "pitch_status": "provisional",
-          "phrases": [
-            {
-              "kana": "ニジュッポンバ",
-              "morae": [
-                "ニ",
-                "ジュ",
-                "ッ",
-                "ポ",
-                "ン",
-                "バ"
-              ],
-              "accent": 0,
-              "downstep_kana": "ニジュッポンバ",
-              "pitch": "LHHHHH",
-              "ipa": "ɲidʑɯppoɴba"
             }
           ]
         }

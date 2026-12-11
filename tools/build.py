@@ -194,16 +194,6 @@ def pattern_entries():
     for key, name, read in [("white","白","ハク"), ("green","發","ハツ"), ("red","中","チュン")]:
         alias = {"white": ";シロ@1", "green": ";リューハ@1", "red": ";アカ@1"}[key]
         yield (key, name, "tile", read + "@1" + alias, ["jpml"])
-    for n in range(0, 21):
-        counter = {0:"ゼロホンバ", 1:"イッポンバ", 2:"ニホンバ", 3:"サンボンバ",
-                   6:"ロッポンバ", 8:"ハッポンバ", 10:"ジッポンバ", 20:"ニジッポンバ"}
-        read = counter.get(n, number(n) + "ホンバ")
-        variants = [read + "@0"]
-        if n == 10:
-            variants.append("ジュッポンバ@0")
-        if n == 20:
-            variants.append("ニジュッポンバ@0")
-        yield (f"honba-{n}", f"{n}本場", "round", ";".join(variants), ["npm","tenhou"])
     for n in sorted({20, 25, *range(30, 131, 10)}):
         read = number(n)
         yield (f"fu-{n}", f"{n}符", "score", f"{read}フ@0;{read}@0 フ@1", ["npm","tenhou"])
