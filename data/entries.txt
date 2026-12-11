@@ -1,0 +1,288 @@
+# @ category | reading references
+# id | headword | preferred and alternative pronunciations (; separator)
+# Pronunciation syntax: Katakana@downstep. Separate phrases with spaces.
+# Optional >hiragana overrides the generated reading. Optional ~evidence tags the variant.
+@call|npm,saikouisen
+chi|チー|チー@1
+pon|ポン|ポン@1
+kan|カン|カン@1
+riichi|立直|リーチ@1
+ron|ロン|ロン@1
+tsumo|自摸|ツモ@1;ツモアガリ@3
+tenpai|聴牌|テンパイ@0
+noten|ノーテン|ノーテン@1;ノウテン@0
+abort-nine|九種九牌の宣言|キューシュキューハイ@4;キューシュ@1;キューシュキュートーハイ@4
+pass|見送り|パス@1;スキップ@2;ミオクリ@0;ナキナシ@2
+north-call|北抜きの宣言|ペー@1;キタ@0;ペーヌキ@2;キタヌキ@2;ヌキ@0
+flower-call|花牌の抜き|ハナ@2;ハナヌキ@2
+@action|npm,saikouisen,jpml
+ankan|暗槓|アンカン@0
+daiminkan|大明槓|ダイミンカン@3;ミンカン@0
+kakan|加槓|カカン@0;ショーミンカン@4
+minkan|明槓|ミンカン@0
+call|副露|フーロ@1;ナキ@0
+win|和了|アガリ@0;ホーラ@1
+ron-win|ロン和了|ロンアガリ@3;ロンホーラ@3;デアガリ@0
+draw-win|ツモ和了|ツモアガリ@3;ツモホーラ@3
+discard|打牌|ダハイ@0;ハイヲ@1 キル@1
+draw|自摸番|ツモバン@0
+deal|配牌|ハイパイ@0;ハイハイ@0
+replacement-draw|嶺上牌|リンシャンハイ@5;リンシャンパイ@5
+turn-discard|手出し|テダシ@0
+draw-discard|ツモ切り|ツモギリ@0
+riichi-discard|立直宣言牌|リーチ@1 センゲンハイ@5;リーチハイ@3
+furiten|振聴|フリテン@0
+furiten-own|捨て牌フリテン|ステハイ@0 フリテン@0
+furiten-temporary|同巡フリテン|ドージュン@0 フリテン@0
+furiten-riichi|立直後フリテン|リーチゴ@3 フリテン@0
+chombo|錯和|チョンボ@1;サクワ@0
+false-ron|誤ロン|ゴロン@0
+false-tsumo|誤ツモ|ゴツモ@0
+false-call|空鳴き|カラナキ@0
+dead-hand|和了放棄|アガリホーキ@4;ホーラホーキ@4
+@yaku|npm,saikouisen,mu,renmei
+riichi-yaku|立直|リーチ@1
+double-riichi|ダブル立直|ダブルリーチ@4;ダブリー@1;ダブルリーチ@1
+ippatsu|一発|イッパツ@0
+menzen-tsumo|門前清自摸和|メンゼンツモ@5;メンゼンチンツモホー@8;メンゼンツモホー@7;ツモ@1
+pinfu|平和|ピンフ@1;ピンフ@0
+tanyao|断么九|タンヤオ@0;タンヤオチュー@5;タンヤオチュウ@5
+iipeikou|一盃口|イーペーコー@3;イーペーコー@0
+rinshan|嶺上開花|リンシャンカイホー@5;リンシャン@1
+chankan|槍槓|チャンカン@0;チャンカン@1
+haitei|海底摸月|ハイテイ@0;ハイテイモーユエ@5;ハイテイツモ@5
+houtei|河底撈魚|ホーテイ@0;ホーテイラオユイ@5;ホーテイロン@5
+yakuhai|役牌|ヤクハイ@0;ファンパイ@0;ハンパイ@0
+yakuhai-haku|役牌 白|ハク@1;ヤクハイ@0 ハク@1
+yakuhai-hatsu|役牌 發|ハツ@1;ヤクハイ@0 ハツ@1
+yakuhai-chun|役牌 中|チュン@1;ヤクハイ@0 チュン@1
+sanshoku-doujun|三色同順|サンショク@1>さんしょく~prompt;サンショク@1 ドージュン@1>さんしょくどうじゅん~prompt;サンショクドージュン@5;サンソートンシュン@5
+sanshoku-doukou|三色同刻|サンショクドーコー@5;サンショク@1 ドーコー@1;サンソートンコー@5;サンドーコー@3
+ittsu|一気通貫|イッツー@0;イッキツーカン@4
+chanta|混全帯么九|チャンタ@1;チャンタイヤオ@3;ホンチャンタイヤオチュー@6;チャンタイヤオチュー@3
+chiitoitsu|七対子|チートイツ@3;チートイ@3;チートイツ@0
+toitoi|対々和|トイトイ@1;トイトイホー@3;トイトイホー@5
+sanankou|三暗刻|サンアンコー@3;サンアンコ@3
+sankantsu|三槓子|サンカンツ@3
+honroutou|混老頭|ホンロートー@3;ホンロー@0
+shousangen|小三元|ショーサンゲン@3
+honitsu|混一色|ホンイツ@0;ホンイーソー@3
+junchan|純全帯么九|ジュンチャン@0;ジュンチャンタイヤオ@5;ジュンチャンタイヤオチュー@5
+ryanpeikou|二盃口|リャンペーコー@3;リャンペーコー@0
+chinitsu|清一色|チンイツ@0;チンイーソー@3
+@yakuman|npm,saikouisen,mu
+tenhou|天和|テンホー@0
+chiihou|地和|チーホー@1
+kokushi|国士無双|コクシムソー@4;コクシ@1
+kokushi-13|国士無双十三面待ち|コクシムソー@4 ジューサンメンマチ@7;コクシ@1 ジューサンメン@5;コクシムソー@4 ジューサンメン@5
+suuankou|四暗刻|スーアンコー@3;スーアンコ@3
+suuankou-tanki|四暗刻単騎|スーアンコー@3 タンキ@1;スーアンタンキ@5
+daisangen|大三元|ダイサンゲン@3
+daisuushii|大四喜|ダイスーシー@3;ダイスーシー@5
+shousuushii|小四喜|ショースーシー@3;ショースーシー@5
+tsuuiisou|字一色|ツーイーソー@3;ジイッショク@3
+ryuuiisou|緑一色|リューイーソー@3;リューイッショク@3;オールグリーン@4
+chinroutou|清老頭|チンロートー@3;チンロー@0
+suukantsu|四槓子|スーカンツ@3
+chuuren|九蓮宝燈|チューレンポートー@5;チューレン@0
+chuuren-pure|純正九蓮宝燈|ジュンセイ@0 チューレンポートー@5;ジュンセイ@0 チューレン@0;チューレンポートー@5 キューメンマチ@5
+@optional_yaku|toryu,local,college,dofu
+renhou|人和|レンホー@0;レンホー@1
+nagashi-mangan|流し満貫|ナガシマンガン@4
+open-riichi|オープン立直|オープンリーチ@5;オープン@1 リーチ@1;オープン@1
+open-double-riichi|オープンダブル立直|オープン@1 ダブルリーチ@4;ダブル@1 オープンリーチ@5
+sanrenkou|三連刻|サンレンコー@3
+suurenkou|四連刻|スーレンコー@3
+isshoku-sanjun|一色三順|イッショクサンジュン@5;イーソーサンシュン@5
+isshoku-yonjun|一色四順|イッショクヨンジュン@5
+daisharin|大車輪|ダイシャリン@3
+daisuurin|大数隣|ダイスーリン@3
+daisouchiku|大竹林|ダイチクリン@3
+shousharin|小車輪|ショーシャリン@3
+paarenchan|八連荘|パーレンチャン@3;ハチレンチャン@4
+shii-san-puutaa|十三不塔|シーサンプーター@5;ジューサンプトー@5
+shii-san-puutii|十三不靠|シーサンプーティー@5
+hyakumangoku|百万石|ヒャクマンゴク@3
+benikujaku|紅孔雀|ベニクジャク@3
+uumensai|五門斉|ウーメンサイ@3;ゴモンサイ@3
+sanfonkou|三風刻|サンフォンコー@3;サンプーコー@3
+isousanjun|三色通貫|サンショクツーカン@5;サンショクイッツー@5
+daishichisei|大七星|ダイチーシン@3;ダイシチセイ@3
+touhokushinkansen|東北新幹線|トーホクシンカンセン@5
+fuuren|風花雪月|フーカセツゲツ@5
+kachoufuugetsu|花鳥風月|カチョーフーゲツ@5
+tsuki|一筒摸月|イートンモーユエ@5
+sakana|九筒撈魚|キュートンラオユイ@5
+gokushimusou|黒一色|コクイーソー@3;クロイッショク@4
+hongyisou|紅一色|ホンイーソー@3;ベニイッショク@4
+seikan|石の上にも三年|イシノウエニモ@5 サンネン@3
+@draw|npm,saikouisen,tenhou
+ryuukyoku|流局|リューキョク@0
+exhaustive-draw|荒牌流局|コーハイリューキョク@5;コーハイヘイキョク@5;リューキョク@0
+abortive-draw|途中流局|トチューリューキョク@4
+kyuushu|九種九牌|キューシュキューハイ@4;キューシュキュートーハイ@4;キューシュ@1;キューシュ@1 ヤオチューハイ@5 トーハイ@0
+suufon|四風連打|スーフーレンダ@5;スーフォンレンダ@5;スーフーレンタ@5
+suukaikan|四開槓|スーカイカン@3;スーカンナガレ@5;ヨンカンサンリョー@5;スーカンサンラ@5
+suucha-riichi|四家立直|スーチャリーチ@4;ヨニンリーチ@4;ヨンチャリーチ@5
+sanchahou|三家和|サンチャホー@3;トリプルロン@5;サンニンロン@5
+daburon|ダブロン|ダブロン@0;ダブルロン@4;ニチャホー@3
+tenpai-all|全員聴牌|ゼンイン@0 テンパイ@0;ヨニンテンパイ@5
+noten-all|全員ノーテン|ゼンイン@0 ノーテン@1;ヨニンノーテン@5
+tenpai-one|一人聴牌|ヒトリ@2 テンパイ@0;イーチャテンパイ@4
+tenpai-two|二人聴牌|フタリ@3 テンパイ@0;リャンチャテンパイ@5
+tenpai-three|三人聴牌|サンニン@3 テンパイ@0;サンチャテンパイ@5
+noten-payment|ノーテン罰符|ノーテンバップ@5;ノーテン@1 バップ@0
+@score|npm,saikouisen,mu,tenhou
+mangan|満貫|マンガン@0;マンガン@1
+kiriage-mangan|切り上げ満貫|キリアゲマンガン@5
+haneman|跳満|ハネマン@0;ハネマン@2
+baiman|倍満|バイマン@0
+sanbaiman|三倍満|サンバイマン@3;サンバイマン@0
+yakuman|役満|ヤクマン@0
+kazoe-yakuman|数え役満|カゾエヤクマン@4;カゾエ@2 ヤクマン@0
+double-yakuman|ダブル役満|ダブルヤクマン@4;ニバイヤクマン@4;ダブル@1 ヤクマン@0
+triple-yakuman|トリプル役満|トリプルヤクマン@5;サンバイヤクマン@5
+quadruple-yakuman|四倍役満|ヨンバイヤクマン@5;クアドラプルヤクマン@7
+fu|符|フ@1
+han|翻|ハン@1;ファン@1;パン@1
+fan-yaku|翻牌|ヤクハイ@0;ファンパイ@0;ハンパイ@0
+pao|責任払い|セキニンバライ@5;パオ@1
+tobi|飛び|トビ@0;ハコテン@0;トンデ@0 オワリ@0
+@round|npm,saikouisen,tenhou,jpml
+kaikyoku|開局|カイキョク@0
+shuukyoku|終局|シューキョク@0;タイキョクシューリョー@5
+hanchan|半荘|ハンチャン@0
+tonpuusen|東風戦|トンプーセン@3;トンプー@0
+nampuusen|南風戦|ナンプーセン@3;ナンプー@0
+tonnansen|東南戦|トンナンセン@3;ハンチャンセン@5
+ikkokusen|一局戦|イッキョクセン@4
+zenchan|全荘|ゼンチャン@0;イーチャン@0
+oorasu|オーラス|オーラス@0;オーラス@1;オールラスト@4
+last-dealer|ラス親|ラスオヤ@2;ラストオヤ@4
+renchan|連荘|レンチャン@0;オヤレンチャン@3
+oyanagare|親流れ|オヤナガレ@3
+nan-iri|南入|ナンニュー@0;ナンイリ@0
+shaa-iri|西入|シャーニュー@0;シャーイリ@0;ニシイリ@0
+pei-iri|北入|ペーニュー@0;ペーイリ@0;キタイリ@0
+enchou|延長戦|エンチョーセン@3;エンチョー@0
+oyaban|親番|オヤバン@0
+ko|子|コ@0;コカタ@0
+oya|親|オヤ@2
+agariyame|和了止め|アガリヤメ@0
+tenpai-yame|聴牌止め|テンパイヤメ@0
+bakaze|場風|バカゼ@0;チャンフォン@3
+jikaze|自風|ジカゼ@0;メンフォン@3
+double-wind|連風牌|レンフォンパイ@5;レンプーハイ@5
+dabuton|ダブ東|ダブトン@0;ダブルトン@4;レンフォントン@5
+dabunan|ダブ南|ダブナン@0;ダブルナン@4;レンフォンナン@5
+dabusha|ダブ西|ダブシャー@0;ダブルシャー@4
+dabupei|ダブ北|ダブペー@0;ダブルペー@4
+@dora|tenhou,npm,jpml
+dora|ドラ|ドラ@1;ドラ@0
+omote-dora|表ドラ|オモテドラ@4
+ura-dora|裏ドラ|ウラドラ@0;ウラドラ@3
+kan-dora|槓ドラ|カンドラ@0;カンドラ@3
+kan-ura|槓裏ドラ|カンウラドラ@5;カンウラ@0
+aka-dora|赤ドラ|アカドラ@0;アカドラ@3;アカ@1
+nuki-dora|抜きドラ|ヌキドラ@0;ペードラ@3;キタドラ@3
+dora-indicator|ドラ表示牌|ドラ@1 ヒョージハイ@4;ドラヒョージハイ@6;ドラヒョー@3
+honba|本場|ホンバ@0;ツミボー@0;シャボー@0
+kyoutaku|供託|キョータク@0;キョータクボー@5
+riichi-stick|立直棒|リーチボー@3;リーボー@1
+@hand|jpml,npm,saikouisen
+shanten|向聴|シャンテン@0
+furou|副露牌|フーロハイ@3;ナキハイ@3;サラシハイ@4
+kan-tsu|槓子|カンツ@1
+koutsu|刻子|コーツ@1;コーツ@0
+shuntsu|順子|シュンツ@1;シュンツ@0
+toitsu|対子|トイツ@0;トイツ@1
+tatsu|搭子|ターツ@1
+mentsu|面子|メンツ@1;メンツ@0
+jantou|雀頭|ジャントー@0;アタマ@3
+ryanmen|両面|リャンメン@1;リャンメン@0
+kanchan|嵌張|カンチャン@0;カンチャン@1
+penchan|辺張|ペンチャン@0;ペンチャン@1
+shanpon|双碰|シャンポン@0;シャボ@1;シャンポン@1
+tanki|単騎|タンキ@1
+nobetan|延べ単|ノベタン@0;ノベタン@2
+machi|待ち|マチ@2
+agarihai|和了牌|アガリハイ@4
+yuukouhai|有効牌|ユーコーハイ@5
+genbutsu|現物|ゲンブツ@0
+suji|筋|スジ@1;スジ@2
+anpai|安牌|アンパイ@0;アンパイ@1
+takame|高目|タカメ@0;タカメ@2
+yasume|安目|ヤスメ@0;ヤスメ@2
+kata-agari|片和了|カタアガリ@0
+yakunashi|役なし|ヤクナシ@2;ヤクガ@2 アリマセン@4
+open-tanyao|喰い断|クイタン@0
+atozuke|後付け|アトヅケ@0;アトズケ@0
+kuikae|喰い替え|クイカエ@0
+nido-uke|二度受け|ニドウケ@0
+saki-zumo|先ヅモ|サキヅモ@0;サキズモ@0
+yamayomi|山読み|ヤマヨミ@0
+kawa|河|カワ@2;ホー@1
+sutehai|捨て牌|ステハイ@0;ステパイ@0
+wanpai|王牌|ワンパイ@0
+haitei-tile|海底牌|ハイテイハイ@5
+houtei-tile|河底牌|ホーテイハイ@5
+live-wall|牌山|ハイヤマ@0;ヤマ@2
+manzu|萬子|マンズ@0;ワンズ@0
+pinzu|筒子|ピンズ@0
+souzu|索子|ソーズ@0
+ji-hai|字牌|ジハイ@0;ツーパイ@0
+suupai|数牌|スーハイ@0;シューパイ@0;カズハイ@0
+yaochuuhai|么九牌|ヤオチューハイ@5;ヤオキューハイ@5
+routouhai|老頭牌|ロートーハイ@5
+chuuchanhai|中張牌|チューチャンパイ@5;チューチャンハイ@5
+sangenpai|三元牌|サンゲンパイ@5;サンゲンハイ@5
+fonpai|風牌|カゼハイ@0;フォンパイ@0
+@announcer|
+taikyoku-start|対局開始|タイキョクカイシ@5
+kyoku-start|局開始|キョクカイシ@3
+taikyoku-finish|対局終了|タイキョクシューリョー@5
+greeting|対局開始の挨拶|ヨロシク@0 オネガイシマス@6;ヨロシク@0
+thanks|対局終了の挨拶|アリガトー@2 ゴザイマシタ@5;オツカレサマ@5 デシタ@1
+score-announcement|点数精算|テンスーセーサン@5;テンボーイドー@5
+rank-first|一位|イチイ@2;トップ@1
+rank-second|二位|ニイ@1
+rank-third|三位|サンイ@1;サンチャ@1
+rank-fourth|四位|ヨンイ@1;ラス@1;ヨンチャ@1
+first-place|優勝|ユーショー@0
+nashi|なし|ナシ@1
+
+@round|npm,jpml
+first-dealer|起家|チーチャ@1;キチャ@1
+initial-east|起親|チーチャ@1;キオヤ@2
+overtime-south|南場|ナンバ@0;ナンチャン@0
+east-round|東場|トンバ@0;トンチャン@0
+west-round|西場|シャーバ@0;シャーチャン@0
+north-round|北場|ペーバ@0;ペーチャン@0
+all-last-dealer-win|オーラス親の和了|オーラス@0 オヤノ@2 アガリ@0
+riichi-established|立直成立|リーチ@1 セーリツ@0
+@action|npm,jpml
+next-hand|次局|ジキョク@0;ツギノキョク@4
+last-tile|最後のツモ|サイゴノ@1 ツモ@1
+rinshan-draw|嶺上牌をツモ|リンシャンハイヲ@5 ツモ@1
+dora-open|新ドラ公開|シンドラ@0 コーカイ@0
+reach-tenpai|聴牌しました|テンパイ@0 シマシタ@2
+noten-announcement|ノーテンです|ノーテンデス@1
+tenpai-announcement|聴牌です|テンパイデス@5;テンパイデス@0
+win-announcement|和了です|アガリデス@0
+@draw|npm,saikouisen,tenhou
+suukan-sanryou|四槓散了|スーカンサンラ@5;ヨンカンサンリョー@5;スーカンサンリョー@5;スーカイカン@3
+sancha-win-draw|三家和了|サンチャホーラ@4;サンチャホー@3;トリプルロン@5
+noten-one|一人ノーテン|ヒトリ@2 ノーテン@1
+noten-two|二人ノーテン|フタリ@3 ノーテン@1
+noten-three|三人ノーテン|サンニン@3 ノーテン@1
+@announcer|
+match-resume|対局再開|タイキョクサイカイ@5
+round-end|この局は終了|コノキョクワ@3 シューリョー@0
+award|得点|トクテン@0
+tenpai-announced|聴牌宣言|テンパイセンゲン@5
+@optional_yaku|college,dofu
+shousuurin|小数隣|ショースーリン@3
+shouchikurin|小竹林|ショーチクリン@3
+kouitten|紅一点|コーイッテン@3
+ryuuiisourin|緑一色輪|リューイーソーリン@5
+shiisanwuushii|十三無靠|シーサンウーシー@5

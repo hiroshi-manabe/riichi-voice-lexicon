@@ -1,0 +1,72 @@
+{
+  "npm": {
+    "name": "日本プロ麻雀協会 競技規定",
+    "url": "https://npm2001.com/about/regulations/",
+    "scope": "calls, draw procedure and standard yaku"
+  },
+  "saikouisen": {
+    "name": "最高位戦日本プロ麻雀協会 競技規定",
+    "url": "https://saikouisen.com/pdf/saikouisen_regulation.pdf",
+    "scope": "standard terminology and yaku readings"
+  },
+  "mu": {
+    "name": "麻将連合 競技規定",
+    "url": "https://mu-mahjong.jp/wp-content/uploads/2025/01/murule_202501.pdf",
+    "scope": "yaku readings, including common abbreviated readings"
+  },
+  "renmei": {
+    "name": "日本麻雀連盟 役一覧",
+    "url": "https://www.nihon-majan.org/ritimajyanyakuitiran.html",
+    "scope": "common yaku readings including サンショク and チャンタ"
+  },
+  "jpml": {
+    "name": "日本プロ麻雀連盟 麻雀用語辞典",
+    "url": "https://www.ma-jan.or.jp/class_1/49472.html",
+    "scope": "term labels and readings"
+  },
+  "tenhou": {
+    "name": "天鳳 マニュアル",
+    "url": "https://tenhou.net/man/",
+    "scope": "digital-game terminology, scoring tiers and abortive draws"
+  },
+  "toryu": {
+    "name": "麻雀闘龍 ルール説明",
+    "url": "https://www.mahjong-toryu.com/rule.html",
+    "scope": "local yaku used by a digital game"
+  },
+  "local": {
+    "name": "麻雀やろう ローカル役一覧",
+    "url": "https://mjyarou.nomaki.jp/post_local.html",
+    "scope": "local terminology and readings"
+  },
+  "pitch": {
+    "name": "国際交流基金 日本語アクセントの知識をアップデートしよう",
+    "url": "https://www.jpf.go.jp/j/project/japanese/teach/tsushin/research/202503.html",
+    "scope": "pitch fall notation rationale"
+  },
+  "mora": {
+    "name": "国際交流基金 日本語特殊拍の習得に関する研究",
+    "url": "https://www.jpf.go.jp/j/project/japanese/teach/tsushin/research/031.html",
+    "scope": "mora counting"
+  },
+  "ojad": {
+    "name": "東京大学 OJAD オンライン日本語アクセント辞書",
+    "url": "https://www.gavo.t.u-tokyo.ac.jp/ojad/",
+    "scope": "general pronunciation reference, not a source for the database's mahjong-specific pitch values"
+  },
+  "phonetics": {
+    "name": "東北大学 日本語の発音に関する教材",
+    "url": "https://www.ihe.tohoku.ac.jp/wp-content/uploads/2025/07/bulletin_2016.pdf#page=288",
+    "scope": "Japanese consonant realizations and nasal assimilation"
+  },
+  "college": {
+    "name": "麻雀カレッジ ローカル役／特殊役",
+    "url": "https://mahjongcollege.com/category/yaku/rocal-special/",
+    "scope": "local yaku names and readings"
+  },
+  "dofu": {
+    "name": "麻雀豆腐 ローカル役一覧早見表",
+    "url": "https://majandofu.com/wp-content/uploads/2014/11/pdf-simple-localscore-table.pdf",
+    "scope": "local yaku readings"
+  }
+}
