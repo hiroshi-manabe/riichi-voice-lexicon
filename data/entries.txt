@@ -76,8 +76,7 @@ daisuurin|大数隣|ダイスーリン@3
 daisouchiku|大竹林|ダイチクリン@3
 shousharin|小車輪|ショーシャリン@3
 paarenchan|八連荘|パーレンチャン@3;ハチレンチャン@4
-shii-san-puutaa|十三不塔|シーサンプーター@5;ジューサンプトー@5
-shii-san-puutii|十三不靠|シーサンプーティー@5
+shii-san-puutaa|十三不塔|シーサンプーター@5;シーサンプター@5
 hyakumangoku|百万石|ヒャクマンゴク@3
 benikujaku|紅孔雀|ベニクジャク@3
 uumensai|五門斉|ウーメンサイ@3;ゴモンサイ@3
@@ -196,4 +195,3 @@ shousuurin|小数隣|ショースーリン@3
 shouchikurin|小竹林|ショーチクリン@3
 kouitten|紅一点|コーイッテン@3
 ryuuiisourin|緑一色輪|リューイーソーリン@5
-shiisanwuushii|十三無靠|シーサンウーシー@5

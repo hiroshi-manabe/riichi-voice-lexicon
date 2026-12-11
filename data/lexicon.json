@@ -4581,68 +4581,27 @@
         },
         {
           "preferred": false,
-          "reading": "じゅうさんぷとー",
-          "pronunciation": "ジューサンプトー",
-          "accented_kana": "ジューサンプꜜトー",
-          "ipa": "/dʑɯːsaɴpɯtoː/",
+          "reading": "しーさんぷたー",
+          "pronunciation": "シーサンプター",
+          "accented_kana": "シーサンプꜜター",
+          "ipa": "/ɕiːsaɴpɯtaː/",
           "pitch_status": "provisional",
           "phrases": [
             {
-              "kana": "ジューサンプトー",
-              "morae": [
-                "ジュ",
-                "ー",
-                "サ",
-                "ン",
-                "プ",
-                "ト",
-                "ー"
-              ],
-              "accent": 5,
-              "downstep_kana": "ジューサンプꜜトー",
-              "pitch": "LHHHHLL",
-              "ipa": "dʑɯːsaɴpɯtoː"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "shii-san-puutii",
-      "label": "十三不靠",
-      "category": "optional_yaku",
-      "aliases": [],
-      "reading_references": [
-        "toryu",
-        "local",
-        "college",
-        "dofu"
-      ],
-      "variants": [
-        {
-          "preferred": true,
-          "reading": "しーさんぷーてぃー",
-          "pronunciation": "シーサンプーティー",
-          "accented_kana": "シーサンプꜜーティー",
-          "ipa": "/ɕiːsaɴpɯːtiː/",
-          "pitch_status": "provisional",
-          "phrases": [
-            {
-              "kana": "シーサンプーティー",
+              "kana": "シーサンプター",
               "morae": [
                 "シ",
                 "ー",
                 "サ",
                 "ン",
                 "プ",
-                "ー",
-                "ティ",
+                "タ",
                 "ー"
               ],
               "accent": 5,
-              "downstep_kana": "シーサンプꜜーティー",
-              "pitch": "LHHHHLLL",
-              "ipa": "ɕiːsaɴpɯːtiː"
+              "downstep_kana": "シーサンプꜜター",
+              "pitch": "LHHHHLL",
+              "ipa": "ɕiːsaɴpɯtaː"
             }
           ]
         }
@@ -11114,45 +11073,6 @@
               "downstep_kana": "リューイーソꜜーリン",
               "pitch": "LHHHHLLL",
               "ipa": "ɾjɯːiːsoːɾiɴ"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "shiisanwuushii",
-      "label": "十三無靠",
-      "category": "optional_yaku",
-      "aliases": [],
-      "reading_references": [
-        "college",
-        "dofu"
-      ],
-      "variants": [
-        {
-          "preferred": true,
-          "reading": "しーさんうーしー",
-          "pronunciation": "シーサンウーシー",
-          "accented_kana": "シーサンウꜜーシー",
-          "ipa": "/ɕiːsaɴɯːɕiː/",
-          "pitch_status": "provisional",
-          "phrases": [
-            {
-              "kana": "シーサンウーシー",
-              "morae": [
-                "シ",
-                "ー",
-                "サ",
-                "ン",
-                "ウ",
-                "ー",
-                "シ",
-                "ー"
-              ],
-              "accent": 5,
-              "downstep_kana": "シーサンウꜜーシー",
-              "pitch": "LHHHHLLL",
-              "ipa": "ɕiːsaɴɯːɕiː"
             }
           ]
         }

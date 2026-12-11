@@ -139,8 +139,7 @@ shousharin	小車輪	optional_yaku		1	しょうしゃりん	ショーシャリ�
 paarenchan	八連荘	optional_yaku		1	ぱーれんちゃん	パーレンチャン	パーレꜜンチャン	/paːɾeɴtɕaɴ/	3	toryu,local,college,dofu	provisional
 paarenchan	八連荘	optional_yaku		0	はちれんちゃん	ハチレンチャン	ハチレンꜜチャン	/hatɕiɾeɴtɕaɴ/	4	toryu,local,college,dofu	provisional
 shii-san-puutaa	十三不塔	optional_yaku		1	しーさんぷーたー	シーサンプーター	シーサンプꜜーター	/ɕiːsaɴpɯːtaː/	5	toryu,local,college,dofu	provisional
-shii-san-puutaa	十三不塔	optional_yaku		0	じゅうさんぷとー	ジューサンプトー	ジューサンプꜜトー	/dʑɯːsaɴpɯtoː/	5	toryu,local,college,dofu	provisional
-shii-san-puutii	十三不靠	optional_yaku		1	しーさんぷーてぃー	シーサンプーティー	シーサンプꜜーティー	/ɕiːsaɴpɯːtiː/	5	toryu,local,college,dofu	provisional
+shii-san-puutaa	十三不塔	optional_yaku		0	しーさんぷたー	シーサンプター	シーサンプꜜター	/ɕiːsaɴpɯtaː/	5	toryu,local,college,dofu	provisional
 hyakumangoku	百万石	optional_yaku		1	ひゃくまんごく	ヒャクマンゴク	ヒャクマꜜンゴク	/çakɯmaɴɡokɯ/	3	toryu,local,college,dofu	provisional
 benikujaku	紅孔雀	optional_yaku		1	べにくじゃく	ベニクジャク	ベニクꜜジャク	/beɲikɯdʑakɯ/	3	toryu,local,college,dofu	provisional
 uumensai	五門斉	optional_yaku		1	うーめんさい	ウーメンサイ	ウーメꜜンサイ	/ɯːmeɴsai/	3	toryu,local,college,dofu	provisional
@@ -339,7 +338,6 @@ shousuurin	小数隣	optional_yaku		1	しょうすーりん	ショースーリ�
 shouchikurin	小竹林	optional_yaku		1	しょうちくりん	ショーチクリン	ショーチꜜクリン	/ɕoːtɕikɯɾiɴ/	3	college,dofu	provisional
 kouitten	紅一点	optional_yaku		1	こーいってん	コーイッテン	コーイꜜッテン	/koːitteɴ/	3	college,dofu	provisional
 ryuuiisourin	緑一色輪	optional_yaku		1	りゅういーそーりん	リューイーソーリン	リューイーソꜜーリン	/ɾjɯːiːsoːɾiɴ/	5	college,dofu	provisional
-shiisanwuushii	十三無靠	optional_yaku		1	しーさんうーしー	シーサンウーシー	シーサンウꜜーシー	/ɕiːsaɴɯːɕiː/	5	college,dofu	provisional
 east	東	tile		1	とん	トン	トꜜン	/toɴ/	1	jpml	provisional
 east-seat	東家	round		1	とんちゃ	トンチャ	トンꜜチャ	/toɴtɕa/	2	npm,jpml	provisional
 east-seat	東家	round		0	とんけ	トンケ	トンꜜケ	/toɴke/	2	npm,jpml	provisional
