@@ -59,10 +59,8 @@ ALIASES = {
     "sanchahou": ["三家和了"],
     "noten": ["不聴", "ノー聴"],
     "tenpai": ["テンパイ"],
-    "han": ["飜"],
     "green": ["発"],
     "furiten": ["フリテン"],
-    "turn-discard": ["手出"],
 }
 
 

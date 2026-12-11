@@ -12,10 +12,6 @@ noten	ノーテン	call	不聴,ノー聴	0	のうてん	ノウテン	ノウテ�
 abort-nine	九種九牌の宣言	call		1	きゅうしゅきゅうはい	キューシュキューハイ	キューシュキュꜜーハイ	/kjɯːɕɯkjɯːhai/	4	npm,saikouisen	provisional
 abort-nine	九種九牌の宣言	call		0	きゅうしゅ	キューシュ	キュꜜーシュ	/kjɯːɕɯ/	1	npm,saikouisen	provisional
 abort-nine	九種九牌の宣言	call		0	きゅうしゅきゅうとうはい	キューシュキュートーハイ	キューシュキュꜜートーハイ	/kjɯːɕɯkjɯːtoːhai/	4	npm,saikouisen	provisional
-pass	見送り	call		1	ぱす	パス	パꜜス	/pasɯ/	1	npm,saikouisen	provisional
-pass	見送り	call		0	すきっぷ	スキップ	スキꜜップ	/sɯkippɯ/	2	npm,saikouisen	provisional
-pass	見送り	call		0	みおくり	ミオクリ	ミオクリ	/miokɯɾi/	0	npm,saikouisen	provisional
-pass	見送り	call		0	なきなし	ナキナシ	ナキꜜナシ	/nakinaɕi/	2	npm,saikouisen	provisional
 north-call	北抜きの宣言	call		1	ぺー	ペー	ペꜜー	/peː/	1	npm,saikouisen	provisional
 north-call	北抜きの宣言	call		0	きた	キタ	キタ	/kita/	0	npm,saikouisen	provisional
 north-call	北抜きの宣言	call		0	ぺーぬき	ペーヌキ	ペーꜜヌキ	/peːnɯki/	2	npm,saikouisen	provisional
@@ -23,43 +19,7 @@ north-call	北抜きの宣言	call		0	きたぬき	キタヌキ	キタꜜヌキ	
 north-call	北抜きの宣言	call		0	ぬき	ヌキ	ヌキ	/nɯki/	0	npm,saikouisen	provisional
 flower-call	花牌の抜き	call		1	はな	ハナ	ハナꜜ	/hana/	2	npm,saikouisen	provisional
 flower-call	花牌の抜き	call		0	はなぬき	ハナヌキ	ハナꜜヌキ	/hananɯki/	2	npm,saikouisen	provisional
-ankan	暗槓	action		1	あんかん	アンカン	アンカン	/aɴkaɴ/	0	npm,saikouisen,jpml	provisional
-daiminkan	大明槓	action		1	だいみんかん	ダイミンカン	ダイミꜜンカン	/daimiɴkaɴ/	3	npm,saikouisen,jpml	provisional
-daiminkan	大明槓	action		0	みんかん	ミンカン	ミンカン	/miɴkaɴ/	0	npm,saikouisen,jpml	provisional
-kakan	加槓	action		1	かかん	カカン	カカン	/kakaɴ/	0	npm,saikouisen,jpml	provisional
-kakan	加槓	action		0	しょうみんかん	ショーミンカン	ショーミンꜜカン	/ɕoːmiɴkaɴ/	4	npm,saikouisen,jpml	provisional
-minkan	明槓	action		1	みんかん	ミンカン	ミンカン	/miɴkaɴ/	0	npm,saikouisen,jpml	provisional
-call	副露	action		1	ふうろ	フーロ	フꜜーロ	/ɸɯːɾo/	1	npm,saikouisen,jpml	provisional
-call	副露	action		0	なき	ナキ	ナキ	/naki/	0	npm,saikouisen,jpml	provisional
-win	和了	action		1	あがり	アガリ	アガリ	/aɡaɾi/	0	npm,saikouisen,jpml	provisional
-win	和了	action		0	ほうら	ホーラ	ホꜜーラ	/hoːɾa/	1	npm,saikouisen,jpml	provisional
-ron-win	ロン和了	action		1	ろんあがり	ロンアガリ	ロンアꜜガリ	/ɾoɴaɡaɾi/	3	npm,saikouisen,jpml	provisional
-ron-win	ロン和了	action		0	ろんほうら	ロンホーラ	ロンホꜜーラ	/ɾoɴhoːɾa/	3	npm,saikouisen,jpml	provisional
-ron-win	ロン和了	action		0	であがり	デアガリ	デアガリ	/deaɡaɾi/	0	npm,saikouisen,jpml	provisional
-draw-win	ツモ和了	action		1	つもあがり	ツモアガリ	ツモアꜜガリ	/tsɯmoaɡaɾi/	3	npm,saikouisen,jpml	provisional
-draw-win	ツモ和了	action		0	つもほうら	ツモホーラ	ツモホꜜーラ	/tsɯmohoːɾa/	3	npm,saikouisen,jpml	provisional
-discard	打牌	action		1	だはい	ダハイ	ダハイ	/dahai/	0	npm,saikouisen,jpml	provisional
-discard	打牌	action		0	はいをきる	ハイヲ キル	ハꜜイヲ キꜜル	/haio kiɾɯ/	1 1	npm,saikouisen,jpml	provisional
-draw	自摸番	action		1	つもばん	ツモバン	ツモバン	/tsɯmobaɴ/	0	npm,saikouisen,jpml	provisional
-deal	配牌	action		1	はいぱい	ハイパイ	ハイパイ	/haipai/	0	npm,saikouisen,jpml	provisional
-deal	配牌	action		0	はいはい	ハイハイ	ハイハイ	/haihai/	0	npm,saikouisen,jpml	provisional
-replacement-draw	嶺上牌	action		1	りんしゃんはい	リンシャンハイ	リンシャンハꜜイ	/ɾiɴɕaɴhai/	5	npm,saikouisen,jpml	provisional
-replacement-draw	嶺上牌	action		0	りんしゃんぱい	リンシャンパイ	リンシャンパꜜイ	/ɾiɴɕaɴpai/	5	npm,saikouisen,jpml	provisional
-turn-discard	手出し	action	手出	1	てだし	テダシ	テダシ	/tedaɕi/	0	npm,saikouisen,jpml	provisional
-draw-discard	ツモ切り	action		1	つもぎり	ツモギリ	ツモギリ	/tsɯmoɡiɾi/	0	npm,saikouisen,jpml	provisional
-riichi-discard	立直宣言牌	action		1	りーちせんげんはい	リーチ センゲンハイ	リꜜーチ センゲンハꜜイ	/ɾiːtɕi seɴɡeɴhai/	1 5	npm,saikouisen,jpml	provisional
-riichi-discard	立直宣言牌	action		0	りーちはい	リーチハイ	リーチꜜハイ	/ɾiːtɕihai/	3	npm,saikouisen,jpml	provisional
-furiten	振聴	action	フリテン	1	ふりてん	フリテン	フリテン	/ɸɯɾiteɴ/	0	npm,saikouisen,jpml	provisional
-furiten-own	捨て牌フリテン	action		1	すてはいふりてん	ステハイ フリテン	ステハイ フリテン	/sɯtehai ɸɯɾiteɴ/	0 0	npm,saikouisen,jpml	provisional
-furiten-temporary	同巡フリテン	action		1	どうじゅんふりてん	ドージュン フリテン	ドージュン フリテン	/doːdʑɯɴ ɸɯɾiteɴ/	0 0	npm,saikouisen,jpml	provisional
-furiten-riichi	立直後フリテン	action		1	りーちごふりてん	リーチゴ フリテン	リーチꜜゴ フリテン	/ɾiːtɕiɡo ɸɯɾiteɴ/	3 0	npm,saikouisen,jpml	provisional
-chombo	錯和	action		1	ちょんぼ	チョンボ	チョꜜンボ	/tɕoɴbo/	1	npm,saikouisen,jpml	provisional
-chombo	錯和	action		0	さくわ	サクワ	サクワ	/sakɯwa/	0	npm,saikouisen,jpml	provisional
-false-ron	誤ロン	action		1	ごろん	ゴロン	ゴロン	/ɡoɾoɴ/	0	npm,saikouisen,jpml	provisional
-false-tsumo	誤ツモ	action		1	ごつも	ゴツモ	ゴツモ	/ɡotsɯmo/	0	npm,saikouisen,jpml	provisional
-false-call	空鳴き	action		1	からなき	カラナキ	カラナキ	/kaɾanaki/	0	npm,saikouisen,jpml	provisional
-dead-hand	和了放棄	action		1	あがりほうき	アガリホーキ	アガリホꜜーキ	/aɡaɾihoːki/	4	npm,saikouisen,jpml	provisional
-dead-hand	和了放棄	action		0	ほうらほうき	ホーラホーキ	ホーラホꜜーキ	/hoːɾahoːki/	4	npm,saikouisen,jpml	provisional
+furiten	振聴	notice	フリテン	1	ふりてん	フリテン	フリテン	/ɸɯɾiteɴ/	0	npm,saikouisen,jpml	provisional
 riichi-yaku	立直	yaku		1	りーち	リーチ	リꜜーチ	/ɾiːtɕi/	1	npm,saikouisen,mu,renmei	provisional
 double-riichi	ダブル立直	yaku	ダブルリーチ,ダブリー,両立直	1	だぶるりーち	ダブルリーチ	ダブルリꜜーチ	/dabɯɾɯɾiːtɕi/	4	npm,saikouisen,mu,renmei	provisional
 double-riichi	ダブル立直	yaku	ダブルリーチ,ダブリー,両立直	0	だぶりー	ダブリー	ダꜜブリー	/dabɯɾiː/	1	npm,saikouisen,mu,renmei	provisional
@@ -256,15 +216,9 @@ triple-yakuman	トリプル役満	score		1	とりぷるやくまん	トリプル
 triple-yakuman	トリプル役満	score		0	さんばいやくまん	サンバイヤクマン	サンバイヤꜜクマン	/saɴbaijakɯmaɴ/	5	npm,saikouisen,mu,tenhou	provisional
 quadruple-yakuman	四倍役満	score		1	よんばいやくまん	ヨンバイヤクマン	ヨンバイヤꜜクマン	/joɴbaijakɯmaɴ/	5	npm,saikouisen,mu,tenhou	provisional
 quadruple-yakuman	四倍役満	score		0	くあどらぷるやくまん	クアドラプルヤクマン	クアドラプルヤꜜクマン	/kɯadoɾapɯɾɯjakɯmaɴ/	7	npm,saikouisen,mu,tenhou	provisional
-fu	符	score		1	ふ	フ	フꜜ	/ɸɯ/	1	npm,saikouisen,mu,tenhou	provisional
-han	翻	score	飜	1	はん	ハン	ハꜜン	/haɴ/	1	npm,saikouisen,mu,tenhou	provisional
-han	翻	score	飜	0	ふぁん	ファン	ファꜜン	/ɸaɴ/	1	npm,saikouisen,mu,tenhou	provisional
-han	翻	score	飜	0	ぱん	パン	パꜜン	/paɴ/	1	npm,saikouisen,mu,tenhou	provisional
 fan-yaku	翻牌	score		1	やくはい	ヤクハイ	ヤクハイ	/jakɯhai/	0	npm,saikouisen,mu,tenhou	provisional
 fan-yaku	翻牌	score		0	ふぁんぱい	ファンパイ	ファンパイ	/ɸaɴpai/	0	npm,saikouisen,mu,tenhou	provisional
 fan-yaku	翻牌	score		0	はんぱい	ハンパイ	ハンパイ	/haɴpai/	0	npm,saikouisen,mu,tenhou	provisional
-pao	責任払い	score		1	せきにんばらい	セキニンバライ	セキニンバꜜライ	/sekiɲiɴbaɾai/	5	npm,saikouisen,mu,tenhou	provisional
-pao	責任払い	score		0	ぱお	パオ	パꜜオ	/pao/	1	npm,saikouisen,mu,tenhou	provisional
 tobi	飛び	score		1	とび	トビ	トビ	/tobi/	0	npm,saikouisen,mu,tenhou	provisional
 tobi	飛び	score		0	はこてん	ハコテン	ハコテン	/hakoteɴ/	0	npm,saikouisen,mu,tenhou	provisional
 tobi	飛び	score		0	とんでおわり	トンデ オワリ	トンデ オワリ	/toɴde owaɾi/	0 0	npm,saikouisen,mu,tenhou	provisional
@@ -284,8 +238,6 @@ zenchan	全荘	round		0	いーちゃん	イーチャン	イーチャン	/iːtɕa
 oorasu	オーラス	round		1	おーらす	オーラス	オーラス	/oːɾasɯ/	0	npm,saikouisen,tenhou,jpml	provisional
 oorasu	オーラス	round		0	おーらす	オーラス	オꜜーラス	/oːɾasɯ/	1	npm,saikouisen,tenhou,jpml	provisional
 oorasu	オーラス	round		0	おーるらすと	オールラスト	オールラꜜスト	/oːɾɯɾasɯto/	4	npm,saikouisen,tenhou,jpml	provisional
-last-dealer	ラス親	round		1	らすおや	ラスオヤ	ラスꜜオヤ	/ɾasɯoja/	2	npm,saikouisen,tenhou,jpml	provisional
-last-dealer	ラス親	round		0	らすとおや	ラストオヤ	ラストオꜜヤ	/ɾasɯtooja/	4	npm,saikouisen,tenhou,jpml	provisional
 renchan	連荘	round		1	れんちゃん	レンチャン	レンチャン	/ɾeɴtɕaɴ/	0	npm,saikouisen,tenhou,jpml	provisional
 renchan	連荘	round		0	おやれんちゃん	オヤレンチャン	オヤレꜜンチャン	/ojaɾeɴtɕaɴ/	3	npm,saikouisen,tenhou,jpml	provisional
 oyanagare	親流れ	round		1	おやながれ	オヤナガレ	オヤナꜜガレ	/ojanaɡaɾe/	3	npm,saikouisen,tenhou,jpml	provisional
@@ -299,18 +251,12 @@ pei-iri	北入	round		0	ぺーいり	ペーイリ	ペーイリ	/peːiɾi/	0	npm,
 pei-iri	北入	round		0	きたいり	キタイリ	キタイリ	/kitaiɾi/	0	npm,saikouisen,tenhou,jpml	provisional
 enchou	延長戦	round		1	えんちょうせん	エンチョーセン	エンチョꜜーセン	/eɴtɕoːseɴ/	3	npm,saikouisen,tenhou,jpml	provisional
 enchou	延長戦	round		0	えんちょう	エンチョー	エンチョー	/eɴtɕoː/	0	npm,saikouisen,tenhou,jpml	provisional
-oyaban	親番	round		1	おやばん	オヤバン	オヤバン	/ojabaɴ/	0	npm,saikouisen,tenhou,jpml	provisional
-ko	子	round		1	こ	コ	コ	/ko/	0	npm,saikouisen,tenhou,jpml	provisional
-ko	子	round		0	こかた	コカタ	コカタ	/kokata/	0	npm,saikouisen,tenhou,jpml	provisional
-oya	親	round		1	おや	オヤ	オヤꜜ	/oja/	2	npm,saikouisen,tenhou,jpml	provisional
 agariyame	和了止め	round		1	あがりやめ	アガリヤメ	アガリヤメ	/aɡaɾijame/	0	npm,saikouisen,tenhou,jpml	provisional
 tenpai-yame	聴牌止め	round		1	てんぱいやめ	テンパイヤメ	テンパイヤメ	/teɴpaijame/	0	npm,saikouisen,tenhou,jpml	provisional
 bakaze	場風	round		1	ばかぜ	バカゼ	バカゼ	/bakaze/	0	npm,saikouisen,tenhou,jpml	provisional
 bakaze	場風	round		0	ちゃんふぉん	チャンフォン	チャンフォꜜン	/tɕaɴɸoɴ/	3	npm,saikouisen,tenhou,jpml	provisional
 jikaze	自風	round		1	じかぜ	ジカゼ	ジカゼ	/dʑikaze/	0	npm,saikouisen,tenhou,jpml	provisional
 jikaze	自風	round		0	めんふぉん	メンフォン	メンフォꜜン	/meɴɸoɴ/	3	npm,saikouisen,tenhou,jpml	provisional
-double-wind	連風牌	round		1	れんふぉんぱい	レンフォンパイ	レンフォンパꜜイ	/ɾeɴɸoɴpai/	5	npm,saikouisen,tenhou,jpml	provisional
-double-wind	連風牌	round		0	れんぷーはい	レンプーハイ	レンプーハꜜイ	/ɾeɴpɯːhai/	5	npm,saikouisen,tenhou,jpml	provisional
 dabuton	ダブ東	round		1	だぶとん	ダブトン	ダブトン	/dabɯtoɴ/	0	npm,saikouisen,tenhou,jpml	provisional
 dabuton	ダブ東	round		0	だぶるとん	ダブルトン	ダブルトꜜン	/dabɯɾɯtoɴ/	4	npm,saikouisen,tenhou,jpml	provisional
 dabuton	ダブ東	round		0	れんふぉんとん	レンフォントン	レンフォントꜜン	/ɾeɴɸoɴtoɴ/	5	npm,saikouisen,tenhou,jpml	provisional
@@ -336,94 +282,13 @@ aka-dora	赤ドラ	dora		0	あか	アカ	アꜜカ	/aka/	1	tenhou,npm,jpml	provi
 nuki-dora	抜きドラ	dora		1	ぬきどら	ヌキドラ	ヌキドラ	/nɯkidoɾa/	0	tenhou,npm,jpml	provisional
 nuki-dora	抜きドラ	dora		0	ぺーどら	ペードラ	ペードꜜラ	/peːdoɾa/	3	tenhou,npm,jpml	provisional
 nuki-dora	抜きドラ	dora		0	きたどら	キタドラ	キタドꜜラ	/kitadoɾa/	3	tenhou,npm,jpml	provisional
-dora-indicator	ドラ表示牌	dora		1	どらひょうじはい	ドラ ヒョージハイ	ドꜜラ ヒョージハꜜイ	/doɾa çoːdʑihai/	1 4	tenhou,npm,jpml	provisional
-dora-indicator	ドラ表示牌	dora		0	どらひょうじはい	ドラヒョージハイ	ドラヒョージハꜜイ	/doɾaçoːdʑihai/	6	tenhou,npm,jpml	provisional
-dora-indicator	ドラ表示牌	dora		0	どらひょう	ドラヒョー	ドラヒョꜜー	/doɾaçoː/	3	tenhou,npm,jpml	provisional
 honba	本場	dora		1	ほんば	ホンバ	ホンバ	/hoɴba/	0	tenhou,npm,jpml	provisional
 honba	本場	dora		0	つみぼう	ツミボー	ツミボー	/tsɯmiboː/	0	tenhou,npm,jpml	provisional
 honba	本場	dora		0	しゃぼー	シャボー	シャボー	/ɕaboː/	0	tenhou,npm,jpml	provisional
 kyoutaku	供託	dora		1	きょうたく	キョータク	キョータク	/kjoːtakɯ/	0	tenhou,npm,jpml	provisional
 kyoutaku	供託	dora		0	きょうたくぼう	キョータクボー	キョータクボꜜー	/kjoːtakɯboː/	5	tenhou,npm,jpml	provisional
-riichi-stick	立直棒	dora		1	りーちぼう	リーチボー	リーチꜜボー	/ɾiːtɕiboː/	3	tenhou,npm,jpml	provisional
-riichi-stick	立直棒	dora		0	りーぼー	リーボー	リꜜーボー	/ɾiːboː/	1	tenhou,npm,jpml	provisional
-shanten	向聴	hand		1	しゃんてん	シャンテン	シャンテン	/ɕaɴteɴ/	0	jpml,npm,saikouisen	provisional
-furou	副露牌	hand		1	ふうろはい	フーロハイ	フーロꜜハイ	/ɸɯːɾohai/	3	jpml,npm,saikouisen	provisional
-furou	副露牌	hand		0	なきはい	ナキハイ	ナキハꜜイ	/nakihai/	3	jpml,npm,saikouisen	provisional
-furou	副露牌	hand		0	さらしはい	サラシハイ	サラシハꜜイ	/saɾaɕihai/	4	jpml,npm,saikouisen	provisional
-kan-tsu	槓子	hand		1	かんつ	カンツ	カꜜンツ	/kaɴtsɯ/	1	jpml,npm,saikouisen	provisional
-koutsu	刻子	hand		1	こうつ	コーツ	コꜜーツ	/koːtsɯ/	1	jpml,npm,saikouisen	provisional
-koutsu	刻子	hand		0	こうつ	コーツ	コーツ	/koːtsɯ/	0	jpml,npm,saikouisen	provisional
-shuntsu	順子	hand		1	しゅんつ	シュンツ	シュꜜンツ	/ɕɯɴtsɯ/	1	jpml,npm,saikouisen	provisional
-shuntsu	順子	hand		0	しゅんつ	シュンツ	シュンツ	/ɕɯɴtsɯ/	0	jpml,npm,saikouisen	provisional
-toitsu	対子	hand		1	といつ	トイツ	トイツ	/toitsɯ/	0	jpml,npm,saikouisen	provisional
-toitsu	対子	hand		0	といつ	トイツ	トꜜイツ	/toitsɯ/	1	jpml,npm,saikouisen	provisional
-tatsu	搭子	hand		1	たーつ	ターツ	タꜜーツ	/taːtsɯ/	1	jpml,npm,saikouisen	provisional
-mentsu	面子	hand		1	めんつ	メンツ	メꜜンツ	/meɴtsɯ/	1	jpml,npm,saikouisen	provisional
-mentsu	面子	hand		0	めんつ	メンツ	メンツ	/meɴtsɯ/	0	jpml,npm,saikouisen	provisional
-jantou	雀頭	hand		1	じゃんとう	ジャントー	ジャントー	/dʑaɴtoː/	0	jpml,npm,saikouisen	provisional
-jantou	雀頭	hand		0	あたま	アタマ	アタマꜜ	/atama/	3	jpml,npm,saikouisen	provisional
-ryanmen	両面	hand		1	りゃんめん	リャンメン	リャꜜンメン	/ɾjaɴmeɴ/	1	jpml,npm,saikouisen	provisional
-ryanmen	両面	hand		0	りゃんめん	リャンメン	リャンメン	/ɾjaɴmeɴ/	0	jpml,npm,saikouisen	provisional
-kanchan	嵌張	hand		1	かんちゃん	カンチャン	カンチャン	/kaɴtɕaɴ/	0	jpml,npm,saikouisen	provisional
-kanchan	嵌張	hand		0	かんちゃん	カンチャン	カꜜンチャン	/kaɴtɕaɴ/	1	jpml,npm,saikouisen	provisional
-penchan	辺張	hand		1	ぺんちゃん	ペンチャン	ペンチャン	/peɴtɕaɴ/	0	jpml,npm,saikouisen	provisional
-penchan	辺張	hand		0	ぺんちゃん	ペンチャン	ペꜜンチャン	/peɴtɕaɴ/	1	jpml,npm,saikouisen	provisional
-shanpon	双碰	hand		1	しゃんぽん	シャンポン	シャンポン	/ɕaɴpoɴ/	0	jpml,npm,saikouisen	provisional
-shanpon	双碰	hand		0	しゃぼ	シャボ	シャꜜボ	/ɕabo/	1	jpml,npm,saikouisen	provisional
-shanpon	双碰	hand		0	しゃんぽん	シャンポン	シャꜜンポン	/ɕaɴpoɴ/	1	jpml,npm,saikouisen	provisional
-tanki	単騎	hand		1	たんき	タンキ	タꜜンキ	/taɴki/	1	jpml,npm,saikouisen	provisional
-nobetan	延べ単	hand		1	のべたん	ノベタン	ノベタン	/nobetaɴ/	0	jpml,npm,saikouisen	provisional
-nobetan	延べ単	hand		0	のべたん	ノベタン	ノベꜜタン	/nobetaɴ/	2	jpml,npm,saikouisen	provisional
-machi	待ち	hand		1	まち	マチ	マチꜜ	/matɕi/	2	jpml,npm,saikouisen	provisional
-agarihai	和了牌	hand		1	あがりはい	アガリハイ	アガリハꜜイ	/aɡaɾihai/	4	jpml,npm,saikouisen	provisional
-yuukouhai	有効牌	hand		1	ゆうこうはい	ユーコーハイ	ユーコーハꜜイ	/jɯːkoːhai/	5	jpml,npm,saikouisen	provisional
-genbutsu	現物	hand		1	げんぶつ	ゲンブツ	ゲンブツ	/ɡeɴbɯtsɯ/	0	jpml,npm,saikouisen	provisional
-suji	筋	hand		1	すじ	スジ	スꜜジ	/sɯdʑi/	1	jpml,npm,saikouisen	provisional
-suji	筋	hand		0	すじ	スジ	スジꜜ	/sɯdʑi/	2	jpml,npm,saikouisen	provisional
-anpai	安牌	hand		1	あんぱい	アンパイ	アンパイ	/aɴpai/	0	jpml,npm,saikouisen	provisional
-anpai	安牌	hand		0	あんぱい	アンパイ	アꜜンパイ	/aɴpai/	1	jpml,npm,saikouisen	provisional
-takame	高目	hand		1	たかめ	タカメ	タカメ	/takame/	0	jpml,npm,saikouisen	provisional
-takame	高目	hand		0	たかめ	タカメ	タカꜜメ	/takame/	2	jpml,npm,saikouisen	provisional
-yasume	安目	hand		1	やすめ	ヤスメ	ヤスメ	/jasɯme/	0	jpml,npm,saikouisen	provisional
-yasume	安目	hand		0	やすめ	ヤスメ	ヤスꜜメ	/jasɯme/	2	jpml,npm,saikouisen	provisional
-kata-agari	片和了	hand		1	かたあがり	カタアガリ	カタアガリ	/kataaɡaɾi/	0	jpml,npm,saikouisen	provisional
-yakunashi	役なし	hand		1	やくなし	ヤクナシ	ヤクꜜナシ	/jakɯnaɕi/	2	jpml,npm,saikouisen	provisional
-yakunashi	役なし	hand		0	やくがありません	ヤクガ アリマセン	ヤクꜜガ アリマセꜜン	/jakɯɡa aɾimaseɴ/	2 4	jpml,npm,saikouisen	provisional
-open-tanyao	喰い断	hand		1	くいたん	クイタン	クイタン	/kɯitaɴ/	0	jpml,npm,saikouisen	provisional
-atozuke	後付け	hand		1	あとづけ	アトヅケ	アトヅケ	/atozɯke/	0	jpml,npm,saikouisen	provisional
-atozuke	後付け	hand		0	あとずけ	アトズケ	アトズケ	/atozɯke/	0	jpml,npm,saikouisen	provisional
-kuikae	喰い替え	hand		1	くいかえ	クイカエ	クイカエ	/kɯikae/	0	jpml,npm,saikouisen	provisional
-nido-uke	二度受け	hand		1	にどうけ	ニドウケ	ニドウケ	/ɲidoɯke/	0	jpml,npm,saikouisen	provisional
-saki-zumo	先ヅモ	hand		1	さきづも	サキヅモ	サキヅモ	/sakizɯmo/	0	jpml,npm,saikouisen	provisional
-saki-zumo	先ヅモ	hand		0	さきずも	サキズモ	サキズモ	/sakizɯmo/	0	jpml,npm,saikouisen	provisional
-yamayomi	山読み	hand		1	やまよみ	ヤマヨミ	ヤマヨミ	/jamajomi/	0	jpml,npm,saikouisen	provisional
-kawa	河	hand		1	かわ	カワ	カワꜜ	/kawa/	2	jpml,npm,saikouisen	provisional
-kawa	河	hand		0	ほー	ホー	ホꜜー	/hoː/	1	jpml,npm,saikouisen	provisional
-sutehai	捨て牌	hand		1	すてはい	ステハイ	ステハイ	/sɯtehai/	0	jpml,npm,saikouisen	provisional
-sutehai	捨て牌	hand		0	すてぱい	ステパイ	ステパイ	/sɯtepai/	0	jpml,npm,saikouisen	provisional
-wanpai	王牌	hand		1	わんぱい	ワンパイ	ワンパイ	/waɴpai/	0	jpml,npm,saikouisen	provisional
-haitei-tile	海底牌	hand		1	はいていはい	ハイテイハイ	ハイテイハꜜイ	/haiteihai/	5	jpml,npm,saikouisen	provisional
-houtei-tile	河底牌	hand		1	ほうていはい	ホーテイハイ	ホーテイハꜜイ	/hoːteihai/	5	jpml,npm,saikouisen	provisional
-live-wall	牌山	hand		1	はいやま	ハイヤマ	ハイヤマ	/haijama/	0	jpml,npm,saikouisen	provisional
-live-wall	牌山	hand		0	やま	ヤマ	ヤマꜜ	/jama/	2	jpml,npm,saikouisen	provisional
-manzu	萬子	hand		1	まんず	マンズ	マンズ	/maɴzɯ/	0	jpml,npm,saikouisen	provisional
-manzu	萬子	hand		0	わんず	ワンズ	ワンズ	/waɴzɯ/	0	jpml,npm,saikouisen	provisional
-pinzu	筒子	hand		1	ぴんず	ピンズ	ピンズ	/piɴzɯ/	0	jpml,npm,saikouisen	provisional
-souzu	索子	hand		1	そーず	ソーズ	ソーズ	/soːzɯ/	0	jpml,npm,saikouisen	provisional
-ji-hai	字牌	hand		1	じはい	ジハイ	ジハイ	/dʑihai/	0	jpml,npm,saikouisen	provisional
-ji-hai	字牌	hand		0	つーぱい	ツーパイ	ツーパイ	/tsɯːpai/	0	jpml,npm,saikouisen	provisional
-suupai	数牌	hand		1	すーはい	スーハイ	スーハイ	/sɯːhai/	0	jpml,npm,saikouisen	provisional
-suupai	数牌	hand		0	しゅーぱい	シューパイ	シューパイ	/ɕɯːpai/	0	jpml,npm,saikouisen	provisional
-suupai	数牌	hand		0	かずはい	カズハイ	カズハイ	/kazɯhai/	0	jpml,npm,saikouisen	provisional
-yaochuuhai	么九牌	hand		1	やおちゅーはい	ヤオチューハイ	ヤオチューハꜜイ	/jaotɕɯːhai/	5	jpml,npm,saikouisen	provisional
-yaochuuhai	么九牌	hand		0	やおきゅうはい	ヤオキューハイ	ヤオキューハꜜイ	/jaokjɯːhai/	5	jpml,npm,saikouisen	provisional
-routouhai	老頭牌	hand		1	ろうとうはい	ロートーハイ	ロートーハꜜイ	/ɾoːtoːhai/	5	jpml,npm,saikouisen	provisional
-chuuchanhai	中張牌	hand		1	ちゅーちゃんぱい	チューチャンパイ	チューチャンパꜜイ	/tɕɯːtɕaɴpai/	5	jpml,npm,saikouisen	provisional
-chuuchanhai	中張牌	hand		0	ちゅーちゃんはい	チューチャンハイ	チューチャンハꜜイ	/tɕɯːtɕaɴhai/	5	jpml,npm,saikouisen	provisional
-sangenpai	三元牌	hand		1	さんげんぱい	サンゲンパイ	サンゲンパꜜイ	/saɴɡeɴpai/	5	jpml,npm,saikouisen	provisional
-sangenpai	三元牌	hand		0	さんげんはい	サンゲンハイ	サンゲンハꜜイ	/saɴɡeɴhai/	5	jpml,npm,saikouisen	provisional
-fonpai	風牌	hand		1	かぜはい	カゼハイ	カゼハイ	/kazehai/	0	jpml,npm,saikouisen	provisional
-fonpai	風牌	hand		0	ふぉんぱい	フォンパイ	フォンパイ	/ɸoɴpai/	0	jpml,npm,saikouisen	provisional
+yakunashi	役なし	notice		1	やくなし	ヤクナシ	ヤクꜜナシ	/jakɯnaɕi/	2	jpml,npm,saikouisen	provisional
+yakunashi	役なし	notice		0	やくがありません	ヤクガ アリマセン	ヤクꜜガ アリマセꜜン	/jakɯɡa aɾimaseɴ/	2 4	jpml,npm,saikouisen	provisional
 taikyoku-start	対局開始	announcer		1	たいきょくかいし	タイキョクカイシ	タイキョクカꜜイシ	/taikjokɯkaiɕi/	5		provisional
 kyoku-start	局開始	announcer		1	きょくかいし	キョクカイシ	キョクカꜜイシ	/kjokɯkaiɕi/	3		provisional
 taikyoku-finish	対局終了	announcer		1	たいきょくしゅうりょう	タイキョクシューリョー	タイキョクシュꜜーリョー	/taikjokɯɕɯːɾjoː/	5		provisional
@@ -431,8 +296,6 @@ greeting	対局開始の挨拶	announcer		1	よろしくおねがいします	�
 greeting	対局開始の挨拶	announcer		0	よろしく	ヨロシク	ヨロシク	/joɾoɕikɯ/	0		provisional
 thanks	対局終了の挨拶	announcer		1	ありがとうございました	アリガトー ゴザイマシタ	アリꜜガトー ゴザイマシꜜタ	/aɾiɡatoː ɡozaimaɕita/	2 5		provisional
 thanks	対局終了の挨拶	announcer		0	おつかれさまでした	オツカレサマ デシタ	オツカレサꜜマ デꜜシタ	/otsɯkaɾesama deɕita/	5 1		provisional
-score-announcement	点数精算	announcer		1	てんすうせいさん	テンスーセーサン	テンスーセꜜーサン	/teɴsɯːseːsaɴ/	5		provisional
-score-announcement	点数精算	announcer		0	てんぼういどう	テンボーイドー	テンボーイꜜドー	/teɴboːidoː/	5		provisional
 rank-first	一位	announcer		1	いちい	イチイ	イチꜜイ	/itɕii/	2		provisional
 rank-first	一位	announcer		0	とっぷ	トップ	トꜜップ	/toppɯ/	1		provisional
 rank-second	二位	announcer		1	にい	ニイ	ニꜜイ	/ɲii/	1		provisional
@@ -442,11 +305,6 @@ rank-fourth	四位	announcer		1	よんい	ヨンイ	ヨꜜンイ	/joɴi/	1		prov
 rank-fourth	四位	announcer		0	らす	ラス	ラꜜス	/ɾasɯ/	1		provisional
 rank-fourth	四位	announcer		0	よんちゃ	ヨンチャ	ヨꜜンチャ	/joɴtɕa/	1		provisional
 first-place	優勝	announcer		1	ゆうしょう	ユーショー	ユーショー	/jɯːɕoː/	0		provisional
-nashi	なし	announcer		1	なし	ナシ	ナꜜシ	/naɕi/	1		provisional
-first-dealer	起家	round		1	ちーちゃ	チーチャ	チꜜーチャ	/tɕiːtɕa/	1	npm,jpml	provisional
-first-dealer	起家	round		0	きちゃ	キチャ	キꜜチャ	/kitɕa/	1	npm,jpml	provisional
-initial-east	起親	round		1	ちーちゃ	チーチャ	チꜜーチャ	/tɕiːtɕa/	1	npm,jpml	provisional
-initial-east	起親	round		0	きおや	キオヤ	キオꜜヤ	/kioja/	2	npm,jpml	provisional
 overtime-south	南場	round		1	なんば	ナンバ	ナンバ	/naɴba/	0	npm,jpml	provisional
 overtime-south	南場	round		0	なんちゃん	ナンチャン	ナンチャン	/naɴtɕaɴ/	0	npm,jpml	provisional
 east-round	東場	round		1	とんば	トンバ	トンバ	/toɴba/	0	npm,jpml	provisional
@@ -457,16 +315,14 @@ north-round	北場	round		1	ぺーば	ペーバ	ペーバ	/peːba/	0	npm,jpml	pr
 north-round	北場	round		0	ぺーちゃん	ペーチャン	ペーチャン	/peːtɕaɴ/	0	npm,jpml	provisional
 all-last-dealer-win	オーラス親の和了	round		1	おーらすおやのあがり	オーラス オヤノ アガリ	オーラス オヤꜜノ アガリ	/oːɾasɯ ojano aɡaɾi/	0 2 0	npm,jpml	provisional
 riichi-established	立直成立	round		1	りーちせいりつ	リーチ セーリツ	リꜜーチ セーリツ	/ɾiːtɕi seːɾitsɯ/	1 0	npm,jpml	provisional
-next-hand	次局	action		1	じきょく	ジキョク	ジキョク	/dʑikjokɯ/	0	npm,jpml	provisional
-next-hand	次局	action		0	つぎのきょく	ツギノキョク	ツギノキョꜜク	/tsɯɡinokjokɯ/	4	npm,jpml	provisional
-last-tile	最後のツモ	action		1	さいごのつも	サイゴノ ツモ	サꜜイゴノ ツꜜモ	/saiɡono tsɯmo/	1 1	npm,jpml	provisional
-rinshan-draw	嶺上牌をツモ	action		1	りんしゃんはいをつも	リンシャンハイヲ ツモ	リンシャンハꜜイヲ ツꜜモ	/ɾiɴɕaɴhaio tsɯmo/	5 1	npm,jpml	provisional
-dora-open	新ドラ公開	action		1	しんどらこうかい	シンドラ コーカイ	シンドラ コーカイ	/ɕiɴdoɾa koːkai/	0 0	npm,jpml	provisional
-reach-tenpai	聴牌しました	action		1	てんぱいしました	テンパイ シマシタ	テンパイ シマꜜシタ	/teɴpai ɕimaɕita/	0 2	npm,jpml	provisional
-noten-announcement	ノーテンです	action		1	のーてんです	ノーテンデス	ノꜜーテンデス	/noːteɴdesɯ/	1	npm,jpml	provisional
-tenpai-announcement	聴牌です	action		1	てんぱいです	テンパイデス	テンパイデꜜス	/teɴpaidesɯ/	5	npm,jpml	provisional
-tenpai-announcement	聴牌です	action		0	てんぱいです	テンパイデス	テンパイデス	/teɴpaidesɯ/	0	npm,jpml	provisional
-win-announcement	和了です	action		1	あがりです	アガリデス	アガリデス	/aɡaɾidesɯ/	0	npm,jpml	provisional
+next-hand	次局	notice		1	じきょく	ジキョク	ジキョク	/dʑikjokɯ/	0	npm,jpml	provisional
+next-hand	次局	notice		0	つぎのきょく	ツギノキョク	ツギノキョꜜク	/tsɯɡinokjokɯ/	4	npm,jpml	provisional
+dora-open	新ドラ公開	notice		1	しんどらこうかい	シンドラ コーカイ	シンドラ コーカイ	/ɕiɴdoɾa koːkai/	0 0	npm,jpml	provisional
+reach-tenpai	聴牌しました	notice		1	てんぱいしました	テンパイ シマシタ	テンパイ シマꜜシタ	/teɴpai ɕimaɕita/	0 2	npm,jpml	provisional
+noten-announcement	ノーテンです	notice		1	のーてんです	ノーテンデス	ノꜜーテンデス	/noːteɴdesɯ/	1	npm,jpml	provisional
+tenpai-announcement	聴牌です	notice		1	てんぱいです	テンパイデス	テンパイデꜜス	/teɴpaidesɯ/	5	npm,jpml	provisional
+tenpai-announcement	聴牌です	notice		0	てんぱいです	テンパイデス	テンパイデス	/teɴpaidesɯ/	0	npm,jpml	provisional
+win-announcement	和了です	notice		1	あがりです	アガリデス	アガリデス	/aɡaɾidesɯ/	0	npm,jpml	provisional
 suukan-sanryou	四槓散了	draw		1	すーかんさんら	スーカンサンラ	スーカンサꜜンラ	/sɯːkaɴsaɴɾa/	5	npm,saikouisen,tenhou	provisional
 suukan-sanryou	四槓散了	draw		0	よんかんさんりょう	ヨンカンサンリョー	ヨンカンサꜜンリョー	/joɴkaɴsaɴɾjoː/	5	npm,saikouisen,tenhou	provisional
 suukan-sanryou	四槓散了	draw		0	すーかんさんりょう	スーカンサンリョー	スーカンサꜜンリョー	/sɯːkaɴsaɴɾjoː/	5	npm,saikouisen,tenhou	provisional
@@ -479,8 +335,6 @@ noten-two	二人ノーテン	draw		1	ふたりのーてん	フタリ ノーテ�
 noten-three	三人ノーテン	draw		1	さんにんのーてん	サンニン ノーテン	サンニꜜン ノꜜーテン	/saɴɲiɴ noːteɴ/	3 1	npm,saikouisen,tenhou	provisional
 match-resume	対局再開	announcer		1	たいきょくさいかい	タイキョクサイカイ	タイキョクサꜜイカイ	/taikjokɯsaikai/	5		provisional
 round-end	この局は終了	announcer		1	このきょくわしゅうりょう	コノキョクワ シューリョー	コノキョꜜクワ シューリョー	/konokjokɯwa ɕɯːɾjoː/	3 0		provisional
-award	得点	announcer		1	とくてん	トクテン	トクテン	/tokɯteɴ/	0		provisional
-tenpai-announced	聴牌宣言	announcer		1	てんぱいせんげん	テンパイセンゲン	テンパイセꜜンゲン	/teɴpaiseɴɡeɴ/	5		provisional
 shousuurin	小数隣	optional_yaku		1	しょうすーりん	ショースーリン	ショースꜜーリン	/ɕoːsɯːɾiɴ/	3	college,dofu	provisional
 shouchikurin	小竹林	optional_yaku		1	しょうちくりん	ショーチクリン	ショーチꜜクリン	/ɕoːtɕikɯɾiɴ/	3	college,dofu	provisional
 kouitten	紅一点	optional_yaku		1	こーいってん	コーイッテン	コーイꜜッテン	/koːitteɴ/	3	college,dofu	provisional
