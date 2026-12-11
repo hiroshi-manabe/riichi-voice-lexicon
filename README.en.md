@@ -9,7 +9,7 @@ The lexicon covers player calls, standard yaku and yakuman, selected optional ya
 | Entry | Preferred | Kana reading | Pronunciation with downstep |
 | --- | --- | --- | --- |
 | 三色同順 | Yes | さんしょく | サꜜンショク |
-| 三色同順 | | さんしょくどうじゅん | サꜜンショク ドꜜージュン |
+| 三色同順 | | さんしょくどうじゅん | サꜜンショク ドージュン |
 | 混全帯么九 | Yes | ちゃんた | チャꜜンタ |
 | 混全帯么九 | | ちゃんたいやお | チャンタꜜイヤオ |
 

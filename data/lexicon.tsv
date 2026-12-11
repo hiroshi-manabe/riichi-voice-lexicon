@@ -96,7 +96,7 @@ yakuhai-hatsu	役牌 發	yaku		0	やくはい はつ	ヤクハイ ハツ	ヤク�
 yakuhai-chun	役牌 中	yaku		1	ちゅん	チュン	チュꜜン	/tɕɯɴ/	1	npm,saikouisen,mu,renmei	provisional
 yakuhai-chun	役牌 中	yaku		0	やくはい ちゅん	ヤクハイ チュン	ヤクハイ チュꜜン	/jakɯhai tɕɯɴ/	0 1	npm,saikouisen,mu,renmei	provisional
 sanshoku-doujun	三色同順	yaku	三色,サンショク	1	さんしょく	サンショク	サꜜンショク	/saɴɕokɯ/	1	npm,saikouisen,mu,renmei	prompt_example
-sanshoku-doujun	三色同順	yaku	三色,サンショク	0	さんしょくどうじゅん	サンショク ドージュン	サꜜンショク ドꜜージュン	/saɴɕokɯ doːdʑɯɴ/	1 1	npm,saikouisen,mu,renmei	prompt_example
+sanshoku-doujun	三色同順	yaku	三色,サンショク	0	さんしょくどうじゅん	サンショク ドージュン	サꜜンショク ドージュン	/saɴɕokɯ doːdʑɯɴ/	1 0	npm,saikouisen,mu,renmei	prompt_example
 sanshoku-doujun	三色同順	yaku	三色,サンショク	0	さんしょくどーじゅん	サンショクドージュン	サンショクドꜜージュン	/saɴɕokɯdoːdʑɯɴ/	5	npm,saikouisen,mu,renmei	provisional
 sanshoku-doujun	三色同順	yaku	三色,サンショク	0	さんそーとんしゅん	サンソートンシュン	サンソートꜜンシュン	/saɴsoːtoɴɕɯɴ/	5	npm,saikouisen,mu,renmei	provisional
 sanshoku-doukou	三色同刻	yaku		1	さんしょくどーこー	サンショクドーコー	サンショクドꜜーコー	/saɴɕokɯdoːkoː/	5	npm,saikouisen,mu,renmei	provisional

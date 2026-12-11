@@ -3061,7 +3061,7 @@
           "preferred": false,
           "reading": "さんしょくどうじゅん",
           "pronunciation": "サンショク ドージュン",
-          "accented_kana": "サꜜンショク ドꜜージュン",
+          "accented_kana": "サꜜンショク ドージュン",
           "ipa": "/saɴɕokɯ doːdʑɯɴ/",
           "pitch_status": "prompt_example",
           "phrases": [
@@ -3086,9 +3086,9 @@
                 "ジュ",
                 "ン"
               ],
-              "accent": 1,
-              "downstep_kana": "ドꜜージュン",
-              "pitch": "HLLL",
+              "accent": 0,
+              "downstep_kana": "ドージュン",
+              "pitch": "LHHH",
               "ipa": "doːdʑɯɴ"
             }
           ]
