@@ -336,7 +336,7 @@
       "variants": [
         {
           "preferred": true,
-          "reading": "きゅーしゅきゅーはい",
+          "reading": "きゅうしゅきゅうはい",
           "pronunciation": "キューシュキューハイ",
           "accented_kana": "キューシュキュꜜーハイ",
           "ipa": "/kjɯːɕɯkjɯːhai/",
@@ -362,7 +362,7 @@
         },
         {
           "preferred": false,
-          "reading": "きゅーしゅ",
+          "reading": "きゅうしゅ",
           "pronunciation": "キューシュ",
           "accented_kana": "キュꜜーシュ",
           "ipa": "/kjɯːɕɯ/",
@@ -384,7 +384,7 @@
         },
         {
           "preferred": false,
-          "reading": "きゅーしゅきゅーとーはい",
+          "reading": "きゅうしゅきゅうとうはい",
           "pronunciation": "キューシュキュートーハイ",
           "accented_kana": "キューシュキュꜜートーハイ",
           "ipa": "/kjɯːɕɯkjɯːtoːhai/",
@@ -823,7 +823,7 @@
         },
         {
           "preferred": false,
-          "reading": "しょーみんかん",
+          "reading": "しょうみんかん",
           "pronunciation": "ショーミンカン",
           "accented_kana": "ショーミンꜜカン",
           "ipa": "/ɕoːmiɴkaɴ/",
@@ -897,7 +897,7 @@
       "variants": [
         {
           "preferred": true,
-          "reading": "ふーろ",
+          "reading": "ふうろ",
           "pronunciation": "フーロ",
           "accented_kana": "フꜜーロ",
           "ipa": "/ɸɯːɾo/",
@@ -975,7 +975,7 @@
         },
         {
           "preferred": false,
-          "reading": "ほーら",
+          "reading": "ほうら",
           "pronunciation": "ホーラ",
           "accented_kana": "ホꜜーラ",
           "ipa": "/hoːɾa/",
@@ -1034,7 +1034,7 @@
         },
         {
           "preferred": false,
-          "reading": "ろんほーら",
+          "reading": "ろんほうら",
           "pronunciation": "ロンホーラ",
           "accented_kana": "ロンホꜜーラ",
           "ipa": "/ɾoɴhoːɾa/",
@@ -1118,7 +1118,7 @@
         },
         {
           "preferred": false,
-          "reading": "つもほーら",
+          "reading": "つもほうら",
           "pronunciation": "ツモホーラ",
           "accented_kana": "ツモホꜜーラ",
           "ipa": "/tsɯmohoːɾa/",
@@ -1177,7 +1177,7 @@
         },
         {
           "preferred": false,
-          "reading": "はいを きる",
+          "reading": "はいをきる",
           "pronunciation": "ハイヲ キル",
           "accented_kana": "ハꜜイヲ キꜜル",
           "ipa": "/haio kiɾɯ/",
@@ -1454,7 +1454,7 @@
       "variants": [
         {
           "preferred": true,
-          "reading": "りーち せんげんはい",
+          "reading": "りーちせんげんはい",
           "pronunciation": "リーチ センゲンハイ",
           "accented_kana": "リꜜーチ センゲンハꜜイ",
           "ipa": "/ɾiːtɕi seɴɡeɴhai/",
@@ -1566,7 +1566,7 @@
       "variants": [
         {
           "preferred": true,
-          "reading": "すてはい ふりてん",
+          "reading": "すてはいふりてん",
           "pronunciation": "ステハイ フリテン",
           "accented_kana": "ステハイ フリテン",
           "ipa": "/sɯtehai ɸɯɾiteɴ/",
@@ -1615,7 +1615,7 @@
       "variants": [
         {
           "preferred": true,
-          "reading": "どーじゅん ふりてん",
+          "reading": "どうじゅんふりてん",
           "pronunciation": "ドージュン フリテン",
           "accented_kana": "ドージュン フリテン",
           "ipa": "/doːdʑɯɴ ɸɯɾiteɴ/",
@@ -1664,7 +1664,7 @@
       "variants": [
         {
           "preferred": true,
-          "reading": "りーちご ふりてん",
+          "reading": "りーちごふりてん",
           "pronunciation": "リーチゴ フリテン",
           "accented_kana": "リーチꜜゴ フリテン",
           "ipa": "/ɾiːtɕiɡo ɸɯɾiteɴ/",
@@ -1876,7 +1876,7 @@
       "variants": [
         {
           "preferred": true,
-          "reading": "あがりほーき",
+          "reading": "あがりほうき",
           "pronunciation": "アガリホーキ",
           "accented_kana": "アガリホꜜーキ",
           "ipa": "/aɡaɾihoːki/",
@@ -1901,7 +1901,7 @@
         },
         {
           "preferred": false,
-          "reading": "ほーらほーき",
+          "reading": "ほうらほうき",
           "pronunciation": "ホーラホーキ",
           "accented_kana": "ホーラホꜜーキ",
           "ipa": "/hoːɾahoːki/",
@@ -2133,7 +2133,7 @@
         },
         {
           "preferred": false,
-          "reading": "めんぜんちんつもほー",
+          "reading": "めんぜんちんつもほう",
           "pronunciation": "メンゼンチンツモホー",
           "accented_kana": "メンゼンチンツモꜜホー",
           "ipa": "/meɴzeɴtɕiɴtsɯmohoː/",
@@ -2162,7 +2162,7 @@
         },
         {
           "preferred": false,
-          "reading": "めんぜんつもほー",
+          "reading": "めんぜんつもほう",
           "pronunciation": "メンゼンツモホー",
           "accented_kana": "メンゼンツモホꜜー",
           "ipa": "/meɴzeɴtsɯmohoː/",
@@ -2436,7 +2436,7 @@
       "variants": [
         {
           "preferred": true,
-          "reading": "りんしゃんかいほー",
+          "reading": "りんしゃんかいほう",
           "pronunciation": "リンシャンカイホー",
           "accented_kana": "リンシャンカꜜイホー",
           "ipa": "/ɾiɴɕaɴkaihoː/",
@@ -2654,7 +2654,7 @@
       "variants": [
         {
           "preferred": true,
-          "reading": "ほーてい",
+          "reading": "ほうてい",
           "pronunciation": "ホーテイ",
           "accented_kana": "ホーテイ",
           "ipa": "/hoːtei/",
@@ -2677,7 +2677,7 @@
         },
         {
           "preferred": false,
-          "reading": "ほーていらおゆい",
+          "reading": "ほうていらおゆい",
           "pronunciation": "ホーテイラオユイ",
           "accented_kana": "ホーテイラꜜオユイ",
           "ipa": "/hoːteiɾaojɯi/",
@@ -2704,7 +2704,7 @@
         },
         {
           "preferred": false,
-          "reading": "ほーていろん",
+          "reading": "ほうていろん",
           "pronunciation": "ホーテイロン",
           "accented_kana": "ホーテイロꜜン",
           "ipa": "/hoːteiɾoɴ/",
@@ -2847,7 +2847,7 @@
         },
         {
           "preferred": false,
-          "reading": "やくはい はく",
+          "reading": "やくはいはく",
           "pronunciation": "ヤクハイ ハク",
           "accented_kana": "ヤクハイ ハꜜク",
           "ipa": "/jakɯhai hakɯ/",
@@ -2916,7 +2916,7 @@
         },
         {
           "preferred": false,
-          "reading": "やくはい はつ",
+          "reading": "やくはいはつ",
           "pronunciation": "ヤクハイ ハツ",
           "accented_kana": "ヤクハイ ハꜜツ",
           "ipa": "/jakɯhai hatsɯ/",
@@ -2985,7 +2985,7 @@
         },
         {
           "preferred": false,
-          "reading": "やくはい ちゅん",
+          "reading": "やくはいちゅん",
           "pronunciation": "ヤクハイ チュン",
           "accented_kana": "ヤクハイ チュꜜン",
           "ipa": "/jakɯhai tɕɯɴ/",
@@ -3095,7 +3095,7 @@
         },
         {
           "preferred": false,
-          "reading": "さんしょくどーじゅん",
+          "reading": "さんしょくどうじゅん",
           "pronunciation": "サンショクドージュン",
           "accented_kana": "サンショクドꜜージュン",
           "ipa": "/saɴɕokɯdoːdʑɯɴ/",
@@ -3163,7 +3163,7 @@
       "variants": [
         {
           "preferred": true,
-          "reading": "さんしょくどーこー",
+          "reading": "さんしょくどうこう",
           "pronunciation": "サンショクドーコー",
           "accented_kana": "サンショクドꜜーコー",
           "ipa": "/saɴɕokɯdoːkoː/",
@@ -3190,7 +3190,7 @@
         },
         {
           "preferred": false,
-          "reading": "さんしょく どーこー",
+          "reading": "さんしょくどうこう",
           "pronunciation": "サンショク ドーコー",
           "accented_kana": "サꜜンショク ドꜜーコー",
           "ipa": "/saɴɕokɯ doːkoː/",
@@ -3253,7 +3253,7 @@
         },
         {
           "preferred": false,
-          "reading": "さんどーこー",
+          "reading": "さんどうこう",
           "pronunciation": "サンドーコー",
           "accented_kana": "サンドꜜーコー",
           "ipa": "/saɴdoːkoː/",
@@ -3315,7 +3315,7 @@
         },
         {
           "preferred": false,
-          "reading": "いっきつーかん",
+          "reading": "いっきつうかん",
           "pronunciation": "イッキツーカン",
           "accented_kana": "イッキツꜜーカン",
           "ipa": "/ikkitsɯːkaɴ/",
@@ -3590,7 +3590,7 @@
         },
         {
           "preferred": false,
-          "reading": "といといほー",
+          "reading": "といといほう",
           "pronunciation": "トイトイホー",
           "accented_kana": "トイトꜜイホー",
           "ipa": "/toitoihoː/",
@@ -3615,7 +3615,7 @@
         },
         {
           "preferred": false,
-          "reading": "といといほー",
+          "reading": "といといほう",
           "pronunciation": "トイトイホー",
           "accented_kana": "トイトイホꜜー",
           "ipa": "/toitoihoː/",
@@ -3654,7 +3654,7 @@
       "variants": [
         {
           "preferred": true,
-          "reading": "さんあんこー",
+          "reading": "さんあんこう",
           "pronunciation": "サンアンコー",
           "accented_kana": "サンアꜜンコー",
           "ipa": "/saɴaɴkoː/",
@@ -3755,7 +3755,7 @@
       "variants": [
         {
           "preferred": true,
-          "reading": "ほんろーとー",
+          "reading": "ほんろうとう",
           "pronunciation": "ホンロートー",
           "accented_kana": "ホンロꜜートー",
           "ipa": "/hoɴɾoːtoː/",
@@ -3817,7 +3817,7 @@
       "variants": [
         {
           "preferred": true,
-          "reading": "しょーさんげん",
+          "reading": "しょうさんげん",
           "pronunciation": "ショーサンゲン",
           "accented_kana": "ショーサꜜンゲン",
           "ipa": "/ɕoːsaɴɡeɴ/",
@@ -4145,7 +4145,7 @@
       "variants": [
         {
           "preferred": true,
-          "reading": "てんほー",
+          "reading": "てんほう",
           "pronunciation": "テンホー",
           "accented_kana": "テンホー",
           "ipa": "/teɴhoː/",
@@ -4181,7 +4181,7 @@
       "variants": [
         {
           "preferred": true,
-          "reading": "ちーほー",
+          "reading": "ちーほう",
           "pronunciation": "チーホー",
           "accented_kana": "チꜜーホー",
           "ipa": "/tɕiːhoː/",
@@ -4217,7 +4217,7 @@
       "variants": [
         {
           "preferred": true,
-          "reading": "こくしむそー",
+          "reading": "こくしむそう",
           "pronunciation": "コクシムソー",
           "accented_kana": "コクシムꜜソー",
           "ipa": "/kokɯɕimɯsoː/",
@@ -4277,7 +4277,7 @@
       "variants": [
         {
           "preferred": true,
-          "reading": "こくしむそー じゅーさんめんまち",
+          "reading": "こくしむそうじゅうさんめんまち",
           "pronunciation": "コクシムソー ジューサンメンマチ",
           "accented_kana": "コクシムꜜソー ジューサンメンマꜜチ",
           "ipa": "/kokɯɕimɯsoː dʑɯːsaɴmeɴmatɕi/",
@@ -4319,7 +4319,7 @@
         },
         {
           "preferred": false,
-          "reading": "こくし じゅーさんめん",
+          "reading": "こくしじゅうさんめん",
           "pronunciation": "コクシ ジューサンメン",
           "accented_kana": "コꜜクシ ジューサンメꜜン",
           "ipa": "/kokɯɕi dʑɯːsaɴmeɴ/",
@@ -4356,7 +4356,7 @@
         },
         {
           "preferred": false,
-          "reading": "こくしむそー じゅーさんめん",
+          "reading": "こくしむそうじゅうさんめん",
           "pronunciation": "コクシムソー ジューサンメン",
           "accented_kana": "コクシムꜜソー ジューサンメꜜン",
           "ipa": "/kokɯɕimɯsoː dʑɯːsaɴmeɴ/",
@@ -4409,7 +4409,7 @@
       "variants": [
         {
           "preferred": true,
-          "reading": "すーあんこー",
+          "reading": "すーあんこう",
           "pronunciation": "スーアンコー",
           "accented_kana": "スーアꜜンコー",
           "ipa": "/sɯːaɴkoː/",
@@ -4471,7 +4471,7 @@
       "variants": [
         {
           "preferred": true,
-          "reading": "すーあんこー たんき",
+          "reading": "すーあんこうたんき",
           "pronunciation": "スーアンコー タンキ",
           "accented_kana": "スーアꜜンコー タꜜンキ",
           "ipa": "/sɯːaɴkoː taɴki/",
@@ -4648,7 +4648,7 @@
       "variants": [
         {
           "preferred": true,
-          "reading": "しょーすーしー",
+          "reading": "しょうすーしー",
           "pronunciation": "ショースーシー",
           "accented_kana": "ショースꜜーシー",
           "ipa": "/ɕoːsɯːɕiː/",
@@ -4673,7 +4673,7 @@
         },
         {
           "preferred": false,
-          "reading": "しょーすーしー",
+          "reading": "しょうすーしー",
           "pronunciation": "ショースーシー",
           "accented_kana": "ショースーシꜜー",
           "ipa": "/ɕoːsɯːɕiː/",
@@ -4773,7 +4773,7 @@
       "variants": [
         {
           "preferred": true,
-          "reading": "りゅーいーそー",
+          "reading": "りゅういーそー",
           "pronunciation": "リューイーソー",
           "accented_kana": "リューイꜜーソー",
           "ipa": "/ɾjɯːiːsoː/",
@@ -4798,7 +4798,7 @@
         },
         {
           "preferred": false,
-          "reading": "りゅーいっしょく",
+          "reading": "りゅういっしょく",
           "pronunciation": "リューイッショク",
           "accented_kana": "リューイꜜッショク",
           "ipa": "/ɾjɯːiɕɕokɯ/",
@@ -4862,7 +4862,7 @@
       "variants": [
         {
           "preferred": true,
-          "reading": "ちんろーとー",
+          "reading": "ちんろうとう",
           "pronunciation": "チンロートー",
           "accented_kana": "チンロꜜートー",
           "ipa": "/tɕiɴɾoːtoː/",
@@ -5028,7 +5028,7 @@
       "variants": [
         {
           "preferred": true,
-          "reading": "じゅんせい ちゅーれんぽーとー",
+          "reading": "じゅんせいちゅーれんぽーとー",
           "pronunciation": "ジュンセイ チューレンポートー",
           "accented_kana": "ジュンセイ チューレンポꜜートー",
           "ipa": "/dʑɯɴsei tɕɯːɾeɴpoːtoː/",
@@ -5068,7 +5068,7 @@
         },
         {
           "preferred": false,
-          "reading": "じゅんせい ちゅーれん",
+          "reading": "じゅんせいちゅーれん",
           "pronunciation": "ジュンセイ チューレン",
           "accented_kana": "ジュンセイ チューレン",
           "ipa": "/dʑɯɴsei tɕɯːɾeɴ/",
@@ -5104,7 +5104,7 @@
         },
         {
           "preferred": false,
-          "reading": "ちゅーれんぽーとー きゅーめんまち",
+          "reading": "ちゅーれんぽーとーきゅうめんまち",
           "pronunciation": "チューレンポートー キューメンマチ",
           "accented_kana": "チューレンポꜜートー キューメンマꜜチ",
           "ipa": "/tɕɯːɾeɴpoːtoː kjɯːmeɴmatɕi/",
@@ -5160,7 +5160,7 @@
       "variants": [
         {
           "preferred": true,
-          "reading": "れんほー",
+          "reading": "れんほう",
           "pronunciation": "レンホー",
           "accented_kana": "レンホー",
           "ipa": "/ɾeɴhoː/",
@@ -5183,7 +5183,7 @@
         },
         {
           "preferred": false,
-          "reading": "れんほー",
+          "reading": "れんほう",
           "pronunciation": "レンホー",
           "accented_kana": "レꜜンホー",
           "ipa": "/ɾeɴhoː/",
@@ -5286,7 +5286,7 @@
         },
         {
           "preferred": false,
-          "reading": "おーぷん りーち",
+          "reading": "おーぷんりーち",
           "pronunciation": "オープン リーチ",
           "accented_kana": "オꜜープン リꜜーチ",
           "ipa": "/oːpɯɴ ɾiːtɕi/",
@@ -5358,7 +5358,7 @@
       "variants": [
         {
           "preferred": true,
-          "reading": "おーぷん だぶるりーち",
+          "reading": "おーぷんだぶるりーち",
           "pronunciation": "オープン ダブルリーチ",
           "accented_kana": "オꜜープン ダブルリꜜーチ",
           "ipa": "/oːpɯɴ dabɯɾɯɾiːtɕi/",
@@ -5396,7 +5396,7 @@
         },
         {
           "preferred": false,
-          "reading": "だぶる おーぷんりーち",
+          "reading": "だぶるおーぷんりーち",
           "pronunciation": "ダブル オープンリーチ",
           "accented_kana": "ダꜜブル オープンリꜜーチ",
           "ipa": "/dabɯɾɯ oːpɯɴɾiːtɕi/",
@@ -5448,7 +5448,7 @@
       "variants": [
         {
           "preferred": true,
-          "reading": "さんれんこー",
+          "reading": "さんれんこう",
           "pronunciation": "サンレンコー",
           "accented_kana": "サンレꜜンコー",
           "ipa": "/saɴɾeɴkoː/",
@@ -5487,7 +5487,7 @@
       "variants": [
         {
           "preferred": true,
-          "reading": "すーれんこー",
+          "reading": "すーれんこう",
           "pronunciation": "スーレンコー",
           "accented_kana": "スーレꜜンコー",
           "ipa": "/sɯːɾeɴkoː/",
@@ -5673,7 +5673,7 @@
       "variants": [
         {
           "preferred": true,
-          "reading": "だいすーりん",
+          "reading": "だいすうりん",
           "pronunciation": "ダイスーリン",
           "accented_kana": "ダイスꜜーリン",
           "ipa": "/daisɯːɾiɴ/",
@@ -5751,7 +5751,7 @@
       "variants": [
         {
           "preferred": true,
-          "reading": "しょーしゃりん",
+          "reading": "しょうしゃりん",
           "pronunciation": "ショーシャリン",
           "accented_kana": "ショーシャꜜリン",
           "ipa": "/ɕoːɕaɾiɴ/",
@@ -5880,7 +5880,7 @@
         },
         {
           "preferred": false,
-          "reading": "じゅーさんぷとー",
+          "reading": "じゅうさんぷとー",
           "pronunciation": "ジューサンプトー",
           "accented_kana": "ジューサンプꜜトー",
           "ipa": "/dʑɯːsaɴpɯtoː/",
@@ -6165,7 +6165,7 @@
       "variants": [
         {
           "preferred": true,
-          "reading": "さんしょくつーかん",
+          "reading": "さんしょくつうかん",
           "pronunciation": "サンショクツーカン",
           "accented_kana": "サンショクツꜜーカン",
           "ipa": "/saɴɕokɯtsɯːkaɴ/",
@@ -6297,7 +6297,7 @@
       "variants": [
         {
           "preferred": true,
-          "reading": "とーほくしんかんせん",
+          "reading": "とうほくしんかんせん",
           "pronunciation": "トーホクシンカンセン",
           "accented_kana": "トーホクシꜜンカンセン",
           "ipa": "/toːhokɯɕiɴkaɴseɴ/",
@@ -6340,7 +6340,7 @@
       "variants": [
         {
           "preferred": true,
-          "reading": "ふーかせつげつ",
+          "reading": "ふうかせつげつ",
           "pronunciation": "フーカセツゲツ",
           "accented_kana": "フーカセツꜜゲツ",
           "ipa": "/ɸɯːkasetsɯɡetsɯ/",
@@ -6380,7 +6380,7 @@
       "variants": [
         {
           "preferred": true,
-          "reading": "かちょーふーげつ",
+          "reading": "かちょうふうげつ",
           "pronunciation": "カチョーフーゲツ",
           "accented_kana": "カチョーフーꜜゲツ",
           "ipa": "/katɕoːɸɯːɡetsɯ/",
@@ -6461,7 +6461,7 @@
       "variants": [
         {
           "preferred": true,
-          "reading": "きゅーとんらおゆい",
+          "reading": "きゅうとんらおゆい",
           "pronunciation": "キュートンラオユイ",
           "accented_kana": "キュートンラꜜオユイ",
           "ipa": "/kjɯːtoɴɾaojɯi/",
@@ -6630,7 +6630,7 @@
       "variants": [
         {
           "preferred": true,
-          "reading": "いしのうえにも さんねん",
+          "reading": "いしのうえにもさんねん",
           "pronunciation": "イシノウエニモ サンネン",
           "accented_kana": "イシノウエꜜニモ サンネꜜン",
           "ipa": "/iɕinoɯeɲimo saɴneɴ/",
@@ -6682,7 +6682,7 @@
       "variants": [
         {
           "preferred": true,
-          "reading": "りゅーきょく",
+          "reading": "りゅうきょく",
           "pronunciation": "リューキョク",
           "accented_kana": "リューキョク",
           "ipa": "/ɾjɯːkjokɯ/",
@@ -6718,7 +6718,7 @@
       "variants": [
         {
           "preferred": true,
-          "reading": "こーはいりゅーきょく",
+          "reading": "こうはいりゅうきょく",
           "pronunciation": "コーハイリューキョク",
           "accented_kana": "コーハイリュꜜーキョク",
           "ipa": "/koːhaiɾjɯːkjokɯ/",
@@ -6745,7 +6745,7 @@
         },
         {
           "preferred": false,
-          "reading": "こーはいへいきょく",
+          "reading": "こうはいへいきょく",
           "pronunciation": "コーハイヘイキョク",
           "accented_kana": "コーハイヘꜜイキョク",
           "ipa": "/koːhaiheikjokɯ/",
@@ -6772,7 +6772,7 @@
         },
         {
           "preferred": false,
-          "reading": "りゅーきょく",
+          "reading": "りゅうきょく",
           "pronunciation": "リューキョク",
           "accented_kana": "リューキョク",
           "ipa": "/ɾjɯːkjokɯ/",
@@ -6808,7 +6808,7 @@
       "variants": [
         {
           "preferred": true,
-          "reading": "とちゅーりゅーきょく",
+          "reading": "とちゅうりゅうきょく",
           "pronunciation": "トチューリューキョク",
           "accented_kana": "トチューリュꜜーキョク",
           "ipa": "/totɕɯːɾjɯːkjokɯ/",
@@ -6847,7 +6847,7 @@
       "variants": [
         {
           "preferred": true,
-          "reading": "きゅーしゅきゅーはい",
+          "reading": "きゅうしゅきゅうはい",
           "pronunciation": "キューシュキューハイ",
           "accented_kana": "キューシュキュꜜーハイ",
           "ipa": "/kjɯːɕɯkjɯːhai/",
@@ -6873,7 +6873,7 @@
         },
         {
           "preferred": false,
-          "reading": "きゅーしゅきゅーとーはい",
+          "reading": "きゅうしゅきゅうとうはい",
           "pronunciation": "キューシュキュートーハイ",
           "accented_kana": "キューシュキュꜜートーハイ",
           "ipa": "/kjɯːɕɯkjɯːtoːhai/",
@@ -6901,7 +6901,7 @@
         },
         {
           "preferred": false,
-          "reading": "きゅーしゅ",
+          "reading": "きゅうしゅ",
           "pronunciation": "キューシュ",
           "accented_kana": "キュꜜーシュ",
           "ipa": "/kjɯːɕɯ/",
@@ -6923,7 +6923,7 @@
         },
         {
           "preferred": false,
-          "reading": "きゅーしゅ やおちゅーはい とーはい",
+          "reading": "きゅうしゅやおちゅーはいとうはい",
           "pronunciation": "キューシュ ヤオチューハイ トーハイ",
           "accented_kana": "キュꜜーシュ ヤオチューハꜜイ トーハイ",
           "ipa": "/kjɯːɕɯ jaotɕɯːhai toːhai/",
@@ -7130,7 +7130,7 @@
         },
         {
           "preferred": false,
-          "reading": "よんかんさんりょー",
+          "reading": "よんかんさんりょう",
           "pronunciation": "ヨンカンサンリョー",
           "accented_kana": "ヨンカンサꜜンリョー",
           "ipa": "/joɴkaɴsaɴɾjoː/",
@@ -7286,7 +7286,7 @@
       "variants": [
         {
           "preferred": true,
-          "reading": "さんちゃほー",
+          "reading": "さんちゃほう",
           "pronunciation": "サンチャホー",
           "accented_kana": "サンチャꜜホー",
           "ipa": "/saɴtɕahoː/",
@@ -7420,7 +7420,7 @@
         },
         {
           "preferred": false,
-          "reading": "にちゃほー",
+          "reading": "にちゃほう",
           "pronunciation": "ニチャホー",
           "accented_kana": "ニチャホꜜー",
           "ipa": "/ɲitɕahoː/",
@@ -7456,7 +7456,7 @@
       "variants": [
         {
           "preferred": true,
-          "reading": "ぜんいん てんぱい",
+          "reading": "ぜんいんてんぱい",
           "pronunciation": "ゼンイン テンパイ",
           "accented_kana": "ゼンイン テンパイ",
           "ipa": "/zeɴiɴ teɴpai/",
@@ -7531,7 +7531,7 @@
       "variants": [
         {
           "preferred": true,
-          "reading": "ぜんいん のーてん",
+          "reading": "ぜんいんのーてん",
           "pronunciation": "ゼンイン ノーテン",
           "accented_kana": "ゼンイン ノꜜーテン",
           "ipa": "/zeɴiɴ noːteɴ/",
@@ -7606,7 +7606,7 @@
       "variants": [
         {
           "preferred": true,
-          "reading": "ひとり てんぱい",
+          "reading": "ひとりてんぱい",
           "pronunciation": "ヒトリ テンパイ",
           "accented_kana": "ヒトꜜリ テンパイ",
           "ipa": "/çitoɾi teɴpai/",
@@ -7680,7 +7680,7 @@
       "variants": [
         {
           "preferred": true,
-          "reading": "ふたり てんぱい",
+          "reading": "ふたりてんぱい",
           "pronunciation": "フタリ テンパイ",
           "accented_kana": "フタリꜜ テンパイ",
           "ipa": "/ɸɯtaɾi teɴpai/",
@@ -7754,7 +7754,7 @@
       "variants": [
         {
           "preferred": true,
-          "reading": "さんにん てんぱい",
+          "reading": "さんにんてんぱい",
           "pronunciation": "サンニン テンパイ",
           "accented_kana": "サンニꜜン テンパイ",
           "ipa": "/saɴɲiɴ teɴpai/",
@@ -7855,7 +7855,7 @@
         },
         {
           "preferred": false,
-          "reading": "のーてん ばっぷ",
+          "reading": "のーてんばっぷ",
           "pronunciation": "ノーテン バップ",
           "accented_kana": "ノꜜーテン バップ",
           "ipa": "/noːteɴ bappɯ/",
@@ -8229,7 +8229,7 @@
         },
         {
           "preferred": false,
-          "reading": "かぞえ やくまん",
+          "reading": "かぞえやくまん",
           "pronunciation": "カゾエ ヤクマン",
           "accented_kana": "カゾꜜエ ヤクマン",
           "ipa": "/kazoe jakɯmaɴ/",
@@ -8330,7 +8330,7 @@
         },
         {
           "preferred": false,
-          "reading": "だぶる やくまん",
+          "reading": "だぶるやくまん",
           "pronunciation": "ダブル ヤクマン",
           "accented_kana": "ダꜜブル ヤクマン",
           "ipa": "/dabɯɾɯ jakɯmaɴ/",
@@ -8818,7 +8818,7 @@
         },
         {
           "preferred": false,
-          "reading": "とんで おわり",
+          "reading": "とんでおわり",
           "pronunciation": "トンデ オワリ",
           "accented_kana": "トンデ オワリ",
           "ipa": "/toɴde owaɾi/",
@@ -8903,7 +8903,7 @@
       "variants": [
         {
           "preferred": true,
-          "reading": "しゅーきょく",
+          "reading": "しゅうきょく",
           "pronunciation": "シューキョク",
           "accented_kana": "シューキョク",
           "ipa": "/ɕɯːkjokɯ/",
@@ -8926,7 +8926,7 @@
         },
         {
           "preferred": false,
-          "reading": "たいきょくしゅーりょー",
+          "reading": "たいきょくしゅうりょう",
           "pronunciation": "タイキョクシューリョー",
           "accented_kana": "タイキョクシュꜜーリョー",
           "ipa": "/taikjokɯɕɯːɾjoː/",
@@ -9763,7 +9763,7 @@
       "variants": [
         {
           "preferred": true,
-          "reading": "えんちょーせん",
+          "reading": "えんちょうせん",
           "pronunciation": "エンチョーセン",
           "accented_kana": "エンチョꜜーセン",
           "ipa": "/eɴtɕoːseɴ/",
@@ -9788,7 +9788,7 @@
         },
         {
           "preferred": false,
-          "reading": "えんちょー",
+          "reading": "えんちょう",
           "pronunciation": "エンチョー",
           "accented_kana": "エンチョー",
           "ipa": "/eɴtɕoː/",
@@ -10938,7 +10938,7 @@
       "variants": [
         {
           "preferred": true,
-          "reading": "どら ひょーじはい",
+          "reading": "どらひょうじはい",
           "pronunciation": "ドラ ヒョージハイ",
           "accented_kana": "ドꜜラ ヒョージハꜜイ",
           "ipa": "/doɾa çoːdʑihai/",
@@ -10973,7 +10973,7 @@
         },
         {
           "preferred": false,
-          "reading": "どらひょーじはい",
+          "reading": "どらひょうじはい",
           "pronunciation": "ドラヒョージハイ",
           "accented_kana": "ドラヒョージハꜜイ",
           "ipa": "/doɾaçoːdʑihai/",
@@ -10999,7 +10999,7 @@
         },
         {
           "preferred": false,
-          "reading": "どらひょー",
+          "reading": "どらひょう",
           "pronunciation": "ドラヒョー",
           "accented_kana": "ドラヒョꜜー",
           "ipa": "/doɾaçoː/",
@@ -11057,7 +11057,7 @@
         },
         {
           "preferred": false,
-          "reading": "つみぼー",
+          "reading": "つみぼう",
           "pronunciation": "ツミボー",
           "accented_kana": "ツミボー",
           "ipa": "/tsɯmiboː/",
@@ -11115,7 +11115,7 @@
       "variants": [
         {
           "preferred": true,
-          "reading": "きょーたく",
+          "reading": "きょうたく",
           "pronunciation": "キョータク",
           "accented_kana": "キョータク",
           "ipa": "/kjoːtakɯ/",
@@ -11138,7 +11138,7 @@
         },
         {
           "preferred": false,
-          "reading": "きょーたくぼー",
+          "reading": "きょうたくぼう",
           "pronunciation": "キョータクボー",
           "accented_kana": "キョータクボꜜー",
           "ipa": "/kjoːtakɯboː/",
@@ -11176,7 +11176,7 @@
       "variants": [
         {
           "preferred": true,
-          "reading": "りーちぼー",
+          "reading": "りーちぼう",
           "pronunciation": "リーチボー",
           "accented_kana": "リーチꜜボー",
           "ipa": "/ɾiːtɕiboː/",
@@ -11272,7 +11272,7 @@
       "variants": [
         {
           "preferred": true,
-          "reading": "ふーろはい",
+          "reading": "ふうろはい",
           "pronunciation": "フーロハイ",
           "accented_kana": "フーロꜜハイ",
           "ipa": "/ɸɯːɾohai/",
@@ -11391,7 +11391,7 @@
       "variants": [
         {
           "preferred": true,
-          "reading": "こーつ",
+          "reading": "こうつ",
           "pronunciation": "コーツ",
           "accented_kana": "コꜜーツ",
           "ipa": "/koːtsɯ/",
@@ -11413,7 +11413,7 @@
         },
         {
           "preferred": false,
-          "reading": "こーつ",
+          "reading": "こうつ",
           "pronunciation": "コーツ",
           "accented_kana": "コーツ",
           "ipa": "/koːtsɯ/",
@@ -11654,7 +11654,7 @@
       "variants": [
         {
           "preferred": true,
-          "reading": "じゃんとー",
+          "reading": "じゃんとう",
           "pronunciation": "ジャントー",
           "accented_kana": "ジャントー",
           "ipa": "/dʑaɴtoː/",
@@ -12134,7 +12134,7 @@
       "variants": [
         {
           "preferred": true,
-          "reading": "ゆーこーはい",
+          "reading": "ゆうこうはい",
           "pronunciation": "ユーコーハイ",
           "accented_kana": "ユーコーハꜜイ",
           "ipa": "/jɯːkoːhai/",
@@ -12496,7 +12496,7 @@
         },
         {
           "preferred": false,
-          "reading": "やくが ありません",
+          "reading": "やくがありません",
           "pronunciation": "ヤクガ アリマセン",
           "accented_kana": "ヤクꜜガ アリマセꜜン",
           "ipa": "/jakɯɡa aɾimaseɴ/",
@@ -12995,7 +12995,7 @@
       "variants": [
         {
           "preferred": true,
-          "reading": "ほーていはい",
+          "reading": "ほうていはい",
           "pronunciation": "ホーテイハイ",
           "accented_kana": "ホーテイハꜜイ",
           "ipa": "/hoːteihai/",
@@ -13382,7 +13382,7 @@
         },
         {
           "preferred": false,
-          "reading": "やおきゅーはい",
+          "reading": "やおきゅうはい",
           "pronunciation": "ヤオキューハイ",
           "accented_kana": "ヤオキューハꜜイ",
           "ipa": "/jaokjɯːhai/",
@@ -13420,7 +13420,7 @@
       "variants": [
         {
           "preferred": true,
-          "reading": "ろーとーはい",
+          "reading": "ろうとうはい",
           "pronunciation": "ロートーハイ",
           "accented_kana": "ロートーハꜜイ",
           "ipa": "/ɾoːtoːhai/",
@@ -13707,7 +13707,7 @@
       "variants": [
         {
           "preferred": true,
-          "reading": "たいきょくしゅーりょー",
+          "reading": "たいきょくしゅうりょう",
           "pronunciation": "タイキョクシューリョー",
           "accented_kana": "タイキョクシュꜜーリョー",
           "ipa": "/taikjokɯɕɯːɾjoː/",
@@ -13743,7 +13743,7 @@
       "variants": [
         {
           "preferred": true,
-          "reading": "よろしく おねがいします",
+          "reading": "よろしくおねがいします",
           "pronunciation": "ヨロシク オネガイシマス",
           "accented_kana": "ヨロシク オネガイシマꜜス",
           "ipa": "/joɾoɕikɯ oneɡaiɕimasɯ/",
@@ -13814,7 +13814,7 @@
       "variants": [
         {
           "preferred": true,
-          "reading": "ありがとー ございました",
+          "reading": "ありがとうございました",
           "pronunciation": "アリガトー ゴザイマシタ",
           "accented_kana": "アリꜜガトー ゴザイマシꜜタ",
           "ipa": "/aɾiɡatoː ɡozaimaɕita/",
@@ -13853,7 +13853,7 @@
         },
         {
           "preferred": false,
-          "reading": "おつかれさま でした",
+          "reading": "おつかれさまでした",
           "pronunciation": "オツカレサマ デシタ",
           "accented_kana": "オツカレサꜜマ デꜜシタ",
           "ipa": "/otsɯkaɾesama deɕita/",
@@ -13899,7 +13899,7 @@
       "variants": [
         {
           "preferred": true,
-          "reading": "てんすーせーさん",
+          "reading": "てんすうせいさん",
           "pronunciation": "テンスーセーサン",
           "accented_kana": "テンスーセꜜーサン",
           "ipa": "/teɴsɯːseːsaɴ/",
@@ -13926,7 +13926,7 @@
         },
         {
           "preferred": false,
-          "reading": "てんぼーいどー",
+          "reading": "てんぼういどう",
           "pronunciation": "テンボーイドー",
           "accented_kana": "テンボーイꜜドー",
           "ipa": "/teɴboːidoː/",
@@ -14171,7 +14171,7 @@
       "variants": [
         {
           "preferred": true,
-          "reading": "ゆーしょー",
+          "reading": "ゆうしょう",
           "pronunciation": "ユーショー",
           "accented_kana": "ユーショー",
           "ipa": "/jɯːɕoː/",
@@ -14575,7 +14575,7 @@
       "variants": [
         {
           "preferred": true,
-          "reading": "おーらす おやの あがり",
+          "reading": "おーらすおやのあがり",
           "pronunciation": "オーラス オヤノ アガリ",
           "accented_kana": "オーラス オヤꜜノ アガリ",
           "ipa": "/oːɾasɯ ojano aɡaɾi/",
@@ -14634,7 +14634,7 @@
       "variants": [
         {
           "preferred": true,
-          "reading": "りーち せーりつ",
+          "reading": "りーちせいりつ",
           "pronunciation": "リーチ セーリツ",
           "accented_kana": "リꜜーチ セーリツ",
           "ipa": "/ɾiːtɕi seːɾitsɯ/",
@@ -14739,7 +14739,7 @@
       "variants": [
         {
           "preferred": true,
-          "reading": "さいごの つも",
+          "reading": "さいごのつも",
           "pronunciation": "サイゴノ ツモ",
           "accented_kana": "サꜜイゴノ ツꜜモ",
           "ipa": "/saiɡono tsɯmo/",
@@ -14785,7 +14785,7 @@
       "variants": [
         {
           "preferred": true,
-          "reading": "りんしゃんはいを つも",
+          "reading": "りんしゃんはいをつも",
           "pronunciation": "リンシャンハイヲ ツモ",
           "accented_kana": "リンシャンハꜜイヲ ツꜜモ",
           "ipa": "/ɾiɴɕaɴhaio tsɯmo/",
@@ -14834,7 +14834,7 @@
       "variants": [
         {
           "preferred": true,
-          "reading": "しんどら こーかい",
+          "reading": "しんどらこうかい",
           "pronunciation": "シンドラ コーカイ",
           "accented_kana": "シンドラ コーカイ",
           "ipa": "/ɕiɴdoɾa koːkai/",
@@ -14882,7 +14882,7 @@
       "variants": [
         {
           "preferred": true,
-          "reading": "てんぱい しました",
+          "reading": "てんぱいしました",
           "pronunciation": "テンパイ シマシタ",
           "accented_kana": "テンパイ シマꜜシタ",
           "ipa": "/teɴpai ɕimaɕita/",
@@ -15092,7 +15092,7 @@
         },
         {
           "preferred": false,
-          "reading": "よんかんさんりょー",
+          "reading": "よんかんさんりょう",
           "pronunciation": "ヨンカンサンリョー",
           "accented_kana": "ヨンカンサꜜンリョー",
           "ipa": "/joɴkaɴsaɴɾjoː/",
@@ -15119,7 +15119,7 @@
         },
         {
           "preferred": false,
-          "reading": "すーかんさんりょー",
+          "reading": "すーかんさんりょう",
           "pronunciation": "スーカンサンリョー",
           "accented_kana": "スーカンサꜜンリョー",
           "ipa": "/sɯːkaɴsaɴɾjoː/",
@@ -15184,7 +15184,7 @@
       "variants": [
         {
           "preferred": true,
-          "reading": "さんちゃほーら",
+          "reading": "さんちゃほうら",
           "pronunciation": "サンチャホーラ",
           "accented_kana": "サンチャホꜜーラ",
           "ipa": "/saɴtɕahoːɾa/",
@@ -15209,7 +15209,7 @@
         },
         {
           "preferred": false,
-          "reading": "さんちゃほー",
+          "reading": "さんちゃほう",
           "pronunciation": "サンチャホー",
           "accented_kana": "サンチャꜜホー",
           "ipa": "/saɴtɕahoː/",
@@ -15271,7 +15271,7 @@
       "variants": [
         {
           "preferred": true,
-          "reading": "ひとり のーてん",
+          "reading": "ひとりのーてん",
           "pronunciation": "ヒトリ ノーテン",
           "accented_kana": "ヒトꜜリ ノꜜーテン",
           "ipa": "/çitoɾi noːteɴ/",
@@ -15319,7 +15319,7 @@
       "variants": [
         {
           "preferred": true,
-          "reading": "ふたり のーてん",
+          "reading": "ふたりのーてん",
           "pronunciation": "フタリ ノーテン",
           "accented_kana": "フタリꜜ ノꜜーテン",
           "ipa": "/ɸɯtaɾi noːteɴ/",
@@ -15367,7 +15367,7 @@
       "variants": [
         {
           "preferred": true,
-          "reading": "さんにん のーてん",
+          "reading": "さんにんのーてん",
           "pronunciation": "サンニン ノーテン",
           "accented_kana": "サンニꜜン ノꜜーテン",
           "ipa": "/saɴɲiɴ noːteɴ/",
@@ -15448,7 +15448,7 @@
       "variants": [
         {
           "preferred": true,
-          "reading": "このきょくわ しゅーりょー",
+          "reading": "このきょくわしゅうりょう",
           "pronunciation": "コノキョクワ シューリョー",
           "accented_kana": "コノキョꜜクワ シューリョー",
           "ipa": "/konokjokɯwa ɕɯːɾjoː/",
@@ -15565,7 +15565,7 @@
       "variants": [
         {
           "preferred": true,
-          "reading": "しょーすーりん",
+          "reading": "しょうすーりん",
           "pronunciation": "ショースーリン",
           "accented_kana": "ショースꜜーリン",
           "ipa": "/ɕoːsɯːɾiɴ/",
@@ -15602,7 +15602,7 @@
       "variants": [
         {
           "preferred": true,
-          "reading": "しょーちくりん",
+          "reading": "しょうちくりん",
           "pronunciation": "ショーチクリン",
           "accented_kana": "ショーチꜜクリン",
           "ipa": "/ɕoːtɕikɯɾiɴ/",
@@ -15676,7 +15676,7 @@
       "variants": [
         {
           "preferred": true,
-          "reading": "りゅーいーそーりん",
+          "reading": "りゅういーそーりん",
           "pronunciation": "リューイーソーリン",
           "accented_kana": "リューイーソꜜーリン",
           "ipa": "/ɾjɯːiːsoːɾiɴ/",
@@ -15884,7 +15884,7 @@
         },
         {
           "preferred": false,
-          "reading": "ばかぜ とん",
+          "reading": "ばかぜとん",
           "pronunciation": "バカゼ トン",
           "accented_kana": "バカゼ トꜜン",
           "ipa": "/bakaze toɴ/",
@@ -15950,7 +15950,7 @@
         },
         {
           "preferred": false,
-          "reading": "じかぜ とん",
+          "reading": "じかぜとん",
           "pronunciation": "ジカゼ トン",
           "accented_kana": "ジカゼ トꜜン",
           "ipa": "/dʑikaze toɴ/",
@@ -16019,7 +16019,7 @@
         },
         {
           "preferred": false,
-          "reading": "とん いっきょく",
+          "reading": "とんいっきょく",
           "pronunciation": "トン イッキョク",
           "accented_kana": "トꜜン イッキョꜜク",
           "ipa": "/toɴ ikkjokɯ/",
@@ -16113,7 +16113,7 @@
         },
         {
           "preferred": false,
-          "reading": "とん にきょく",
+          "reading": "とんにきょく",
           "pronunciation": "トン ニキョク",
           "accented_kana": "トꜜン ニキョꜜク",
           "ipa": "/toɴ ɲikjokɯ/",
@@ -16182,7 +16182,7 @@
         },
         {
           "preferred": false,
-          "reading": "とん さんきょく",
+          "reading": "とんさんきょく",
           "pronunciation": "トン サンキョク",
           "accented_kana": "トꜜン サンキョꜜク",
           "ipa": "/toɴ saɴkjokɯ/",
@@ -16252,7 +16252,7 @@
         },
         {
           "preferred": false,
-          "reading": "とん よんきょく",
+          "reading": "とんよんきょく",
           "pronunciation": "トン ヨンキョク",
           "accented_kana": "トꜜン ヨンキョꜜク",
           "ipa": "/toɴ joɴkjokɯ/",
@@ -16477,7 +16477,7 @@
         },
         {
           "preferred": false,
-          "reading": "ばかぜ なん",
+          "reading": "ばかぜなん",
           "pronunciation": "バカゼ ナン",
           "accented_kana": "バカゼ ナꜜン",
           "ipa": "/bakaze naɴ/",
@@ -16543,7 +16543,7 @@
         },
         {
           "preferred": false,
-          "reading": "じかぜ なん",
+          "reading": "じかぜなん",
           "pronunciation": "ジカゼ ナン",
           "accented_kana": "ジカゼ ナꜜン",
           "ipa": "/dʑikaze naɴ/",
@@ -16612,7 +16612,7 @@
         },
         {
           "preferred": false,
-          "reading": "なん いっきょく",
+          "reading": "なんいっきょく",
           "pronunciation": "ナン イッキョク",
           "accented_kana": "ナꜜン イッキョꜜク",
           "ipa": "/naɴ ikkjokɯ/",
@@ -16706,7 +16706,7 @@
         },
         {
           "preferred": false,
-          "reading": "なん にきょく",
+          "reading": "なんにきょく",
           "pronunciation": "ナン ニキョク",
           "accented_kana": "ナꜜン ニキョꜜク",
           "ipa": "/naɴ ɲikjokɯ/",
@@ -16775,7 +16775,7 @@
         },
         {
           "preferred": false,
-          "reading": "なん さんきょく",
+          "reading": "なんさんきょく",
           "pronunciation": "ナン サンキョク",
           "accented_kana": "ナꜜン サンキョꜜク",
           "ipa": "/naɴ saɴkjokɯ/",
@@ -16845,7 +16845,7 @@
         },
         {
           "preferred": false,
-          "reading": "なん よんきょく",
+          "reading": "なんよんきょく",
           "pronunciation": "ナン ヨンキョク",
           "accented_kana": "ナꜜン ヨンキョꜜク",
           "ipa": "/naɴ joɴkjokɯ/",
@@ -17070,7 +17070,7 @@
         },
         {
           "preferred": false,
-          "reading": "ばかぜ しゃー",
+          "reading": "ばかぜしゃー",
           "pronunciation": "バカゼ シャー",
           "accented_kana": "バカゼ シャꜜー",
           "ipa": "/bakaze ɕaː/",
@@ -17136,7 +17136,7 @@
         },
         {
           "preferred": false,
-          "reading": "じかぜ しゃー",
+          "reading": "じかぜしゃー",
           "pronunciation": "ジカゼ シャー",
           "accented_kana": "ジカゼ シャꜜー",
           "ipa": "/dʑikaze ɕaː/",
@@ -17205,7 +17205,7 @@
         },
         {
           "preferred": false,
-          "reading": "しゃー いっきょく",
+          "reading": "しゃーいっきょく",
           "pronunciation": "シャー イッキョク",
           "accented_kana": "シャꜜー イッキョꜜク",
           "ipa": "/ɕaː ikkjokɯ/",
@@ -17299,7 +17299,7 @@
         },
         {
           "preferred": false,
-          "reading": "しゃー にきょく",
+          "reading": "しゃーにきょく",
           "pronunciation": "シャー ニキョク",
           "accented_kana": "シャꜜー ニキョꜜク",
           "ipa": "/ɕaː ɲikjokɯ/",
@@ -17368,7 +17368,7 @@
         },
         {
           "preferred": false,
-          "reading": "しゃー さんきょく",
+          "reading": "しゃーさんきょく",
           "pronunciation": "シャー サンキョク",
           "accented_kana": "シャꜜー サンキョꜜク",
           "ipa": "/ɕaː saɴkjokɯ/",
@@ -17438,7 +17438,7 @@
         },
         {
           "preferred": false,
-          "reading": "しゃー よんきょく",
+          "reading": "しゃーよんきょく",
           "pronunciation": "シャー ヨンキョク",
           "accented_kana": "シャꜜー ヨンキョꜜク",
           "ipa": "/ɕaː joɴkjokɯ/",
@@ -17663,7 +17663,7 @@
         },
         {
           "preferred": false,
-          "reading": "ばかぜ ぺー",
+          "reading": "ばかぜぺー",
           "pronunciation": "バカゼ ペー",
           "accented_kana": "バカゼ ペꜜー",
           "ipa": "/bakaze peː/",
@@ -17729,7 +17729,7 @@
         },
         {
           "preferred": false,
-          "reading": "じかぜ ぺー",
+          "reading": "じかぜぺー",
           "pronunciation": "ジカゼ ペー",
           "accented_kana": "ジカゼ ペꜜー",
           "ipa": "/dʑikaze peː/",
@@ -17798,7 +17798,7 @@
         },
         {
           "preferred": false,
-          "reading": "ぺー いっきょく",
+          "reading": "ぺーいっきょく",
           "pronunciation": "ペー イッキョク",
           "accented_kana": "ペꜜー イッキョꜜク",
           "ipa": "/peː ikkjokɯ/",
@@ -17892,7 +17892,7 @@
         },
         {
           "preferred": false,
-          "reading": "ぺー にきょく",
+          "reading": "ぺーにきょく",
           "pronunciation": "ペー ニキョク",
           "accented_kana": "ペꜜー ニキョꜜク",
           "ipa": "/peː ɲikjokɯ/",
@@ -17961,7 +17961,7 @@
         },
         {
           "preferred": false,
-          "reading": "ぺー さんきょく",
+          "reading": "ぺーさんきょく",
           "pronunciation": "ペー サンキョク",
           "accented_kana": "ペꜜー サンキョꜜク",
           "ipa": "/peː saɴkjokɯ/",
@@ -18031,7 +18031,7 @@
         },
         {
           "preferred": false,
-          "reading": "ぺー よんきょく",
+          "reading": "ぺーよんきょく",
           "pronunciation": "ペー ヨンキョク",
           "accented_kana": "ペꜜー ヨンキョꜜク",
           "ipa": "/peː joɴkjokɯ/",
@@ -18556,7 +18556,7 @@
       "variants": [
         {
           "preferred": true,
-          "reading": "きゅーまん",
+          "reading": "きゅうまん",
           "pronunciation": "キューマン",
           "accented_kana": "キュꜜーマン",
           "ipa": "/kjɯːmaɴ/",
@@ -19104,7 +19104,7 @@
       "variants": [
         {
           "preferred": true,
-          "reading": "きゅーぴん",
+          "reading": "きゅうぴん",
           "pronunciation": "キューピン",
           "accented_kana": "キュꜜーピン",
           "ipa": "/kjɯːpiɴ/",
@@ -19652,7 +19652,7 @@
       "variants": [
         {
           "preferred": true,
-          "reading": "きゅーそー",
+          "reading": "きゅうそー",
           "pronunciation": "キューソー",
           "accented_kana": "キュꜜーソー",
           "ipa": "/kjɯːsoː/",
@@ -20254,7 +20254,7 @@
       "variants": [
         {
           "preferred": true,
-          "reading": "きゅーほんば",
+          "reading": "きゅうほんば",
           "pronunciation": "キューホンバ",
           "accented_kana": "キューホンバ",
           "ipa": "/kjɯːhoɴba/",
@@ -20350,7 +20350,7 @@
       "variants": [
         {
           "preferred": true,
-          "reading": "じゅーいちほんば",
+          "reading": "じゅういちほんば",
           "pronunciation": "ジューイチホンバ",
           "accented_kana": "ジューイチホンバ",
           "ipa": "/dʑɯːitɕihoɴba/",
@@ -20388,7 +20388,7 @@
       "variants": [
         {
           "preferred": true,
-          "reading": "じゅーにほんば",
+          "reading": "じゅうにほんば",
           "pronunciation": "ジューニホンバ",
           "accented_kana": "ジューニホンバ",
           "ipa": "/dʑɯːɲihoɴba/",
@@ -20425,7 +20425,7 @@
       "variants": [
         {
           "preferred": true,
-          "reading": "じゅーさんほんば",
+          "reading": "じゅうさんほんば",
           "pronunciation": "ジューサンホンバ",
           "accented_kana": "ジューサンホンバ",
           "ipa": "/dʑɯːsaɴhoɴba/",
@@ -20463,7 +20463,7 @@
       "variants": [
         {
           "preferred": true,
-          "reading": "じゅーよんほんば",
+          "reading": "じゅうよんほんば",
           "pronunciation": "ジューヨンホンバ",
           "accented_kana": "ジューヨンホンバ",
           "ipa": "/dʑɯːjoɴhoɴba/",
@@ -20501,7 +20501,7 @@
       "variants": [
         {
           "preferred": true,
-          "reading": "じゅーごほんば",
+          "reading": "じゅうごほんば",
           "pronunciation": "ジューゴホンバ",
           "accented_kana": "ジューゴホンバ",
           "ipa": "/dʑɯːɡohoɴba/",
@@ -20538,7 +20538,7 @@
       "variants": [
         {
           "preferred": true,
-          "reading": "じゅーろくほんば",
+          "reading": "じゅうろくほんば",
           "pronunciation": "ジューロクホンバ",
           "accented_kana": "ジューロクホンバ",
           "ipa": "/dʑɯːɾokɯhoɴba/",
@@ -20576,7 +20576,7 @@
       "variants": [
         {
           "preferred": true,
-          "reading": "じゅーななほんば",
+          "reading": "じゅうななほんば",
           "pronunciation": "ジューナナホンバ",
           "accented_kana": "ジューナナホンバ",
           "ipa": "/dʑɯːnanahoɴba/",
@@ -20614,7 +20614,7 @@
       "variants": [
         {
           "preferred": true,
-          "reading": "じゅーはちほんば",
+          "reading": "じゅうはちほんば",
           "pronunciation": "ジューハチホンバ",
           "accented_kana": "ジューハチホンバ",
           "ipa": "/dʑɯːhatɕihoɴba/",
@@ -20652,7 +20652,7 @@
       "variants": [
         {
           "preferred": true,
-          "reading": "じゅーきゅーほんば",
+          "reading": "じゅうきゅうほんば",
           "pronunciation": "ジューキューホンバ",
           "accented_kana": "ジューキューホンバ",
           "ipa": "/dʑɯːkjɯːhoɴba/",
@@ -20752,7 +20752,7 @@
       "variants": [
         {
           "preferred": true,
-          "reading": "にじゅーふ",
+          "reading": "にじゅうふ",
           "pronunciation": "ニジューフ",
           "accented_kana": "ニジューフ",
           "ipa": "/ɲidʑɯːɸɯ/",
@@ -20775,7 +20775,7 @@
         },
         {
           "preferred": false,
-          "reading": "にじゅー ふ",
+          "reading": "にじゅうふ",
           "pronunciation": "ニジュー フ",
           "accented_kana": "ニジュー フꜜ",
           "ipa": "/ɲidʑɯː ɸɯ/",
@@ -20819,7 +20819,7 @@
       "variants": [
         {
           "preferred": true,
-          "reading": "にじゅーごふ",
+          "reading": "にじゅうごふ",
           "pronunciation": "ニジューゴフ",
           "accented_kana": "ニジューゴフ",
           "ipa": "/ɲidʑɯːɡoɸɯ/",
@@ -20843,7 +20843,7 @@
         },
         {
           "preferred": false,
-          "reading": "にじゅーご ふ",
+          "reading": "にじゅうごふ",
           "pronunciation": "ニジューゴ フ",
           "accented_kana": "ニジューゴ フꜜ",
           "ipa": "/ɲidʑɯːɡo ɸɯ/",
@@ -20888,7 +20888,7 @@
       "variants": [
         {
           "preferred": true,
-          "reading": "さんじゅーふ",
+          "reading": "さんじゅうふ",
           "pronunciation": "サンジューフ",
           "accented_kana": "サンジューフ",
           "ipa": "/saɴdʑɯːɸɯ/",
@@ -20912,7 +20912,7 @@
         },
         {
           "preferred": false,
-          "reading": "さんじゅー ふ",
+          "reading": "さんじゅうふ",
           "pronunciation": "サンジュー フ",
           "accented_kana": "サンジュー フꜜ",
           "ipa": "/saɴdʑɯː ɸɯ/",
@@ -20957,7 +20957,7 @@
       "variants": [
         {
           "preferred": true,
-          "reading": "よんじゅーふ",
+          "reading": "よんじゅうふ",
           "pronunciation": "ヨンジューフ",
           "accented_kana": "ヨンジューフ",
           "ipa": "/joɴdʑɯːɸɯ/",
@@ -20981,7 +20981,7 @@
         },
         {
           "preferred": false,
-          "reading": "よんじゅー ふ",
+          "reading": "よんじゅうふ",
           "pronunciation": "ヨンジュー フ",
           "accented_kana": "ヨンジュー フꜜ",
           "ipa": "/joɴdʑɯː ɸɯ/",
@@ -21026,7 +21026,7 @@
       "variants": [
         {
           "preferred": true,
-          "reading": "ごじゅーふ",
+          "reading": "ごじゅうふ",
           "pronunciation": "ゴジューフ",
           "accented_kana": "ゴジューフ",
           "ipa": "/ɡodʑɯːɸɯ/",
@@ -21049,7 +21049,7 @@
         },
         {
           "preferred": false,
-          "reading": "ごじゅー ふ",
+          "reading": "ごじゅうふ",
           "pronunciation": "ゴジュー フ",
           "accented_kana": "ゴジュー フꜜ",
           "ipa": "/ɡodʑɯː ɸɯ/",
@@ -21093,7 +21093,7 @@
       "variants": [
         {
           "preferred": true,
-          "reading": "ろくじゅーふ",
+          "reading": "ろくじゅうふ",
           "pronunciation": "ロクジューフ",
           "accented_kana": "ロクジューフ",
           "ipa": "/ɾokɯdʑɯːɸɯ/",
@@ -21117,7 +21117,7 @@
         },
         {
           "preferred": false,
-          "reading": "ろくじゅー ふ",
+          "reading": "ろくじゅうふ",
           "pronunciation": "ロクジュー フ",
           "accented_kana": "ロクジュー フꜜ",
           "ipa": "/ɾokɯdʑɯː ɸɯ/",
@@ -21162,7 +21162,7 @@
       "variants": [
         {
           "preferred": true,
-          "reading": "ななじゅーふ",
+          "reading": "ななじゅうふ",
           "pronunciation": "ナナジューフ",
           "accented_kana": "ナナジューフ",
           "ipa": "/nanadʑɯːɸɯ/",
@@ -21186,7 +21186,7 @@
         },
         {
           "preferred": false,
-          "reading": "ななじゅー ふ",
+          "reading": "ななじゅうふ",
           "pronunciation": "ナナジュー フ",
           "accented_kana": "ナナジュー フꜜ",
           "ipa": "/nanadʑɯː ɸɯ/",
@@ -21231,7 +21231,7 @@
       "variants": [
         {
           "preferred": true,
-          "reading": "はちじゅーふ",
+          "reading": "はちじゅうふ",
           "pronunciation": "ハチジューフ",
           "accented_kana": "ハチジューフ",
           "ipa": "/hatɕidʑɯːɸɯ/",
@@ -21255,7 +21255,7 @@
         },
         {
           "preferred": false,
-          "reading": "はちじゅー ふ",
+          "reading": "はちじゅうふ",
           "pronunciation": "ハチジュー フ",
           "accented_kana": "ハチジュー フꜜ",
           "ipa": "/hatɕidʑɯː ɸɯ/",
@@ -21300,7 +21300,7 @@
       "variants": [
         {
           "preferred": true,
-          "reading": "きゅーじゅーふ",
+          "reading": "きゅうじゅうふ",
           "pronunciation": "キュージューフ",
           "accented_kana": "キュージューフ",
           "ipa": "/kjɯːdʑɯːɸɯ/",
@@ -21324,7 +21324,7 @@
         },
         {
           "preferred": false,
-          "reading": "きゅーじゅー ふ",
+          "reading": "きゅうじゅうふ",
           "pronunciation": "キュージュー フ",
           "accented_kana": "キュージュー フꜜ",
           "ipa": "/kjɯːdʑɯː ɸɯ/",
@@ -21391,7 +21391,7 @@
         },
         {
           "preferred": false,
-          "reading": "ひゃく ふ",
+          "reading": "ひゃくふ",
           "pronunciation": "ヒャク フ",
           "accented_kana": "ヒャク フꜜ",
           "ipa": "/çakɯ ɸɯ/",
@@ -21434,7 +21434,7 @@
       "variants": [
         {
           "preferred": true,
-          "reading": "ひゃくじゅーふ",
+          "reading": "ひゃくじゅうふ",
           "pronunciation": "ヒャクジューフ",
           "accented_kana": "ヒャクジューフ",
           "ipa": "/çakɯdʑɯːɸɯ/",
@@ -21458,7 +21458,7 @@
         },
         {
           "preferred": false,
-          "reading": "ひゃくじゅー ふ",
+          "reading": "ひゃくじゅうふ",
           "pronunciation": "ヒャクジュー フ",
           "accented_kana": "ヒャクジュー フꜜ",
           "ipa": "/çakɯdʑɯː ɸɯ/",
@@ -21503,7 +21503,7 @@
       "variants": [
         {
           "preferred": true,
-          "reading": "ひゃくにじゅーふ",
+          "reading": "ひゃくにじゅうふ",
           "pronunciation": "ヒャクニジューフ",
           "accented_kana": "ヒャクニジューフ",
           "ipa": "/çakɯɲidʑɯːɸɯ/",
@@ -21528,7 +21528,7 @@
         },
         {
           "preferred": false,
-          "reading": "ひゃくにじゅー ふ",
+          "reading": "ひゃくにじゅうふ",
           "pronunciation": "ヒャクニジュー フ",
           "accented_kana": "ヒャクニジュー フꜜ",
           "ipa": "/çakɯɲidʑɯː ɸɯ/",
@@ -21574,7 +21574,7 @@
       "variants": [
         {
           "preferred": true,
-          "reading": "ひゃくさんじゅーふ",
+          "reading": "ひゃくさんじゅうふ",
           "pronunciation": "ヒャクサンジューフ",
           "accented_kana": "ヒャクサンジューフ",
           "ipa": "/çakɯsaɴdʑɯːɸɯ/",
@@ -21600,7 +21600,7 @@
         },
         {
           "preferred": false,
-          "reading": "ひゃくさんじゅー ふ",
+          "reading": "ひゃくさんじゅうふ",
           "pronunciation": "ヒャクサンジュー フ",
           "accented_kana": "ヒャクサンジュー フꜜ",
           "ipa": "/çakɯsaɴdʑɯː ɸɯ/",
@@ -21971,7 +21971,7 @@
       "variants": [
         {
           "preferred": true,
-          "reading": "きゅーはん",
+          "reading": "きゅうはん",
           "pronunciation": "キューハン",
           "accented_kana": "キューハン",
           "ipa": "/kjɯːhaɴ/",
@@ -22006,7 +22006,7 @@
       "variants": [
         {
           "preferred": true,
-          "reading": "じゅーはん",
+          "reading": "じゅうはん",
           "pronunciation": "ジューハン",
           "accented_kana": "ジューハン",
           "ipa": "/dʑɯːhaɴ/",
@@ -22041,7 +22041,7 @@
       "variants": [
         {
           "preferred": true,
-          "reading": "じゅーいちはん",
+          "reading": "じゅういちはん",
           "pronunciation": "ジューイチハン",
           "accented_kana": "ジューイチハン",
           "ipa": "/dʑɯːitɕihaɴ/",
@@ -22078,7 +22078,7 @@
       "variants": [
         {
           "preferred": true,
-          "reading": "じゅーにはん",
+          "reading": "じゅうにはん",
           "pronunciation": "ジューニハン",
           "accented_kana": "ジューニハン",
           "ipa": "/dʑɯːɲihaɴ/",
@@ -22114,7 +22114,7 @@
       "variants": [
         {
           "preferred": true,
-          "reading": "じゅーさんはん",
+          "reading": "じゅうさんはん",
           "pronunciation": "ジューサンハン",
           "accented_kana": "ジューサンハン",
           "ipa": "/dʑɯːsaɴhaɴ/",
@@ -22151,7 +22151,7 @@
       "variants": [
         {
           "preferred": true,
-          "reading": "じゅーよんはん",
+          "reading": "じゅうよんはん",
           "pronunciation": "ジューヨンハン",
           "accented_kana": "ジューヨンハン",
           "ipa": "/dʑɯːjoɴhaɴ/",
@@ -22188,7 +22188,7 @@
       "variants": [
         {
           "preferred": true,
-          "reading": "じゅーごはん",
+          "reading": "じゅうごはん",
           "pronunciation": "ジューゴハン",
           "accented_kana": "ジューゴハン",
           "ipa": "/dʑɯːɡohaɴ/",
@@ -22224,7 +22224,7 @@
       "variants": [
         {
           "preferred": true,
-          "reading": "じゅーろくはん",
+          "reading": "じゅうろくはん",
           "pronunciation": "ジューロクハン",
           "accented_kana": "ジューロクハン",
           "ipa": "/dʑɯːɾokɯhaɴ/",
@@ -22261,7 +22261,7 @@
       "variants": [
         {
           "preferred": true,
-          "reading": "じゅーななはん",
+          "reading": "じゅうななはん",
           "pronunciation": "ジューナナハン",
           "accented_kana": "ジューナナハン",
           "ipa": "/dʑɯːnanahaɴ/",
@@ -22298,7 +22298,7 @@
       "variants": [
         {
           "preferred": true,
-          "reading": "じゅーはちはん",
+          "reading": "じゅうはちはん",
           "pronunciation": "ジューハチハン",
           "accented_kana": "ジューハチハン",
           "ipa": "/dʑɯːhatɕihaɴ/",
@@ -22335,7 +22335,7 @@
       "variants": [
         {
           "preferred": true,
-          "reading": "じゅーきゅーはん",
+          "reading": "じゅうきゅうはん",
           "pronunciation": "ジューキューハン",
           "accented_kana": "ジューキューハン",
           "ipa": "/dʑɯːkjɯːhaɴ/",
@@ -22372,7 +22372,7 @@
       "variants": [
         {
           "preferred": true,
-          "reading": "にじゅーはん",
+          "reading": "にじゅうはん",
           "pronunciation": "ニジューハン",
           "accented_kana": "ニジューハン",
           "ipa": "/ɲidʑɯːhaɴ/",
@@ -22408,7 +22408,7 @@
       "variants": [
         {
           "preferred": true,
-          "reading": "にじゅーいちはん",
+          "reading": "にじゅういちはん",
           "pronunciation": "ニジューイチハン",
           "accented_kana": "ニジューイチハン",
           "ipa": "/ɲidʑɯːitɕihaɴ/",
@@ -22446,7 +22446,7 @@
       "variants": [
         {
           "preferred": true,
-          "reading": "にじゅーにはん",
+          "reading": "にじゅうにはん",
           "pronunciation": "ニジューニハン",
           "accented_kana": "ニジューニハン",
           "ipa": "/ɲidʑɯːɲihaɴ/",
@@ -22483,7 +22483,7 @@
       "variants": [
         {
           "preferred": true,
-          "reading": "にじゅーさんはん",
+          "reading": "にじゅうさんはん",
           "pronunciation": "ニジューサンハン",
           "accented_kana": "ニジューサンハン",
           "ipa": "/ɲidʑɯːsaɴhaɴ/",
@@ -22521,7 +22521,7 @@
       "variants": [
         {
           "preferred": true,
-          "reading": "にじゅーよんはん",
+          "reading": "にじゅうよんはん",
           "pronunciation": "ニジューヨンハン",
           "accented_kana": "ニジューヨンハン",
           "ipa": "/ɲidʑɯːjoɴhaɴ/",
@@ -22559,7 +22559,7 @@
       "variants": [
         {
           "preferred": true,
-          "reading": "にじゅーごはん",
+          "reading": "にじゅうごはん",
           "pronunciation": "ニジューゴハン",
           "accented_kana": "ニジューゴハン",
           "ipa": "/ɲidʑɯːɡohaɴ/",
@@ -22596,7 +22596,7 @@
       "variants": [
         {
           "preferred": true,
-          "reading": "にじゅーろくはん",
+          "reading": "にじゅうろくはん",
           "pronunciation": "ニジューロクハン",
           "accented_kana": "ニジューロクハン",
           "ipa": "/ɲidʑɯːɾokɯhaɴ/",
@@ -22634,7 +22634,7 @@
       "variants": [
         {
           "preferred": true,
-          "reading": "にじゅーななはん",
+          "reading": "にじゅうななはん",
           "pronunciation": "ニジューナナハン",
           "accented_kana": "ニジューナナハン",
           "ipa": "/ɲidʑɯːnanahaɴ/",
@@ -22672,7 +22672,7 @@
       "variants": [
         {
           "preferred": true,
-          "reading": "にじゅーはちはん",
+          "reading": "にじゅうはちはん",
           "pronunciation": "ニジューハチハン",
           "accented_kana": "ニジューハチハン",
           "ipa": "/ɲidʑɯːhatɕihaɴ/",
@@ -22710,7 +22710,7 @@
       "variants": [
         {
           "preferred": true,
-          "reading": "にじゅーきゅーはん",
+          "reading": "にじゅうきゅうはん",
           "pronunciation": "ニジューキューハン",
           "accented_kana": "ニジューキューハン",
           "ipa": "/ɲidʑɯːkjɯːhaɴ/",
@@ -22748,7 +22748,7 @@
       "variants": [
         {
           "preferred": true,
-          "reading": "さんじゅーはん",
+          "reading": "さんじゅうはん",
           "pronunciation": "サンジューハン",
           "accented_kana": "サンジューハン",
           "ipa": "/saɴdʑɯːhaɴ/",
@@ -22785,7 +22785,7 @@
       "variants": [
         {
           "preferred": true,
-          "reading": "さんじゅーいちはん",
+          "reading": "さんじゅういちはん",
           "pronunciation": "サンジューイチハン",
           "accented_kana": "サンジューイチハン",
           "ipa": "/saɴdʑɯːitɕihaɴ/",
@@ -22824,7 +22824,7 @@
       "variants": [
         {
           "preferred": true,
-          "reading": "さんじゅーにはん",
+          "reading": "さんじゅうにはん",
           "pronunciation": "サンジューニハン",
           "accented_kana": "サンジューニハン",
           "ipa": "/saɴdʑɯːɲihaɴ/",
@@ -22862,7 +22862,7 @@
       "variants": [
         {
           "preferred": true,
-          "reading": "どら いち",
+          "reading": "どらいち",
           "pronunciation": "ドラ イチ",
           "accented_kana": "ドꜜラ イꜜチ",
           "ipa": "/doɾa itɕi/",
@@ -22894,7 +22894,7 @@
         },
         {
           "preferred": false,
-          "reading": "どら いちまい",
+          "reading": "どらいちまい",
           "pronunciation": "ドラ イチマイ",
           "accented_kana": "ドꜜラ イチマイ",
           "ipa": "/doɾa itɕimai/",
@@ -22940,7 +22940,7 @@
       "variants": [
         {
           "preferred": true,
-          "reading": "どら に",
+          "reading": "どらに",
           "pronunciation": "ドラ ニ",
           "accented_kana": "ドꜜラ ニꜜ",
           "ipa": "/doɾa ɲi/",
@@ -22971,7 +22971,7 @@
         },
         {
           "preferred": false,
-          "reading": "どら にまい",
+          "reading": "どらにまい",
           "pronunciation": "ドラ ニマイ",
           "accented_kana": "ドꜜラ ニマイ",
           "ipa": "/doɾa ɲimai/",
@@ -23016,7 +23016,7 @@
       "variants": [
         {
           "preferred": true,
-          "reading": "どら さん",
+          "reading": "どらさん",
           "pronunciation": "ドラ サン",
           "accented_kana": "ドꜜラ サꜜン",
           "ipa": "/doɾa saɴ/",
@@ -23048,7 +23048,7 @@
         },
         {
           "preferred": false,
-          "reading": "どら さんまい",
+          "reading": "どらさんまい",
           "pronunciation": "ドラ サンマイ",
           "accented_kana": "ドꜜラ サンマイ",
           "ipa": "/doɾa saɴmai/",
@@ -23094,7 +23094,7 @@
       "variants": [
         {
           "preferred": true,
-          "reading": "どら よん",
+          "reading": "どらよん",
           "pronunciation": "ドラ ヨン",
           "accented_kana": "ドꜜラ ヨꜜン",
           "ipa": "/doɾa joɴ/",
@@ -23126,7 +23126,7 @@
         },
         {
           "preferred": false,
-          "reading": "どら よんまい",
+          "reading": "どらよんまい",
           "pronunciation": "ドラ ヨンマイ",
           "accented_kana": "ドꜜラ ヨンマイ",
           "ipa": "/doɾa joɴmai/",
@@ -23172,7 +23172,7 @@
       "variants": [
         {
           "preferred": true,
-          "reading": "どら ご",
+          "reading": "どらご",
           "pronunciation": "ドラ ゴ",
           "accented_kana": "ドꜜラ ゴꜜ",
           "ipa": "/doɾa ɡo/",
@@ -23203,7 +23203,7 @@
         },
         {
           "preferred": false,
-          "reading": "どら ごまい",
+          "reading": "どらごまい",
           "pronunciation": "ドラ ゴマイ",
           "accented_kana": "ドꜜラ ゴマイ",
           "ipa": "/doɾa ɡomai/",
@@ -23248,7 +23248,7 @@
       "variants": [
         {
           "preferred": true,
-          "reading": "どら ろく",
+          "reading": "どらろく",
           "pronunciation": "ドラ ロク",
           "accented_kana": "ドꜜラ ロꜜク",
           "ipa": "/doɾa ɾokɯ/",
@@ -23280,7 +23280,7 @@
         },
         {
           "preferred": false,
-          "reading": "どら ろくまい",
+          "reading": "どらろくまい",
           "pronunciation": "ドラ ロクマイ",
           "accented_kana": "ドꜜラ ロクマイ",
           "ipa": "/doɾa ɾokɯmai/",
@@ -23326,7 +23326,7 @@
       "variants": [
         {
           "preferred": true,
-          "reading": "どら なな",
+          "reading": "どらなな",
           "pronunciation": "ドラ ナナ",
           "accented_kana": "ドꜜラ ナꜜナ",
           "ipa": "/doɾa nana/",
@@ -23358,7 +23358,7 @@
         },
         {
           "preferred": false,
-          "reading": "どら ななまい",
+          "reading": "どらななまい",
           "pronunciation": "ドラ ナナマイ",
           "accented_kana": "ドꜜラ ナナマイ",
           "ipa": "/doɾa nanamai/",
@@ -23404,7 +23404,7 @@
       "variants": [
         {
           "preferred": true,
-          "reading": "どら はち",
+          "reading": "どらはち",
           "pronunciation": "ドラ ハチ",
           "accented_kana": "ドꜜラ ハꜜチ",
           "ipa": "/doɾa hatɕi/",
@@ -23436,7 +23436,7 @@
         },
         {
           "preferred": false,
-          "reading": "どら はちまい",
+          "reading": "どらはちまい",
           "pronunciation": "ドラ ハチマイ",
           "accented_kana": "ドꜜラ ハチマイ",
           "ipa": "/doɾa hatɕimai/",
@@ -23482,7 +23482,7 @@
       "variants": [
         {
           "preferred": true,
-          "reading": "どら きゅー",
+          "reading": "どらきゅう",
           "pronunciation": "ドラ キュー",
           "accented_kana": "ドꜜラ キュꜜー",
           "ipa": "/doɾa kjɯː/",
@@ -23514,7 +23514,7 @@
         },
         {
           "preferred": false,
-          "reading": "どら きゅーまい",
+          "reading": "どらきゅうまい",
           "pronunciation": "ドラ キューマイ",
           "accented_kana": "ドꜜラ キューマイ",
           "ipa": "/doɾa kjɯːmai/",
@@ -23560,7 +23560,7 @@
       "variants": [
         {
           "preferred": true,
-          "reading": "どら じゅー",
+          "reading": "どらじゅう",
           "pronunciation": "ドラ ジュー",
           "accented_kana": "ドꜜラ ジュꜜー",
           "ipa": "/doɾa dʑɯː/",
@@ -23592,7 +23592,7 @@
         },
         {
           "preferred": false,
-          "reading": "どら じゅーまい",
+          "reading": "どらじゅうまい",
           "pronunciation": "ドラ ジューマイ",
           "accented_kana": "ドꜜラ ジューマイ",
           "ipa": "/doɾa dʑɯːmai/",
@@ -23638,7 +23638,7 @@
       "variants": [
         {
           "preferred": true,
-          "reading": "どら じゅーいち",
+          "reading": "どらじゅういち",
           "pronunciation": "ドラ ジューイチ",
           "accented_kana": "ドꜜラ ジュꜜーイチ",
           "ipa": "/doɾa dʑɯːitɕi/",
@@ -23672,7 +23672,7 @@
         },
         {
           "preferred": false,
-          "reading": "どら じゅーいちまい",
+          "reading": "どらじゅういちまい",
           "pronunciation": "ドラ ジューイチマイ",
           "accented_kana": "ドꜜラ ジューイチマイ",
           "ipa": "/doɾa dʑɯːitɕimai/",
@@ -23720,7 +23720,7 @@
       "variants": [
         {
           "preferred": true,
-          "reading": "どら じゅーに",
+          "reading": "どらじゅうに",
           "pronunciation": "ドラ ジューニ",
           "accented_kana": "ドꜜラ ジュꜜーニ",
           "ipa": "/doɾa dʑɯːɲi/",
@@ -23753,7 +23753,7 @@
         },
         {
           "preferred": false,
-          "reading": "どら じゅーにまい",
+          "reading": "どらじゅうにまい",
           "pronunciation": "ドラ ジューニマイ",
           "accented_kana": "ドꜜラ ジューニマイ",
           "ipa": "/doɾa dʑɯːɲimai/",
@@ -23800,7 +23800,7 @@
       "variants": [
         {
           "preferred": true,
-          "reading": "どら じゅーさん",
+          "reading": "どらじゅうさん",
           "pronunciation": "ドラ ジューサン",
           "accented_kana": "ドꜜラ ジュꜜーサン",
           "ipa": "/doɾa dʑɯːsaɴ/",
@@ -23834,7 +23834,7 @@
         },
         {
           "preferred": false,
-          "reading": "どら じゅーさんまい",
+          "reading": "どらじゅうさんまい",
           "pronunciation": "ドラ ジューサンマイ",
           "accented_kana": "ドꜜラ ジューサンマイ",
           "ipa": "/doɾa dʑɯːsaɴmai/",
@@ -23882,7 +23882,7 @@
       "variants": [
         {
           "preferred": true,
-          "reading": "どら じゅーよん",
+          "reading": "どらじゅうよん",
           "pronunciation": "ドラ ジューヨン",
           "accented_kana": "ドꜜラ ジュꜜーヨン",
           "ipa": "/doɾa dʑɯːjoɴ/",
@@ -23916,7 +23916,7 @@
         },
         {
           "preferred": false,
-          "reading": "どら じゅーよんまい",
+          "reading": "どらじゅうよんまい",
           "pronunciation": "ドラ ジューヨンマイ",
           "accented_kana": "ドꜜラ ジューヨンマイ",
           "ipa": "/doɾa dʑɯːjoɴmai/",
@@ -23964,7 +23964,7 @@
       "variants": [
         {
           "preferred": true,
-          "reading": "どら じゅーご",
+          "reading": "どらじゅうご",
           "pronunciation": "ドラ ジューゴ",
           "accented_kana": "ドꜜラ ジュꜜーゴ",
           "ipa": "/doɾa dʑɯːɡo/",
@@ -23997,7 +23997,7 @@
         },
         {
           "preferred": false,
-          "reading": "どら じゅーごまい",
+          "reading": "どらじゅうごまい",
           "pronunciation": "ドラ ジューゴマイ",
           "accented_kana": "ドꜜラ ジューゴマイ",
           "ipa": "/doɾa dʑɯːɡomai/",
@@ -24044,7 +24044,7 @@
       "variants": [
         {
           "preferred": true,
-          "reading": "どら じゅーろく",
+          "reading": "どらじゅうろく",
           "pronunciation": "ドラ ジューロク",
           "accented_kana": "ドꜜラ ジュꜜーロク",
           "ipa": "/doɾa dʑɯːɾokɯ/",
@@ -24078,7 +24078,7 @@
         },
         {
           "preferred": false,
-          "reading": "どら じゅーろくまい",
+          "reading": "どらじゅうろくまい",
           "pronunciation": "ドラ ジューロクマイ",
           "accented_kana": "ドꜜラ ジューロクマイ",
           "ipa": "/doɾa dʑɯːɾokɯmai/",
@@ -24126,7 +24126,7 @@
       "variants": [
         {
           "preferred": true,
-          "reading": "どら じゅーなな",
+          "reading": "どらじゅうなな",
           "pronunciation": "ドラ ジューナナ",
           "accented_kana": "ドꜜラ ジュꜜーナナ",
           "ipa": "/doɾa dʑɯːnana/",
@@ -24160,7 +24160,7 @@
         },
         {
           "preferred": false,
-          "reading": "どら じゅーななまい",
+          "reading": "どらじゅうななまい",
           "pronunciation": "ドラ ジューナナマイ",
           "accented_kana": "ドꜜラ ジューナナマイ",
           "ipa": "/doɾa dʑɯːnanamai/",
@@ -24208,7 +24208,7 @@
       "variants": [
         {
           "preferred": true,
-          "reading": "どら じゅーはち",
+          "reading": "どらじゅうはち",
           "pronunciation": "ドラ ジューハチ",
           "accented_kana": "ドꜜラ ジュꜜーハチ",
           "ipa": "/doɾa dʑɯːhatɕi/",
@@ -24242,7 +24242,7 @@
         },
         {
           "preferred": false,
-          "reading": "どら じゅーはちまい",
+          "reading": "どらじゅうはちまい",
           "pronunciation": "ドラ ジューハチマイ",
           "accented_kana": "ドꜜラ ジューハチマイ",
           "ipa": "/doɾa dʑɯːhatɕimai/",
@@ -24290,7 +24290,7 @@
       "variants": [
         {
           "preferred": true,
-          "reading": "どら じゅーきゅー",
+          "reading": "どらじゅうきゅう",
           "pronunciation": "ドラ ジューキュー",
           "accented_kana": "ドꜜラ ジュꜜーキュー",
           "ipa": "/doɾa dʑɯːkjɯː/",
@@ -24324,7 +24324,7 @@
         },
         {
           "preferred": false,
-          "reading": "どら じゅーきゅーまい",
+          "reading": "どらじゅうきゅうまい",
           "pronunciation": "ドラ ジューキューマイ",
           "accented_kana": "ドꜜラ ジューキューマイ",
           "ipa": "/doɾa dʑɯːkjɯːmai/",
@@ -24372,7 +24372,7 @@
       "variants": [
         {
           "preferred": true,
-          "reading": "どら にじゅー",
+          "reading": "どらにじゅう",
           "pronunciation": "ドラ ニジュー",
           "accented_kana": "ドꜜラ ニꜜジュー",
           "ipa": "/doɾa ɲidʑɯː/",
@@ -24405,7 +24405,7 @@
         },
         {
           "preferred": false,
-          "reading": "どら にじゅーまい",
+          "reading": "どらにじゅうまい",
           "pronunciation": "ドラ ニジューマイ",
           "accented_kana": "ドꜜラ ニジューマイ",
           "ipa": "/doɾa ɲidʑɯːmai/",
@@ -24452,7 +24452,7 @@
       "variants": [
         {
           "preferred": true,
-          "reading": "どら にじゅーいち",
+          "reading": "どらにじゅういち",
           "pronunciation": "ドラ ニジューイチ",
           "accented_kana": "ドꜜラ ニꜜジューイチ",
           "ipa": "/doɾa ɲidʑɯːitɕi/",
@@ -24487,7 +24487,7 @@
         },
         {
           "preferred": false,
-          "reading": "どら にじゅーいちまい",
+          "reading": "どらにじゅういちまい",
           "pronunciation": "ドラ ニジューイチマイ",
           "accented_kana": "ドꜜラ ニジューイチマイ",
           "ipa": "/doɾa ɲidʑɯːitɕimai/",
@@ -24536,7 +24536,7 @@
       "variants": [
         {
           "preferred": true,
-          "reading": "どら にじゅーに",
+          "reading": "どらにじゅうに",
           "pronunciation": "ドラ ニジューニ",
           "accented_kana": "ドꜜラ ニꜜジューニ",
           "ipa": "/doɾa ɲidʑɯːɲi/",
@@ -24570,7 +24570,7 @@
         },
         {
           "preferred": false,
-          "reading": "どら にじゅーにまい",
+          "reading": "どらにじゅうにまい",
           "pronunciation": "ドラ ニジューニマイ",
           "accented_kana": "ドꜜラ ニジューニマイ",
           "ipa": "/doɾa ɲidʑɯːɲimai/",
@@ -24618,7 +24618,7 @@
       "variants": [
         {
           "preferred": true,
-          "reading": "どら にじゅーさん",
+          "reading": "どらにじゅうさん",
           "pronunciation": "ドラ ニジューサン",
           "accented_kana": "ドꜜラ ニꜜジューサン",
           "ipa": "/doɾa ɲidʑɯːsaɴ/",
@@ -24653,7 +24653,7 @@
         },
         {
           "preferred": false,
-          "reading": "どら にじゅーさんまい",
+          "reading": "どらにじゅうさんまい",
           "pronunciation": "ドラ ニジューサンマイ",
           "accented_kana": "ドꜜラ ニジューサンマイ",
           "ipa": "/doɾa ɲidʑɯːsaɴmai/",
@@ -24702,7 +24702,7 @@
       "variants": [
         {
           "preferred": true,
-          "reading": "どら にじゅーよん",
+          "reading": "どらにじゅうよん",
           "pronunciation": "ドラ ニジューヨン",
           "accented_kana": "ドꜜラ ニꜜジューヨン",
           "ipa": "/doɾa ɲidʑɯːjoɴ/",
@@ -24737,7 +24737,7 @@
         },
         {
           "preferred": false,
-          "reading": "どら にじゅーよんまい",
+          "reading": "どらにじゅうよんまい",
           "pronunciation": "ドラ ニジューヨンマイ",
           "accented_kana": "ドꜜラ ニジューヨンマイ",
           "ipa": "/doɾa ɲidʑɯːjoɴmai/",
@@ -24786,7 +24786,7 @@
       "variants": [
         {
           "preferred": true,
-          "reading": "どら にじゅーご",
+          "reading": "どらにじゅうご",
           "pronunciation": "ドラ ニジューゴ",
           "accented_kana": "ドꜜラ ニꜜジューゴ",
           "ipa": "/doɾa ɲidʑɯːɡo/",
@@ -24820,7 +24820,7 @@
         },
         {
           "preferred": false,
-          "reading": "どら にじゅーごまい",
+          "reading": "どらにじゅうごまい",
           "pronunciation": "ドラ ニジューゴマイ",
           "accented_kana": "ドꜜラ ニジューゴマイ",
           "ipa": "/doɾa ɲidʑɯːɡomai/",
@@ -24868,7 +24868,7 @@
       "variants": [
         {
           "preferred": true,
-          "reading": "どら にじゅーろく",
+          "reading": "どらにじゅうろく",
           "pronunciation": "ドラ ニジューロク",
           "accented_kana": "ドꜜラ ニꜜジューロク",
           "ipa": "/doɾa ɲidʑɯːɾokɯ/",
@@ -24903,7 +24903,7 @@
         },
         {
           "preferred": false,
-          "reading": "どら にじゅーろくまい",
+          "reading": "どらにじゅうろくまい",
           "pronunciation": "ドラ ニジューロクマイ",
           "accented_kana": "ドꜜラ ニジューロクマイ",
           "ipa": "/doɾa ɲidʑɯːɾokɯmai/",
@@ -24952,7 +24952,7 @@
       "variants": [
         {
           "preferred": true,
-          "reading": "どら にじゅーなな",
+          "reading": "どらにじゅうなな",
           "pronunciation": "ドラ ニジューナナ",
           "accented_kana": "ドꜜラ ニꜜジューナナ",
           "ipa": "/doɾa ɲidʑɯːnana/",
@@ -24987,7 +24987,7 @@
         },
         {
           "preferred": false,
-          "reading": "どら にじゅーななまい",
+          "reading": "どらにじゅうななまい",
           "pronunciation": "ドラ ニジューナナマイ",
           "accented_kana": "ドꜜラ ニジューナナマイ",
           "ipa": "/doɾa ɲidʑɯːnanamai/",
@@ -25036,7 +25036,7 @@
       "variants": [
         {
           "preferred": true,
-          "reading": "どら にじゅーはち",
+          "reading": "どらにじゅうはち",
           "pronunciation": "ドラ ニジューハチ",
           "accented_kana": "ドꜜラ ニꜜジューハチ",
           "ipa": "/doɾa ɲidʑɯːhatɕi/",
@@ -25071,7 +25071,7 @@
         },
         {
           "preferred": false,
-          "reading": "どら にじゅーはちまい",
+          "reading": "どらにじゅうはちまい",
           "pronunciation": "ドラ ニジューハチマイ",
           "accented_kana": "ドꜜラ ニジューハチマイ",
           "ipa": "/doɾa ɲidʑɯːhatɕimai/",
@@ -25120,7 +25120,7 @@
       "variants": [
         {
           "preferred": true,
-          "reading": "おもてどら いち",
+          "reading": "おもてどらいち",
           "pronunciation": "オモテドラ イチ",
           "accented_kana": "オモテドラ イꜜチ",
           "ipa": "/omotedoɾa itɕi/",
@@ -25155,7 +25155,7 @@
         },
         {
           "preferred": false,
-          "reading": "おもてどら いちまい",
+          "reading": "おもてどらいちまい",
           "pronunciation": "オモテドラ イチマイ",
           "accented_kana": "オモテドラ イチマイ",
           "ipa": "/omotedoɾa itɕimai/",
@@ -25204,7 +25204,7 @@
       "variants": [
         {
           "preferred": true,
-          "reading": "おもてどら に",
+          "reading": "おもてどらに",
           "pronunciation": "オモテドラ ニ",
           "accented_kana": "オモテドラ ニꜜ",
           "ipa": "/omotedoɾa ɲi/",
@@ -25238,7 +25238,7 @@
         },
         {
           "preferred": false,
-          "reading": "おもてどら にまい",
+          "reading": "おもてどらにまい",
           "pronunciation": "オモテドラ ニマイ",
           "accented_kana": "オモテドラ ニマイ",
           "ipa": "/omotedoɾa ɲimai/",
@@ -25286,7 +25286,7 @@
       "variants": [
         {
           "preferred": true,
-          "reading": "おもてどら さん",
+          "reading": "おもてどらさん",
           "pronunciation": "オモテドラ サン",
           "accented_kana": "オモテドラ サꜜン",
           "ipa": "/omotedoɾa saɴ/",
@@ -25321,7 +25321,7 @@
         },
         {
           "preferred": false,
-          "reading": "おもてどら さんまい",
+          "reading": "おもてどらさんまい",
           "pronunciation": "オモテドラ サンマイ",
           "accented_kana": "オモテドラ サンマイ",
           "ipa": "/omotedoɾa saɴmai/",
@@ -25370,7 +25370,7 @@
       "variants": [
         {
           "preferred": true,
-          "reading": "おもてどら よん",
+          "reading": "おもてどらよん",
           "pronunciation": "オモテドラ ヨン",
           "accented_kana": "オモテドラ ヨꜜン",
           "ipa": "/omotedoɾa joɴ/",
@@ -25405,7 +25405,7 @@
         },
         {
           "preferred": false,
-          "reading": "おもてどら よんまい",
+          "reading": "おもてどらよんまい",
           "pronunciation": "オモテドラ ヨンマイ",
           "accented_kana": "オモテドラ ヨンマイ",
           "ipa": "/omotedoɾa joɴmai/",
@@ -25454,7 +25454,7 @@
       "variants": [
         {
           "preferred": true,
-          "reading": "おもてどら ご",
+          "reading": "おもてどらご",
           "pronunciation": "オモテドラ ゴ",
           "accented_kana": "オモテドラ ゴꜜ",
           "ipa": "/omotedoɾa ɡo/",
@@ -25488,7 +25488,7 @@
         },
         {
           "preferred": false,
-          "reading": "おもてどら ごまい",
+          "reading": "おもてどらごまい",
           "pronunciation": "オモテドラ ゴマイ",
           "accented_kana": "オモテドラ ゴマイ",
           "ipa": "/omotedoɾa ɡomai/",
@@ -25536,7 +25536,7 @@
       "variants": [
         {
           "preferred": true,
-          "reading": "おもてどら ろく",
+          "reading": "おもてどらろく",
           "pronunciation": "オモテドラ ロク",
           "accented_kana": "オモテドラ ロꜜク",
           "ipa": "/omotedoɾa ɾokɯ/",
@@ -25571,7 +25571,7 @@
         },
         {
           "preferred": false,
-          "reading": "おもてどら ろくまい",
+          "reading": "おもてどらろくまい",
           "pronunciation": "オモテドラ ロクマイ",
           "accented_kana": "オモテドラ ロクマイ",
           "ipa": "/omotedoɾa ɾokɯmai/",
@@ -25620,7 +25620,7 @@
       "variants": [
         {
           "preferred": true,
-          "reading": "おもてどら なな",
+          "reading": "おもてどらなな",
           "pronunciation": "オモテドラ ナナ",
           "accented_kana": "オモテドラ ナꜜナ",
           "ipa": "/omotedoɾa nana/",
@@ -25655,7 +25655,7 @@
         },
         {
           "preferred": false,
-          "reading": "おもてどら ななまい",
+          "reading": "おもてどらななまい",
           "pronunciation": "オモテドラ ナナマイ",
           "accented_kana": "オモテドラ ナナマイ",
           "ipa": "/omotedoɾa nanamai/",
@@ -25704,7 +25704,7 @@
       "variants": [
         {
           "preferred": true,
-          "reading": "おもてどら はち",
+          "reading": "おもてどらはち",
           "pronunciation": "オモテドラ ハチ",
           "accented_kana": "オモテドラ ハꜜチ",
           "ipa": "/omotedoɾa hatɕi/",
@@ -25739,7 +25739,7 @@
         },
         {
           "preferred": false,
-          "reading": "おもてどら はちまい",
+          "reading": "おもてどらはちまい",
           "pronunciation": "オモテドラ ハチマイ",
           "accented_kana": "オモテドラ ハチマイ",
           "ipa": "/omotedoɾa hatɕimai/",
@@ -25788,7 +25788,7 @@
       "variants": [
         {
           "preferred": true,
-          "reading": "おもてどら きゅー",
+          "reading": "おもてどらきゅう",
           "pronunciation": "オモテドラ キュー",
           "accented_kana": "オモテドラ キュꜜー",
           "ipa": "/omotedoɾa kjɯː/",
@@ -25823,7 +25823,7 @@
         },
         {
           "preferred": false,
-          "reading": "おもてどら きゅーまい",
+          "reading": "おもてどらきゅうまい",
           "pronunciation": "オモテドラ キューマイ",
           "accented_kana": "オモテドラ キューマイ",
           "ipa": "/omotedoɾa kjɯːmai/",
@@ -25872,7 +25872,7 @@
       "variants": [
         {
           "preferred": true,
-          "reading": "おもてどら じゅー",
+          "reading": "おもてどらじゅう",
           "pronunciation": "オモテドラ ジュー",
           "accented_kana": "オモテドラ ジュꜜー",
           "ipa": "/omotedoɾa dʑɯː/",
@@ -25907,7 +25907,7 @@
         },
         {
           "preferred": false,
-          "reading": "おもてどら じゅーまい",
+          "reading": "おもてどらじゅうまい",
           "pronunciation": "オモテドラ ジューマイ",
           "accented_kana": "オモテドラ ジューマイ",
           "ipa": "/omotedoɾa dʑɯːmai/",
@@ -25956,7 +25956,7 @@
       "variants": [
         {
           "preferred": true,
-          "reading": "おもてどら じゅーいち",
+          "reading": "おもてどらじゅういち",
           "pronunciation": "オモテドラ ジューイチ",
           "accented_kana": "オモテドラ ジュꜜーイチ",
           "ipa": "/omotedoɾa dʑɯːitɕi/",
@@ -25993,7 +25993,7 @@
         },
         {
           "preferred": false,
-          "reading": "おもてどら じゅーいちまい",
+          "reading": "おもてどらじゅういちまい",
           "pronunciation": "オモテドラ ジューイチマイ",
           "accented_kana": "オモテドラ ジューイチマイ",
           "ipa": "/omotedoɾa dʑɯːitɕimai/",
@@ -26044,7 +26044,7 @@
       "variants": [
         {
           "preferred": true,
-          "reading": "おもてどら じゅーに",
+          "reading": "おもてどらじゅうに",
           "pronunciation": "オモテドラ ジューニ",
           "accented_kana": "オモテドラ ジュꜜーニ",
           "ipa": "/omotedoɾa dʑɯːɲi/",
@@ -26080,7 +26080,7 @@
         },
         {
           "preferred": false,
-          "reading": "おもてどら じゅーにまい",
+          "reading": "おもてどらじゅうにまい",
           "pronunciation": "オモテドラ ジューニマイ",
           "accented_kana": "オモテドラ ジューニマイ",
           "ipa": "/omotedoɾa dʑɯːɲimai/",
@@ -26130,7 +26130,7 @@
       "variants": [
         {
           "preferred": true,
-          "reading": "おもてどら じゅーさん",
+          "reading": "おもてどらじゅうさん",
           "pronunciation": "オモテドラ ジューサン",
           "accented_kana": "オモテドラ ジュꜜーサン",
           "ipa": "/omotedoɾa dʑɯːsaɴ/",
@@ -26167,7 +26167,7 @@
         },
         {
           "preferred": false,
-          "reading": "おもてどら じゅーさんまい",
+          "reading": "おもてどらじゅうさんまい",
           "pronunciation": "オモテドラ ジューサンマイ",
           "accented_kana": "オモテドラ ジューサンマイ",
           "ipa": "/omotedoɾa dʑɯːsaɴmai/",
@@ -26218,7 +26218,7 @@
       "variants": [
         {
           "preferred": true,
-          "reading": "おもてどら じゅーよん",
+          "reading": "おもてどらじゅうよん",
           "pronunciation": "オモテドラ ジューヨン",
           "accented_kana": "オモテドラ ジュꜜーヨン",
           "ipa": "/omotedoɾa dʑɯːjoɴ/",
@@ -26255,7 +26255,7 @@
         },
         {
           "preferred": false,
-          "reading": "おもてどら じゅーよんまい",
+          "reading": "おもてどらじゅうよんまい",
           "pronunciation": "オモテドラ ジューヨンマイ",
           "accented_kana": "オモテドラ ジューヨンマイ",
           "ipa": "/omotedoɾa dʑɯːjoɴmai/",
@@ -26306,7 +26306,7 @@
       "variants": [
         {
           "preferred": true,
-          "reading": "おもてどら じゅーご",
+          "reading": "おもてどらじゅうご",
           "pronunciation": "オモテドラ ジューゴ",
           "accented_kana": "オモテドラ ジュꜜーゴ",
           "ipa": "/omotedoɾa dʑɯːɡo/",
@@ -26342,7 +26342,7 @@
         },
         {
           "preferred": false,
-          "reading": "おもてどら じゅーごまい",
+          "reading": "おもてどらじゅうごまい",
           "pronunciation": "オモテドラ ジューゴマイ",
           "accented_kana": "オモテドラ ジューゴマイ",
           "ipa": "/omotedoɾa dʑɯːɡomai/",
@@ -26392,7 +26392,7 @@
       "variants": [
         {
           "preferred": true,
-          "reading": "おもてどら じゅーろく",
+          "reading": "おもてどらじゅうろく",
           "pronunciation": "オモテドラ ジューロク",
           "accented_kana": "オモテドラ ジュꜜーロク",
           "ipa": "/omotedoɾa dʑɯːɾokɯ/",
@@ -26429,7 +26429,7 @@
         },
         {
           "preferred": false,
-          "reading": "おもてどら じゅーろくまい",
+          "reading": "おもてどらじゅうろくまい",
           "pronunciation": "オモテドラ ジューロクマイ",
           "accented_kana": "オモテドラ ジューロクマイ",
           "ipa": "/omotedoɾa dʑɯːɾokɯmai/",
@@ -26480,7 +26480,7 @@
       "variants": [
         {
           "preferred": true,
-          "reading": "おもてどら じゅーなな",
+          "reading": "おもてどらじゅうなな",
           "pronunciation": "オモテドラ ジューナナ",
           "accented_kana": "オモテドラ ジュꜜーナナ",
           "ipa": "/omotedoɾa dʑɯːnana/",
@@ -26517,7 +26517,7 @@
         },
         {
           "preferred": false,
-          "reading": "おもてどら じゅーななまい",
+          "reading": "おもてどらじゅうななまい",
           "pronunciation": "オモテドラ ジューナナマイ",
           "accented_kana": "オモテドラ ジューナナマイ",
           "ipa": "/omotedoɾa dʑɯːnanamai/",
@@ -26568,7 +26568,7 @@
       "variants": [
         {
           "preferred": true,
-          "reading": "おもてどら じゅーはち",
+          "reading": "おもてどらじゅうはち",
           "pronunciation": "オモテドラ ジューハチ",
           "accented_kana": "オモテドラ ジュꜜーハチ",
           "ipa": "/omotedoɾa dʑɯːhatɕi/",
@@ -26605,7 +26605,7 @@
         },
         {
           "preferred": false,
-          "reading": "おもてどら じゅーはちまい",
+          "reading": "おもてどらじゅうはちまい",
           "pronunciation": "オモテドラ ジューハチマイ",
           "accented_kana": "オモテドラ ジューハチマイ",
           "ipa": "/omotedoɾa dʑɯːhatɕimai/",
@@ -26656,7 +26656,7 @@
       "variants": [
         {
           "preferred": true,
-          "reading": "おもてどら じゅーきゅー",
+          "reading": "おもてどらじゅうきゅう",
           "pronunciation": "オモテドラ ジューキュー",
           "accented_kana": "オモテドラ ジュꜜーキュー",
           "ipa": "/omotedoɾa dʑɯːkjɯː/",
@@ -26693,7 +26693,7 @@
         },
         {
           "preferred": false,
-          "reading": "おもてどら じゅーきゅーまい",
+          "reading": "おもてどらじゅうきゅうまい",
           "pronunciation": "オモテドラ ジューキューマイ",
           "accented_kana": "オモテドラ ジューキューマイ",
           "ipa": "/omotedoɾa dʑɯːkjɯːmai/",
@@ -26744,7 +26744,7 @@
       "variants": [
         {
           "preferred": true,
-          "reading": "おもてどら にじゅー",
+          "reading": "おもてどらにじゅう",
           "pronunciation": "オモテドラ ニジュー",
           "accented_kana": "オモテドラ ニꜜジュー",
           "ipa": "/omotedoɾa ɲidʑɯː/",
@@ -26780,7 +26780,7 @@
         },
         {
           "preferred": false,
-          "reading": "おもてどら にじゅーまい",
+          "reading": "おもてどらにじゅうまい",
           "pronunciation": "オモテドラ ニジューマイ",
           "accented_kana": "オモテドラ ニジューマイ",
           "ipa": "/omotedoɾa ɲidʑɯːmai/",
@@ -26830,7 +26830,7 @@
       "variants": [
         {
           "preferred": true,
-          "reading": "うらどら いち",
+          "reading": "うらどらいち",
           "pronunciation": "ウラドラ イチ",
           "accented_kana": "ウラドラ イꜜチ",
           "ipa": "/ɯɾadoɾa itɕi/",
@@ -26864,7 +26864,7 @@
         },
         {
           "preferred": false,
-          "reading": "うらどら いちまい",
+          "reading": "うらどらいちまい",
           "pronunciation": "ウラドラ イチマイ",
           "accented_kana": "ウラドラ イチマイ",
           "ipa": "/ɯɾadoɾa itɕimai/",
@@ -26912,7 +26912,7 @@
       "variants": [
         {
           "preferred": true,
-          "reading": "うらどら に",
+          "reading": "うらどらに",
           "pronunciation": "ウラドラ ニ",
           "accented_kana": "ウラドラ ニꜜ",
           "ipa": "/ɯɾadoɾa ɲi/",
@@ -26945,7 +26945,7 @@
         },
         {
           "preferred": false,
-          "reading": "うらどら にまい",
+          "reading": "うらどらにまい",
           "pronunciation": "ウラドラ ニマイ",
           "accented_kana": "ウラドラ ニマイ",
           "ipa": "/ɯɾadoɾa ɲimai/",
@@ -26992,7 +26992,7 @@
       "variants": [
         {
           "preferred": true,
-          "reading": "うらどら さん",
+          "reading": "うらどらさん",
           "pronunciation": "ウラドラ サン",
           "accented_kana": "ウラドラ サꜜン",
           "ipa": "/ɯɾadoɾa saɴ/",
@@ -27026,7 +27026,7 @@
         },
         {
           "preferred": false,
-          "reading": "うらどら さんまい",
+          "reading": "うらどらさんまい",
           "pronunciation": "ウラドラ サンマイ",
           "accented_kana": "ウラドラ サンマイ",
           "ipa": "/ɯɾadoɾa saɴmai/",
@@ -27074,7 +27074,7 @@
       "variants": [
         {
           "preferred": true,
-          "reading": "うらどら よん",
+          "reading": "うらどらよん",
           "pronunciation": "ウラドラ ヨン",
           "accented_kana": "ウラドラ ヨꜜン",
           "ipa": "/ɯɾadoɾa joɴ/",
@@ -27108,7 +27108,7 @@
         },
         {
           "preferred": false,
-          "reading": "うらどら よんまい",
+          "reading": "うらどらよんまい",
           "pronunciation": "ウラドラ ヨンマイ",
           "accented_kana": "ウラドラ ヨンマイ",
           "ipa": "/ɯɾadoɾa joɴmai/",
@@ -27156,7 +27156,7 @@
       "variants": [
         {
           "preferred": true,
-          "reading": "うらどら ご",
+          "reading": "うらどらご",
           "pronunciation": "ウラドラ ゴ",
           "accented_kana": "ウラドラ ゴꜜ",
           "ipa": "/ɯɾadoɾa ɡo/",
@@ -27189,7 +27189,7 @@
         },
         {
           "preferred": false,
-          "reading": "うらどら ごまい",
+          "reading": "うらどらごまい",
           "pronunciation": "ウラドラ ゴマイ",
           "accented_kana": "ウラドラ ゴマイ",
           "ipa": "/ɯɾadoɾa ɡomai/",
@@ -27236,7 +27236,7 @@
       "variants": [
         {
           "preferred": true,
-          "reading": "うらどら ろく",
+          "reading": "うらどらろく",
           "pronunciation": "ウラドラ ロク",
           "accented_kana": "ウラドラ ロꜜク",
           "ipa": "/ɯɾadoɾa ɾokɯ/",
@@ -27270,7 +27270,7 @@
         },
         {
           "preferred": false,
-          "reading": "うらどら ろくまい",
+          "reading": "うらどらろくまい",
           "pronunciation": "ウラドラ ロクマイ",
           "accented_kana": "ウラドラ ロクマイ",
           "ipa": "/ɯɾadoɾa ɾokɯmai/",
@@ -27318,7 +27318,7 @@
       "variants": [
         {
           "preferred": true,
-          "reading": "うらどら なな",
+          "reading": "うらどらなな",
           "pronunciation": "ウラドラ ナナ",
           "accented_kana": "ウラドラ ナꜜナ",
           "ipa": "/ɯɾadoɾa nana/",
@@ -27352,7 +27352,7 @@
         },
         {
           "preferred": false,
-          "reading": "うらどら ななまい",
+          "reading": "うらどらななまい",
           "pronunciation": "ウラドラ ナナマイ",
           "accented_kana": "ウラドラ ナナマイ",
           "ipa": "/ɯɾadoɾa nanamai/",
@@ -27400,7 +27400,7 @@
       "variants": [
         {
           "preferred": true,
-          "reading": "うらどら はち",
+          "reading": "うらどらはち",
           "pronunciation": "ウラドラ ハチ",
           "accented_kana": "ウラドラ ハꜜチ",
           "ipa": "/ɯɾadoɾa hatɕi/",
@@ -27434,7 +27434,7 @@
         },
         {
           "preferred": false,
-          "reading": "うらどら はちまい",
+          "reading": "うらどらはちまい",
           "pronunciation": "ウラドラ ハチマイ",
           "accented_kana": "ウラドラ ハチマイ",
           "ipa": "/ɯɾadoɾa hatɕimai/",
@@ -27482,7 +27482,7 @@
       "variants": [
         {
           "preferred": true,
-          "reading": "うらどら きゅー",
+          "reading": "うらどらきゅう",
           "pronunciation": "ウラドラ キュー",
           "accented_kana": "ウラドラ キュꜜー",
           "ipa": "/ɯɾadoɾa kjɯː/",
@@ -27516,7 +27516,7 @@
         },
         {
           "preferred": false,
-          "reading": "うらどら きゅーまい",
+          "reading": "うらどらきゅうまい",
           "pronunciation": "ウラドラ キューマイ",
           "accented_kana": "ウラドラ キューマイ",
           "ipa": "/ɯɾadoɾa kjɯːmai/",
@@ -27564,7 +27564,7 @@
       "variants": [
         {
           "preferred": true,
-          "reading": "うらどら じゅー",
+          "reading": "うらどらじゅう",
           "pronunciation": "ウラドラ ジュー",
           "accented_kana": "ウラドラ ジュꜜー",
           "ipa": "/ɯɾadoɾa dʑɯː/",
@@ -27598,7 +27598,7 @@
         },
         {
           "preferred": false,
-          "reading": "うらどら じゅーまい",
+          "reading": "うらどらじゅうまい",
           "pronunciation": "ウラドラ ジューマイ",
           "accented_kana": "ウラドラ ジューマイ",
           "ipa": "/ɯɾadoɾa dʑɯːmai/",
@@ -27646,7 +27646,7 @@
       "variants": [
         {
           "preferred": true,
-          "reading": "うらどら じゅーいち",
+          "reading": "うらどらじゅういち",
           "pronunciation": "ウラドラ ジューイチ",
           "accented_kana": "ウラドラ ジュꜜーイチ",
           "ipa": "/ɯɾadoɾa dʑɯːitɕi/",
@@ -27682,7 +27682,7 @@
         },
         {
           "preferred": false,
-          "reading": "うらどら じゅーいちまい",
+          "reading": "うらどらじゅういちまい",
           "pronunciation": "ウラドラ ジューイチマイ",
           "accented_kana": "ウラドラ ジューイチマイ",
           "ipa": "/ɯɾadoɾa dʑɯːitɕimai/",
@@ -27732,7 +27732,7 @@
       "variants": [
         {
           "preferred": true,
-          "reading": "うらどら じゅーに",
+          "reading": "うらどらじゅうに",
           "pronunciation": "ウラドラ ジューニ",
           "accented_kana": "ウラドラ ジュꜜーニ",
           "ipa": "/ɯɾadoɾa dʑɯːɲi/",
@@ -27767,7 +27767,7 @@
         },
         {
           "preferred": false,
-          "reading": "うらどら じゅーにまい",
+          "reading": "うらどらじゅうにまい",
           "pronunciation": "ウラドラ ジューニマイ",
           "accented_kana": "ウラドラ ジューニマイ",
           "ipa": "/ɯɾadoɾa dʑɯːɲimai/",
@@ -27816,7 +27816,7 @@
       "variants": [
         {
           "preferred": true,
-          "reading": "うらどら じゅーさん",
+          "reading": "うらどらじゅうさん",
           "pronunciation": "ウラドラ ジューサン",
           "accented_kana": "ウラドラ ジュꜜーサン",
           "ipa": "/ɯɾadoɾa dʑɯːsaɴ/",
@@ -27852,7 +27852,7 @@
         },
         {
           "preferred": false,
-          "reading": "うらどら じゅーさんまい",
+          "reading": "うらどらじゅうさんまい",
           "pronunciation": "ウラドラ ジューサンマイ",
           "accented_kana": "ウラドラ ジューサンマイ",
           "ipa": "/ɯɾadoɾa dʑɯːsaɴmai/",
@@ -27902,7 +27902,7 @@
       "variants": [
         {
           "preferred": true,
-          "reading": "うらどら じゅーよん",
+          "reading": "うらどらじゅうよん",
           "pronunciation": "ウラドラ ジューヨン",
           "accented_kana": "ウラドラ ジュꜜーヨン",
           "ipa": "/ɯɾadoɾa dʑɯːjoɴ/",
@@ -27938,7 +27938,7 @@
         },
         {
           "preferred": false,
-          "reading": "うらどら じゅーよんまい",
+          "reading": "うらどらじゅうよんまい",
           "pronunciation": "ウラドラ ジューヨンマイ",
           "accented_kana": "ウラドラ ジューヨンマイ",
           "ipa": "/ɯɾadoɾa dʑɯːjoɴmai/",
@@ -27988,7 +27988,7 @@
       "variants": [
         {
           "preferred": true,
-          "reading": "うらどら じゅーご",
+          "reading": "うらどらじゅうご",
           "pronunciation": "ウラドラ ジューゴ",
           "accented_kana": "ウラドラ ジュꜜーゴ",
           "ipa": "/ɯɾadoɾa dʑɯːɡo/",
@@ -28023,7 +28023,7 @@
         },
         {
           "preferred": false,
-          "reading": "うらどら じゅーごまい",
+          "reading": "うらどらじゅうごまい",
           "pronunciation": "ウラドラ ジューゴマイ",
           "accented_kana": "ウラドラ ジューゴマイ",
           "ipa": "/ɯɾadoɾa dʑɯːɡomai/",
@@ -28072,7 +28072,7 @@
       "variants": [
         {
           "preferred": true,
-          "reading": "うらどら じゅーろく",
+          "reading": "うらどらじゅうろく",
           "pronunciation": "ウラドラ ジューロク",
           "accented_kana": "ウラドラ ジュꜜーロク",
           "ipa": "/ɯɾadoɾa dʑɯːɾokɯ/",
@@ -28108,7 +28108,7 @@
         },
         {
           "preferred": false,
-          "reading": "うらどら じゅーろくまい",
+          "reading": "うらどらじゅうろくまい",
           "pronunciation": "ウラドラ ジューロクマイ",
           "accented_kana": "ウラドラ ジューロクマイ",
           "ipa": "/ɯɾadoɾa dʑɯːɾokɯmai/",
@@ -28158,7 +28158,7 @@
       "variants": [
         {
           "preferred": true,
-          "reading": "うらどら じゅーなな",
+          "reading": "うらどらじゅうなな",
           "pronunciation": "ウラドラ ジューナナ",
           "accented_kana": "ウラドラ ジュꜜーナナ",
           "ipa": "/ɯɾadoɾa dʑɯːnana/",
@@ -28194,7 +28194,7 @@
         },
         {
           "preferred": false,
-          "reading": "うらどら じゅーななまい",
+          "reading": "うらどらじゅうななまい",
           "pronunciation": "ウラドラ ジューナナマイ",
           "accented_kana": "ウラドラ ジューナナマイ",
           "ipa": "/ɯɾadoɾa dʑɯːnanamai/",
@@ -28244,7 +28244,7 @@
       "variants": [
         {
           "preferred": true,
-          "reading": "うらどら じゅーはち",
+          "reading": "うらどらじゅうはち",
           "pronunciation": "ウラドラ ジューハチ",
           "accented_kana": "ウラドラ ジュꜜーハチ",
           "ipa": "/ɯɾadoɾa dʑɯːhatɕi/",
@@ -28280,7 +28280,7 @@
         },
         {
           "preferred": false,
-          "reading": "うらどら じゅーはちまい",
+          "reading": "うらどらじゅうはちまい",
           "pronunciation": "ウラドラ ジューハチマイ",
           "accented_kana": "ウラドラ ジューハチマイ",
           "ipa": "/ɯɾadoɾa dʑɯːhatɕimai/",
@@ -28330,7 +28330,7 @@
       "variants": [
         {
           "preferred": true,
-          "reading": "うらどら じゅーきゅー",
+          "reading": "うらどらじゅうきゅう",
           "pronunciation": "ウラドラ ジューキュー",
           "accented_kana": "ウラドラ ジュꜜーキュー",
           "ipa": "/ɯɾadoɾa dʑɯːkjɯː/",
@@ -28366,7 +28366,7 @@
         },
         {
           "preferred": false,
-          "reading": "うらどら じゅーきゅーまい",
+          "reading": "うらどらじゅうきゅうまい",
           "pronunciation": "ウラドラ ジューキューマイ",
           "accented_kana": "ウラドラ ジューキューマイ",
           "ipa": "/ɯɾadoɾa dʑɯːkjɯːmai/",
@@ -28416,7 +28416,7 @@
       "variants": [
         {
           "preferred": true,
-          "reading": "うらどら にじゅー",
+          "reading": "うらどらにじゅう",
           "pronunciation": "ウラドラ ニジュー",
           "accented_kana": "ウラドラ ニꜜジュー",
           "ipa": "/ɯɾadoɾa ɲidʑɯː/",
@@ -28451,7 +28451,7 @@
         },
         {
           "preferred": false,
-          "reading": "うらどら にじゅーまい",
+          "reading": "うらどらにじゅうまい",
           "pronunciation": "ウラドラ ニジューマイ",
           "accented_kana": "ウラドラ ニジューマイ",
           "ipa": "/ɯɾadoɾa ɲidʑɯːmai/",
@@ -28500,7 +28500,7 @@
       "variants": [
         {
           "preferred": true,
-          "reading": "かんどら いち",
+          "reading": "かんどらいち",
           "pronunciation": "カンドラ イチ",
           "accented_kana": "カンドラ イꜜチ",
           "ipa": "/kaɴdoɾa itɕi/",
@@ -28534,7 +28534,7 @@
         },
         {
           "preferred": false,
-          "reading": "かんどら いちまい",
+          "reading": "かんどらいちまい",
           "pronunciation": "カンドラ イチマイ",
           "accented_kana": "カンドラ イチマイ",
           "ipa": "/kaɴdoɾa itɕimai/",
@@ -28582,7 +28582,7 @@
       "variants": [
         {
           "preferred": true,
-          "reading": "かんどら に",
+          "reading": "かんどらに",
           "pronunciation": "カンドラ ニ",
           "accented_kana": "カンドラ ニꜜ",
           "ipa": "/kaɴdoɾa ɲi/",
@@ -28615,7 +28615,7 @@
         },
         {
           "preferred": false,
-          "reading": "かんどら にまい",
+          "reading": "かんどらにまい",
           "pronunciation": "カンドラ ニマイ",
           "accented_kana": "カンドラ ニマイ",
           "ipa": "/kaɴdoɾa ɲimai/",
@@ -28662,7 +28662,7 @@
       "variants": [
         {
           "preferred": true,
-          "reading": "かんどら さん",
+          "reading": "かんどらさん",
           "pronunciation": "カンドラ サン",
           "accented_kana": "カンドラ サꜜン",
           "ipa": "/kaɴdoɾa saɴ/",
@@ -28696,7 +28696,7 @@
         },
         {
           "preferred": false,
-          "reading": "かんどら さんまい",
+          "reading": "かんどらさんまい",
           "pronunciation": "カンドラ サンマイ",
           "accented_kana": "カンドラ サンマイ",
           "ipa": "/kaɴdoɾa saɴmai/",
@@ -28744,7 +28744,7 @@
       "variants": [
         {
           "preferred": true,
-          "reading": "かんどら よん",
+          "reading": "かんどらよん",
           "pronunciation": "カンドラ ヨン",
           "accented_kana": "カンドラ ヨꜜン",
           "ipa": "/kaɴdoɾa joɴ/",
@@ -28778,7 +28778,7 @@
         },
         {
           "preferred": false,
-          "reading": "かんどら よんまい",
+          "reading": "かんどらよんまい",
           "pronunciation": "カンドラ ヨンマイ",
           "accented_kana": "カンドラ ヨンマイ",
           "ipa": "/kaɴdoɾa joɴmai/",
@@ -28826,7 +28826,7 @@
       "variants": [
         {
           "preferred": true,
-          "reading": "かんどら ご",
+          "reading": "かんどらご",
           "pronunciation": "カンドラ ゴ",
           "accented_kana": "カンドラ ゴꜜ",
           "ipa": "/kaɴdoɾa ɡo/",
@@ -28859,7 +28859,7 @@
         },
         {
           "preferred": false,
-          "reading": "かんどら ごまい",
+          "reading": "かんどらごまい",
           "pronunciation": "カンドラ ゴマイ",
           "accented_kana": "カンドラ ゴマイ",
           "ipa": "/kaɴdoɾa ɡomai/",
@@ -28906,7 +28906,7 @@
       "variants": [
         {
           "preferred": true,
-          "reading": "かんどら ろく",
+          "reading": "かんどらろく",
           "pronunciation": "カンドラ ロク",
           "accented_kana": "カンドラ ロꜜク",
           "ipa": "/kaɴdoɾa ɾokɯ/",
@@ -28940,7 +28940,7 @@
         },
         {
           "preferred": false,
-          "reading": "かんどら ろくまい",
+          "reading": "かんどらろくまい",
           "pronunciation": "カンドラ ロクマイ",
           "accented_kana": "カンドラ ロクマイ",
           "ipa": "/kaɴdoɾa ɾokɯmai/",
@@ -28988,7 +28988,7 @@
       "variants": [
         {
           "preferred": true,
-          "reading": "かんどら なな",
+          "reading": "かんどらなな",
           "pronunciation": "カンドラ ナナ",
           "accented_kana": "カンドラ ナꜜナ",
           "ipa": "/kaɴdoɾa nana/",
@@ -29022,7 +29022,7 @@
         },
         {
           "preferred": false,
-          "reading": "かんどら ななまい",
+          "reading": "かんどらななまい",
           "pronunciation": "カンドラ ナナマイ",
           "accented_kana": "カンドラ ナナマイ",
           "ipa": "/kaɴdoɾa nanamai/",
@@ -29070,7 +29070,7 @@
       "variants": [
         {
           "preferred": true,
-          "reading": "かんどら はち",
+          "reading": "かんどらはち",
           "pronunciation": "カンドラ ハチ",
           "accented_kana": "カンドラ ハꜜチ",
           "ipa": "/kaɴdoɾa hatɕi/",
@@ -29104,7 +29104,7 @@
         },
         {
           "preferred": false,
-          "reading": "かんどら はちまい",
+          "reading": "かんどらはちまい",
           "pronunciation": "カンドラ ハチマイ",
           "accented_kana": "カンドラ ハチマイ",
           "ipa": "/kaɴdoɾa hatɕimai/",
@@ -29152,7 +29152,7 @@
       "variants": [
         {
           "preferred": true,
-          "reading": "かんどら きゅー",
+          "reading": "かんどらきゅう",
           "pronunciation": "カンドラ キュー",
           "accented_kana": "カンドラ キュꜜー",
           "ipa": "/kaɴdoɾa kjɯː/",
@@ -29186,7 +29186,7 @@
         },
         {
           "preferred": false,
-          "reading": "かんどら きゅーまい",
+          "reading": "かんどらきゅうまい",
           "pronunciation": "カンドラ キューマイ",
           "accented_kana": "カンドラ キューマイ",
           "ipa": "/kaɴdoɾa kjɯːmai/",
@@ -29234,7 +29234,7 @@
       "variants": [
         {
           "preferred": true,
-          "reading": "かんどら じゅー",
+          "reading": "かんどらじゅう",
           "pronunciation": "カンドラ ジュー",
           "accented_kana": "カンドラ ジュꜜー",
           "ipa": "/kaɴdoɾa dʑɯː/",
@@ -29268,7 +29268,7 @@
         },
         {
           "preferred": false,
-          "reading": "かんどら じゅーまい",
+          "reading": "かんどらじゅうまい",
           "pronunciation": "カンドラ ジューマイ",
           "accented_kana": "カンドラ ジューマイ",
           "ipa": "/kaɴdoɾa dʑɯːmai/",
@@ -29316,7 +29316,7 @@
       "variants": [
         {
           "preferred": true,
-          "reading": "かんどら じゅーいち",
+          "reading": "かんどらじゅういち",
           "pronunciation": "カンドラ ジューイチ",
           "accented_kana": "カンドラ ジュꜜーイチ",
           "ipa": "/kaɴdoɾa dʑɯːitɕi/",
@@ -29352,7 +29352,7 @@
         },
         {
           "preferred": false,
-          "reading": "かんどら じゅーいちまい",
+          "reading": "かんどらじゅういちまい",
           "pronunciation": "カンドラ ジューイチマイ",
           "accented_kana": "カンドラ ジューイチマイ",
           "ipa": "/kaɴdoɾa dʑɯːitɕimai/",
@@ -29402,7 +29402,7 @@
       "variants": [
         {
           "preferred": true,
-          "reading": "かんどら じゅーに",
+          "reading": "かんどらじゅうに",
           "pronunciation": "カンドラ ジューニ",
           "accented_kana": "カンドラ ジュꜜーニ",
           "ipa": "/kaɴdoɾa dʑɯːɲi/",
@@ -29437,7 +29437,7 @@
         },
         {
           "preferred": false,
-          "reading": "かんどら じゅーにまい",
+          "reading": "かんどらじゅうにまい",
           "pronunciation": "カンドラ ジューニマイ",
           "accented_kana": "カンドラ ジューニマイ",
           "ipa": "/kaɴdoɾa dʑɯːɲimai/",
@@ -29486,7 +29486,7 @@
       "variants": [
         {
           "preferred": true,
-          "reading": "かんどら じゅーさん",
+          "reading": "かんどらじゅうさん",
           "pronunciation": "カンドラ ジューサン",
           "accented_kana": "カンドラ ジュꜜーサン",
           "ipa": "/kaɴdoɾa dʑɯːsaɴ/",
@@ -29522,7 +29522,7 @@
         },
         {
           "preferred": false,
-          "reading": "かんどら じゅーさんまい",
+          "reading": "かんどらじゅうさんまい",
           "pronunciation": "カンドラ ジューサンマイ",
           "accented_kana": "カンドラ ジューサンマイ",
           "ipa": "/kaɴdoɾa dʑɯːsaɴmai/",
@@ -29572,7 +29572,7 @@
       "variants": [
         {
           "preferred": true,
-          "reading": "かんどら じゅーよん",
+          "reading": "かんどらじゅうよん",
           "pronunciation": "カンドラ ジューヨン",
           "accented_kana": "カンドラ ジュꜜーヨン",
           "ipa": "/kaɴdoɾa dʑɯːjoɴ/",
@@ -29608,7 +29608,7 @@
         },
         {
           "preferred": false,
-          "reading": "かんどら じゅーよんまい",
+          "reading": "かんどらじゅうよんまい",
           "pronunciation": "カンドラ ジューヨンマイ",
           "accented_kana": "カンドラ ジューヨンマイ",
           "ipa": "/kaɴdoɾa dʑɯːjoɴmai/",
@@ -29658,7 +29658,7 @@
       "variants": [
         {
           "preferred": true,
-          "reading": "かんどら じゅーご",
+          "reading": "かんどらじゅうご",
           "pronunciation": "カンドラ ジューゴ",
           "accented_kana": "カンドラ ジュꜜーゴ",
           "ipa": "/kaɴdoɾa dʑɯːɡo/",
@@ -29693,7 +29693,7 @@
         },
         {
           "preferred": false,
-          "reading": "かんどら じゅーごまい",
+          "reading": "かんどらじゅうごまい",
           "pronunciation": "カンドラ ジューゴマイ",
           "accented_kana": "カンドラ ジューゴマイ",
           "ipa": "/kaɴdoɾa dʑɯːɡomai/",
@@ -29742,7 +29742,7 @@
       "variants": [
         {
           "preferred": true,
-          "reading": "かんどら じゅーろく",
+          "reading": "かんどらじゅうろく",
           "pronunciation": "カンドラ ジューロク",
           "accented_kana": "カンドラ ジュꜜーロク",
           "ipa": "/kaɴdoɾa dʑɯːɾokɯ/",
@@ -29778,7 +29778,7 @@
         },
         {
           "preferred": false,
-          "reading": "かんどら じゅーろくまい",
+          "reading": "かんどらじゅうろくまい",
           "pronunciation": "カンドラ ジューロクマイ",
           "accented_kana": "カンドラ ジューロクマイ",
           "ipa": "/kaɴdoɾa dʑɯːɾokɯmai/",
@@ -29828,7 +29828,7 @@
       "variants": [
         {
           "preferred": true,
-          "reading": "かんうらどら いち",
+          "reading": "かんうらどらいち",
           "pronunciation": "カンウラドラ イチ",
           "accented_kana": "カンウラドラ イꜜチ",
           "ipa": "/kaɴɯɾadoɾa itɕi/",
@@ -29864,7 +29864,7 @@
         },
         {
           "preferred": false,
-          "reading": "かんうらどら いちまい",
+          "reading": "かんうらどらいちまい",
           "pronunciation": "カンウラドラ イチマイ",
           "accented_kana": "カンウラドラ イチマイ",
           "ipa": "/kaɴɯɾadoɾa itɕimai/",
@@ -29914,7 +29914,7 @@
       "variants": [
         {
           "preferred": true,
-          "reading": "かんうらどら に",
+          "reading": "かんうらどらに",
           "pronunciation": "カンウラドラ ニ",
           "accented_kana": "カンウラドラ ニꜜ",
           "ipa": "/kaɴɯɾadoɾa ɲi/",
@@ -29949,7 +29949,7 @@
         },
         {
           "preferred": false,
-          "reading": "かんうらどら にまい",
+          "reading": "かんうらどらにまい",
           "pronunciation": "カンウラドラ ニマイ",
           "accented_kana": "カンウラドラ ニマイ",
           "ipa": "/kaɴɯɾadoɾa ɲimai/",
@@ -29998,7 +29998,7 @@
       "variants": [
         {
           "preferred": true,
-          "reading": "かんうらどら さん",
+          "reading": "かんうらどらさん",
           "pronunciation": "カンウラドラ サン",
           "accented_kana": "カンウラドラ サꜜン",
           "ipa": "/kaɴɯɾadoɾa saɴ/",
@@ -30034,7 +30034,7 @@
         },
         {
           "preferred": false,
-          "reading": "かんうらどら さんまい",
+          "reading": "かんうらどらさんまい",
           "pronunciation": "カンウラドラ サンマイ",
           "accented_kana": "カンウラドラ サンマイ",
           "ipa": "/kaɴɯɾadoɾa saɴmai/",
@@ -30084,7 +30084,7 @@
       "variants": [
         {
           "preferred": true,
-          "reading": "かんうらどら よん",
+          "reading": "かんうらどらよん",
           "pronunciation": "カンウラドラ ヨン",
           "accented_kana": "カンウラドラ ヨꜜン",
           "ipa": "/kaɴɯɾadoɾa joɴ/",
@@ -30120,7 +30120,7 @@
         },
         {
           "preferred": false,
-          "reading": "かんうらどら よんまい",
+          "reading": "かんうらどらよんまい",
           "pronunciation": "カンウラドラ ヨンマイ",
           "accented_kana": "カンウラドラ ヨンマイ",
           "ipa": "/kaɴɯɾadoɾa joɴmai/",
@@ -30170,7 +30170,7 @@
       "variants": [
         {
           "preferred": true,
-          "reading": "かんうらどら ご",
+          "reading": "かんうらどらご",
           "pronunciation": "カンウラドラ ゴ",
           "accented_kana": "カンウラドラ ゴꜜ",
           "ipa": "/kaɴɯɾadoɾa ɡo/",
@@ -30205,7 +30205,7 @@
         },
         {
           "preferred": false,
-          "reading": "かんうらどら ごまい",
+          "reading": "かんうらどらごまい",
           "pronunciation": "カンウラドラ ゴマイ",
           "accented_kana": "カンウラドラ ゴマイ",
           "ipa": "/kaɴɯɾadoɾa ɡomai/",
@@ -30254,7 +30254,7 @@
       "variants": [
         {
           "preferred": true,
-          "reading": "かんうらどら ろく",
+          "reading": "かんうらどらろく",
           "pronunciation": "カンウラドラ ロク",
           "accented_kana": "カンウラドラ ロꜜク",
           "ipa": "/kaɴɯɾadoɾa ɾokɯ/",
@@ -30290,7 +30290,7 @@
         },
         {
           "preferred": false,
-          "reading": "かんうらどら ろくまい",
+          "reading": "かんうらどらろくまい",
           "pronunciation": "カンウラドラ ロクマイ",
           "accented_kana": "カンウラドラ ロクマイ",
           "ipa": "/kaɴɯɾadoɾa ɾokɯmai/",
@@ -30340,7 +30340,7 @@
       "variants": [
         {
           "preferred": true,
-          "reading": "かんうらどら なな",
+          "reading": "かんうらどらなな",
           "pronunciation": "カンウラドラ ナナ",
           "accented_kana": "カンウラドラ ナꜜナ",
           "ipa": "/kaɴɯɾadoɾa nana/",
@@ -30376,7 +30376,7 @@
         },
         {
           "preferred": false,
-          "reading": "かんうらどら ななまい",
+          "reading": "かんうらどらななまい",
           "pronunciation": "カンウラドラ ナナマイ",
           "accented_kana": "カンウラドラ ナナマイ",
           "ipa": "/kaɴɯɾadoɾa nanamai/",
@@ -30426,7 +30426,7 @@
       "variants": [
         {
           "preferred": true,
-          "reading": "かんうらどら はち",
+          "reading": "かんうらどらはち",
           "pronunciation": "カンウラドラ ハチ",
           "accented_kana": "カンウラドラ ハꜜチ",
           "ipa": "/kaɴɯɾadoɾa hatɕi/",
@@ -30462,7 +30462,7 @@
         },
         {
           "preferred": false,
-          "reading": "かんうらどら はちまい",
+          "reading": "かんうらどらはちまい",
           "pronunciation": "カンウラドラ ハチマイ",
           "accented_kana": "カンウラドラ ハチマイ",
           "ipa": "/kaɴɯɾadoɾa hatɕimai/",
@@ -30512,7 +30512,7 @@
       "variants": [
         {
           "preferred": true,
-          "reading": "かんうらどら きゅー",
+          "reading": "かんうらどらきゅう",
           "pronunciation": "カンウラドラ キュー",
           "accented_kana": "カンウラドラ キュꜜー",
           "ipa": "/kaɴɯɾadoɾa kjɯː/",
@@ -30548,7 +30548,7 @@
         },
         {
           "preferred": false,
-          "reading": "かんうらどら きゅーまい",
+          "reading": "かんうらどらきゅうまい",
           "pronunciation": "カンウラドラ キューマイ",
           "accented_kana": "カンウラドラ キューマイ",
           "ipa": "/kaɴɯɾadoɾa kjɯːmai/",
@@ -30598,7 +30598,7 @@
       "variants": [
         {
           "preferred": true,
-          "reading": "かんうらどら じゅー",
+          "reading": "かんうらどらじゅう",
           "pronunciation": "カンウラドラ ジュー",
           "accented_kana": "カンウラドラ ジュꜜー",
           "ipa": "/kaɴɯɾadoɾa dʑɯː/",
@@ -30634,7 +30634,7 @@
         },
         {
           "preferred": false,
-          "reading": "かんうらどら じゅーまい",
+          "reading": "かんうらどらじゅうまい",
           "pronunciation": "カンウラドラ ジューマイ",
           "accented_kana": "カンウラドラ ジューマイ",
           "ipa": "/kaɴɯɾadoɾa dʑɯːmai/",
@@ -30684,7 +30684,7 @@
       "variants": [
         {
           "preferred": true,
-          "reading": "かんうらどら じゅーいち",
+          "reading": "かんうらどらじゅういち",
           "pronunciation": "カンウラドラ ジューイチ",
           "accented_kana": "カンウラドラ ジュꜜーイチ",
           "ipa": "/kaɴɯɾadoɾa dʑɯːitɕi/",
@@ -30722,7 +30722,7 @@
         },
         {
           "preferred": false,
-          "reading": "かんうらどら じゅーいちまい",
+          "reading": "かんうらどらじゅういちまい",
           "pronunciation": "カンウラドラ ジューイチマイ",
           "accented_kana": "カンウラドラ ジューイチマイ",
           "ipa": "/kaɴɯɾadoɾa dʑɯːitɕimai/",
@@ -30774,7 +30774,7 @@
       "variants": [
         {
           "preferred": true,
-          "reading": "かんうらどら じゅーに",
+          "reading": "かんうらどらじゅうに",
           "pronunciation": "カンウラドラ ジューニ",
           "accented_kana": "カンウラドラ ジュꜜーニ",
           "ipa": "/kaɴɯɾadoɾa dʑɯːɲi/",
@@ -30811,7 +30811,7 @@
         },
         {
           "preferred": false,
-          "reading": "かんうらどら じゅーにまい",
+          "reading": "かんうらどらじゅうにまい",
           "pronunciation": "カンウラドラ ジューニマイ",
           "accented_kana": "カンウラドラ ジューニマイ",
           "ipa": "/kaɴɯɾadoɾa dʑɯːɲimai/",
@@ -30862,7 +30862,7 @@
       "variants": [
         {
           "preferred": true,
-          "reading": "かんうらどら じゅーさん",
+          "reading": "かんうらどらじゅうさん",
           "pronunciation": "カンウラドラ ジューサン",
           "accented_kana": "カンウラドラ ジュꜜーサン",
           "ipa": "/kaɴɯɾadoɾa dʑɯːsaɴ/",
@@ -30900,7 +30900,7 @@
         },
         {
           "preferred": false,
-          "reading": "かんうらどら じゅーさんまい",
+          "reading": "かんうらどらじゅうさんまい",
           "pronunciation": "カンウラドラ ジューサンマイ",
           "accented_kana": "カンウラドラ ジューサンマイ",
           "ipa": "/kaɴɯɾadoɾa dʑɯːsaɴmai/",
@@ -30952,7 +30952,7 @@
       "variants": [
         {
           "preferred": true,
-          "reading": "かんうらどら じゅーよん",
+          "reading": "かんうらどらじゅうよん",
           "pronunciation": "カンウラドラ ジューヨン",
           "accented_kana": "カンウラドラ ジュꜜーヨン",
           "ipa": "/kaɴɯɾadoɾa dʑɯːjoɴ/",
@@ -30990,7 +30990,7 @@
         },
         {
           "preferred": false,
-          "reading": "かんうらどら じゅーよんまい",
+          "reading": "かんうらどらじゅうよんまい",
           "pronunciation": "カンウラドラ ジューヨンマイ",
           "accented_kana": "カンウラドラ ジューヨンマイ",
           "ipa": "/kaɴɯɾadoɾa dʑɯːjoɴmai/",
@@ -31042,7 +31042,7 @@
       "variants": [
         {
           "preferred": true,
-          "reading": "かんうらどら じゅーご",
+          "reading": "かんうらどらじゅうご",
           "pronunciation": "カンウラドラ ジューゴ",
           "accented_kana": "カンウラドラ ジュꜜーゴ",
           "ipa": "/kaɴɯɾadoɾa dʑɯːɡo/",
@@ -31079,7 +31079,7 @@
         },
         {
           "preferred": false,
-          "reading": "かんうらどら じゅーごまい",
+          "reading": "かんうらどらじゅうごまい",
           "pronunciation": "カンウラドラ ジューゴマイ",
           "accented_kana": "カンウラドラ ジューゴマイ",
           "ipa": "/kaɴɯɾadoɾa dʑɯːɡomai/",
@@ -31130,7 +31130,7 @@
       "variants": [
         {
           "preferred": true,
-          "reading": "かんうらどら じゅーろく",
+          "reading": "かんうらどらじゅうろく",
           "pronunciation": "カンウラドラ ジューロク",
           "accented_kana": "カンウラドラ ジュꜜーロク",
           "ipa": "/kaɴɯɾadoɾa dʑɯːɾokɯ/",
@@ -31168,7 +31168,7 @@
         },
         {
           "preferred": false,
-          "reading": "かんうらどら じゅーろくまい",
+          "reading": "かんうらどらじゅうろくまい",
           "pronunciation": "カンウラドラ ジューロクマイ",
           "accented_kana": "カンウラドラ ジューロクマイ",
           "ipa": "/kaɴɯɾadoɾa dʑɯːɾokɯmai/",
@@ -31220,7 +31220,7 @@
       "variants": [
         {
           "preferred": true,
-          "reading": "あかどら いち",
+          "reading": "あかどらいち",
           "pronunciation": "アカドラ イチ",
           "accented_kana": "アカドラ イꜜチ",
           "ipa": "/akadoɾa itɕi/",
@@ -31254,7 +31254,7 @@
         },
         {
           "preferred": false,
-          "reading": "あかどら いちまい",
+          "reading": "あかどらいちまい",
           "pronunciation": "アカドラ イチマイ",
           "accented_kana": "アカドラ イチマイ",
           "ipa": "/akadoɾa itɕimai/",
@@ -31302,7 +31302,7 @@
       "variants": [
         {
           "preferred": true,
-          "reading": "あかどら に",
+          "reading": "あかどらに",
           "pronunciation": "アカドラ ニ",
           "accented_kana": "アカドラ ニꜜ",
           "ipa": "/akadoɾa ɲi/",
@@ -31335,7 +31335,7 @@
         },
         {
           "preferred": false,
-          "reading": "あかどら にまい",
+          "reading": "あかどらにまい",
           "pronunciation": "アカドラ ニマイ",
           "accented_kana": "アカドラ ニマイ",
           "ipa": "/akadoɾa ɲimai/",
@@ -31382,7 +31382,7 @@
       "variants": [
         {
           "preferred": true,
-          "reading": "あかどら さん",
+          "reading": "あかどらさん",
           "pronunciation": "アカドラ サン",
           "accented_kana": "アカドラ サꜜン",
           "ipa": "/akadoɾa saɴ/",
@@ -31416,7 +31416,7 @@
         },
         {
           "preferred": false,
-          "reading": "あかどら さんまい",
+          "reading": "あかどらさんまい",
           "pronunciation": "アカドラ サンマイ",
           "accented_kana": "アカドラ サンマイ",
           "ipa": "/akadoɾa saɴmai/",
@@ -31464,7 +31464,7 @@
       "variants": [
         {
           "preferred": true,
-          "reading": "あかどら よん",
+          "reading": "あかどらよん",
           "pronunciation": "アカドラ ヨン",
           "accented_kana": "アカドラ ヨꜜン",
           "ipa": "/akadoɾa joɴ/",
@@ -31498,7 +31498,7 @@
         },
         {
           "preferred": false,
-          "reading": "あかどら よんまい",
+          "reading": "あかどらよんまい",
           "pronunciation": "アカドラ ヨンマイ",
           "accented_kana": "アカドラ ヨンマイ",
           "ipa": "/akadoɾa joɴmai/",
@@ -31546,7 +31546,7 @@
       "variants": [
         {
           "preferred": true,
-          "reading": "ぬきどら いち",
+          "reading": "ぬきどらいち",
           "pronunciation": "ヌキドラ イチ",
           "accented_kana": "ヌキドラ イꜜチ",
           "ipa": "/nɯkidoɾa itɕi/",
@@ -31580,7 +31580,7 @@
         },
         {
           "preferred": false,
-          "reading": "ぬきどら いちまい",
+          "reading": "ぬきどらいちまい",
           "pronunciation": "ヌキドラ イチマイ",
           "accented_kana": "ヌキドラ イチマイ",
           "ipa": "/nɯkidoɾa itɕimai/",
@@ -31628,7 +31628,7 @@
       "variants": [
         {
           "preferred": true,
-          "reading": "ぬきどら に",
+          "reading": "ぬきどらに",
           "pronunciation": "ヌキドラ ニ",
           "accented_kana": "ヌキドラ ニꜜ",
           "ipa": "/nɯkidoɾa ɲi/",
@@ -31661,7 +31661,7 @@
         },
         {
           "preferred": false,
-          "reading": "ぬきどら にまい",
+          "reading": "ぬきどらにまい",
           "pronunciation": "ヌキドラ ニマイ",
           "accented_kana": "ヌキドラ ニマイ",
           "ipa": "/nɯkidoɾa ɲimai/",
@@ -31708,7 +31708,7 @@
       "variants": [
         {
           "preferred": true,
-          "reading": "ぬきどら さん",
+          "reading": "ぬきどらさん",
           "pronunciation": "ヌキドラ サン",
           "accented_kana": "ヌキドラ サꜜン",
           "ipa": "/nɯkidoɾa saɴ/",
@@ -31742,7 +31742,7 @@
         },
         {
           "preferred": false,
-          "reading": "ぬきどら さんまい",
+          "reading": "ぬきどらさんまい",
           "pronunciation": "ヌキドラ サンマイ",
           "accented_kana": "ヌキドラ サンマイ",
           "ipa": "/nɯkidoɾa saɴmai/",
@@ -31790,7 +31790,7 @@
       "variants": [
         {
           "preferred": true,
-          "reading": "ぬきどら よん",
+          "reading": "ぬきどらよん",
           "pronunciation": "ヌキドラ ヨン",
           "accented_kana": "ヌキドラ ヨꜜン",
           "ipa": "/nɯkidoɾa joɴ/",
@@ -31824,7 +31824,7 @@
         },
         {
           "preferred": false,
-          "reading": "ぬきどら よんまい",
+          "reading": "ぬきどらよんまい",
           "pronunciation": "ヌキドラ ヨンマイ",
           "accented_kana": "ヌキドラ ヨンマイ",
           "ipa": "/nɯkidoɾa joɴmai/",
@@ -31872,7 +31872,7 @@
       "variants": [
         {
           "preferred": true,
-          "reading": "きょーたく いち",
+          "reading": "きょうたくいち",
           "pronunciation": "キョータク イチ",
           "accented_kana": "キョータク イꜜチ",
           "ipa": "/kjoːtakɯ itɕi/",
@@ -31906,7 +31906,7 @@
         },
         {
           "preferred": false,
-          "reading": "きょーたく いっぽん",
+          "reading": "きょうたくいっぽん",
           "pronunciation": "キョータク イッポン",
           "accented_kana": "キョータク イッポン",
           "ipa": "/kjoːtakɯ ippoɴ/",
@@ -31954,7 +31954,7 @@
       "variants": [
         {
           "preferred": true,
-          "reading": "きょーたく に",
+          "reading": "きょうたくに",
           "pronunciation": "キョータク ニ",
           "accented_kana": "キョータク ニꜜ",
           "ipa": "/kjoːtakɯ ɲi/",
@@ -31987,7 +31987,7 @@
         },
         {
           "preferred": false,
-          "reading": "きょーたく にほん",
+          "reading": "きょうたくにほん",
           "pronunciation": "キョータク ニホン",
           "accented_kana": "キョータク ニホン",
           "ipa": "/kjoːtakɯ ɲihoɴ/",
@@ -32034,7 +32034,7 @@
       "variants": [
         {
           "preferred": true,
-          "reading": "きょーたく さん",
+          "reading": "きょうたくさん",
           "pronunciation": "キョータク サン",
           "accented_kana": "キョータク サꜜン",
           "ipa": "/kjoːtakɯ saɴ/",
@@ -32068,7 +32068,7 @@
         },
         {
           "preferred": false,
-          "reading": "きょーたく さんぼん",
+          "reading": "きょうたくさんぼん",
           "pronunciation": "キョータク サンボン",
           "accented_kana": "キョータク サンボン",
           "ipa": "/kjoːtakɯ saɴboɴ/",
@@ -32116,7 +32116,7 @@
       "variants": [
         {
           "preferred": true,
-          "reading": "きょーたく よん",
+          "reading": "きょうたくよん",
           "pronunciation": "キョータク ヨン",
           "accented_kana": "キョータク ヨꜜン",
           "ipa": "/kjoːtakɯ joɴ/",
@@ -32150,7 +32150,7 @@
         },
         {
           "preferred": false,
-          "reading": "きょーたく よんほん",
+          "reading": "きょうたくよんほん",
           "pronunciation": "キョータク ヨンホン",
           "accented_kana": "キョータク ヨンホン",
           "ipa": "/kjoːtakɯ joɴhoɴ/",
@@ -32198,7 +32198,7 @@
       "variants": [
         {
           "preferred": true,
-          "reading": "きょーたく ご",
+          "reading": "きょうたくご",
           "pronunciation": "キョータク ゴ",
           "accented_kana": "キョータク ゴꜜ",
           "ipa": "/kjoːtakɯ ɡo/",
@@ -32231,7 +32231,7 @@
         },
         {
           "preferred": false,
-          "reading": "きょーたく ごほん",
+          "reading": "きょうたくごほん",
           "pronunciation": "キョータク ゴホン",
           "accented_kana": "キョータク ゴホン",
           "ipa": "/kjoːtakɯ ɡohoɴ/",
@@ -32278,7 +32278,7 @@
       "variants": [
         {
           "preferred": true,
-          "reading": "きょーたく ろく",
+          "reading": "きょうたくろく",
           "pronunciation": "キョータク ロク",
           "accented_kana": "キョータク ロꜜク",
           "ipa": "/kjoːtakɯ ɾokɯ/",
@@ -32312,7 +32312,7 @@
         },
         {
           "preferred": false,
-          "reading": "きょーたく ろっぽん",
+          "reading": "きょうたくろっぽん",
           "pronunciation": "キョータク ロッポン",
           "accented_kana": "キョータク ロッポン",
           "ipa": "/kjoːtakɯ ɾoppoɴ/",
@@ -32360,7 +32360,7 @@
       "variants": [
         {
           "preferred": true,
-          "reading": "きょーたく なな",
+          "reading": "きょうたくなな",
           "pronunciation": "キョータク ナナ",
           "accented_kana": "キョータク ナꜜナ",
           "ipa": "/kjoːtakɯ nana/",
@@ -32394,7 +32394,7 @@
         },
         {
           "preferred": false,
-          "reading": "きょーたく ななほん",
+          "reading": "きょうたくななほん",
           "pronunciation": "キョータク ナナホン",
           "accented_kana": "キョータク ナナホン",
           "ipa": "/kjoːtakɯ nanahoɴ/",
@@ -32442,7 +32442,7 @@
       "variants": [
         {
           "preferred": true,
-          "reading": "きょーたく はち",
+          "reading": "きょうたくはち",
           "pronunciation": "キョータク ハチ",
           "accented_kana": "キョータク ハꜜチ",
           "ipa": "/kjoːtakɯ hatɕi/",
@@ -32476,7 +32476,7 @@
         },
         {
           "preferred": false,
-          "reading": "きょーたく はっぽん",
+          "reading": "きょうたくはっぽん",
           "pronunciation": "キョータク ハッポン",
           "accented_kana": "キョータク ハッポン",
           "ipa": "/kjoːtakɯ happoɴ/",
@@ -32524,7 +32524,7 @@
       "variants": [
         {
           "preferred": true,
-          "reading": "きょーたく きゅー",
+          "reading": "きょうたくきゅう",
           "pronunciation": "キョータク キュー",
           "accented_kana": "キョータク キュꜜー",
           "ipa": "/kjoːtakɯ kjɯː/",
@@ -32558,7 +32558,7 @@
         },
         {
           "preferred": false,
-          "reading": "きょーたく きゅーほん",
+          "reading": "きょうたくきゅうほん",
           "pronunciation": "キョータク キューホン",
           "accented_kana": "キョータク キューホン",
           "ipa": "/kjoːtakɯ kjɯːhoɴ/",
@@ -32606,7 +32606,7 @@
       "variants": [
         {
           "preferred": true,
-          "reading": "きょーたく じゅー",
+          "reading": "きょうたくじゅう",
           "pronunciation": "キョータク ジュー",
           "accented_kana": "キョータク ジュꜜー",
           "ipa": "/kjoːtakɯ dʑɯː/",
@@ -32640,7 +32640,7 @@
         },
         {
           "preferred": false,
-          "reading": "きょーたく じっぽん",
+          "reading": "きょうたくじっぽん",
           "pronunciation": "キョータク ジッポン",
           "accented_kana": "キョータク ジッポン",
           "ipa": "/kjoːtakɯ dʑippoɴ/",
@@ -32688,7 +32688,7 @@
       "variants": [
         {
           "preferred": true,
-          "reading": "きょーたく じゅーいち",
+          "reading": "きょうたくじゅういち",
           "pronunciation": "キョータク ジューイチ",
           "accented_kana": "キョータク ジュꜜーイチ",
           "ipa": "/kjoːtakɯ dʑɯːitɕi/",
@@ -32724,7 +32724,7 @@
         },
         {
           "preferred": false,
-          "reading": "きょーたく じゅーいちほん",
+          "reading": "きょうたくじゅういちほん",
           "pronunciation": "キョータク ジューイチホン",
           "accented_kana": "キョータク ジューイチホン",
           "ipa": "/kjoːtakɯ dʑɯːitɕihoɴ/",
@@ -32774,7 +32774,7 @@
       "variants": [
         {
           "preferred": true,
-          "reading": "きょーたく じゅーに",
+          "reading": "きょうたくじゅうに",
           "pronunciation": "キョータク ジューニ",
           "accented_kana": "キョータク ジュꜜーニ",
           "ipa": "/kjoːtakɯ dʑɯːɲi/",
@@ -32809,7 +32809,7 @@
         },
         {
           "preferred": false,
-          "reading": "きょーたく じゅーにほん",
+          "reading": "きょうたくじゅうにほん",
           "pronunciation": "キョータク ジューニホン",
           "accented_kana": "キョータク ジューニホン",
           "ipa": "/kjoːtakɯ dʑɯːɲihoɴ/",
@@ -32858,7 +32858,7 @@
       "variants": [
         {
           "preferred": true,
-          "reading": "きょーたく じゅーさん",
+          "reading": "きょうたくじゅうさん",
           "pronunciation": "キョータク ジューサン",
           "accented_kana": "キョータク ジュꜜーサン",
           "ipa": "/kjoːtakɯ dʑɯːsaɴ/",
@@ -32894,7 +32894,7 @@
         },
         {
           "preferred": false,
-          "reading": "きょーたく じゅーさんほん",
+          "reading": "きょうたくじゅうさんほん",
           "pronunciation": "キョータク ジューサンホン",
           "accented_kana": "キョータク ジューサンホン",
           "ipa": "/kjoːtakɯ dʑɯːsaɴhoɴ/",
@@ -32944,7 +32944,7 @@
       "variants": [
         {
           "preferred": true,
-          "reading": "きょーたく じゅーよん",
+          "reading": "きょうたくじゅうよん",
           "pronunciation": "キョータク ジューヨン",
           "accented_kana": "キョータク ジュꜜーヨン",
           "ipa": "/kjoːtakɯ dʑɯːjoɴ/",
@@ -32980,7 +32980,7 @@
         },
         {
           "preferred": false,
-          "reading": "きょーたく じゅーよんほん",
+          "reading": "きょうたくじゅうよんほん",
           "pronunciation": "キョータク ジューヨンホン",
           "accented_kana": "キョータク ジューヨンホン",
           "ipa": "/kjoːtakɯ dʑɯːjoɴhoɴ/",
@@ -33030,7 +33030,7 @@
       "variants": [
         {
           "preferred": true,
-          "reading": "きょーたく じゅーご",
+          "reading": "きょうたくじゅうご",
           "pronunciation": "キョータク ジューゴ",
           "accented_kana": "キョータク ジュꜜーゴ",
           "ipa": "/kjoːtakɯ dʑɯːɡo/",
@@ -33065,7 +33065,7 @@
         },
         {
           "preferred": false,
-          "reading": "きょーたく じゅーごほん",
+          "reading": "きょうたくじゅうごほん",
           "pronunciation": "キョータク ジューゴホン",
           "accented_kana": "キョータク ジューゴホン",
           "ipa": "/kjoːtakɯ dʑɯːɡohoɴ/",
@@ -33114,7 +33114,7 @@
       "variants": [
         {
           "preferred": true,
-          "reading": "きょーたく じゅーろく",
+          "reading": "きょうたくじゅうろく",
           "pronunciation": "キョータク ジューロク",
           "accented_kana": "キョータク ジュꜜーロク",
           "ipa": "/kjoːtakɯ dʑɯːɾokɯ/",
@@ -33150,7 +33150,7 @@
         },
         {
           "preferred": false,
-          "reading": "きょーたく じゅーろくほん",
+          "reading": "きょうたくじゅうろくほん",
           "pronunciation": "キョータク ジューロクホン",
           "accented_kana": "キョータク ジューロクホン",
           "ipa": "/kjoːtakɯ dʑɯːɾokɯhoɴ/",
@@ -33200,7 +33200,7 @@
       "variants": [
         {
           "preferred": true,
-          "reading": "きょーたく じゅーなな",
+          "reading": "きょうたくじゅうなな",
           "pronunciation": "キョータク ジューナナ",
           "accented_kana": "キョータク ジュꜜーナナ",
           "ipa": "/kjoːtakɯ dʑɯːnana/",
@@ -33236,7 +33236,7 @@
         },
         {
           "preferred": false,
-          "reading": "きょーたく じゅーななほん",
+          "reading": "きょうたくじゅうななほん",
           "pronunciation": "キョータク ジューナナホン",
           "accented_kana": "キョータク ジューナナホン",
           "ipa": "/kjoːtakɯ dʑɯːnanahoɴ/",
@@ -33286,7 +33286,7 @@
       "variants": [
         {
           "preferred": true,
-          "reading": "きょーたく じゅーはち",
+          "reading": "きょうたくじゅうはち",
           "pronunciation": "キョータク ジューハチ",
           "accented_kana": "キョータク ジュꜜーハチ",
           "ipa": "/kjoːtakɯ dʑɯːhatɕi/",
@@ -33322,7 +33322,7 @@
         },
         {
           "preferred": false,
-          "reading": "きょーたく じゅーはちほん",
+          "reading": "きょうたくじゅうはちほん",
           "pronunciation": "キョータク ジューハチホン",
           "accented_kana": "キョータク ジューハチホン",
           "ipa": "/kjoːtakɯ dʑɯːhatɕihoɴ/",
@@ -33372,7 +33372,7 @@
       "variants": [
         {
           "preferred": true,
-          "reading": "きょーたく じゅーきゅー",
+          "reading": "きょうたくじゅうきゅう",
           "pronunciation": "キョータク ジューキュー",
           "accented_kana": "キョータク ジュꜜーキュー",
           "ipa": "/kjoːtakɯ dʑɯːkjɯː/",
@@ -33408,7 +33408,7 @@
         },
         {
           "preferred": false,
-          "reading": "きょーたく じゅーきゅーほん",
+          "reading": "きょうたくじゅうきゅうほん",
           "pronunciation": "キョータク ジューキューホン",
           "accented_kana": "キョータク ジューキューホン",
           "ipa": "/kjoːtakɯ dʑɯːkjɯːhoɴ/",
@@ -33458,7 +33458,7 @@
       "variants": [
         {
           "preferred": true,
-          "reading": "きょーたく にじゅー",
+          "reading": "きょうたくにじゅう",
           "pronunciation": "キョータク ニジュー",
           "accented_kana": "キョータク ニꜜジュー",
           "ipa": "/kjoːtakɯ ɲidʑɯː/",
@@ -33493,7 +33493,7 @@
         },
         {
           "preferred": false,
-          "reading": "きょーたく にじっぽん",
+          "reading": "きょうたくにじっぽん",
           "pronunciation": "キョータク ニジッポン",
           "accented_kana": "キョータク ニジッポン",
           "ipa": "/kjoːtakɯ ɲidʑippoɴ/",

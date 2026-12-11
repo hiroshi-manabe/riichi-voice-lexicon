@@ -15,7 +15,7 @@ The lexicon covers player calls, standard yaku and yakuman, selected optional ya
 
 ## Notation
 
-- `reading` is hiragana. The default is derived from the pronunciation kana, so long vowels may keep ー. `pronunciation` is phonetic katakana.
+- `reading` is hiragana. Japanese terms use conventional kana spelling (どうじゅん, りゅうきょく). Mahjong terms conventionally written with a long mark, such as りーち and ちー, keep ー. `pronunciation` is phonetic katakana.
 - In each modeled Tokyo Japanese accent phrase, `accent` counts morae from 1 and marks the mora **after which** pitch falls. A 0 means no lexical downstep. The display places **ꜜ** at the fall. Small kana such as ョ join the preceding kana. ン, ッ and ー each count as a mora. A space denotes a proposed phrase boundary and need not be a pause. The optional phrase-level H/L strings use a simplified citation model. [Japan Foundation on downstep notation](https://www.jpf.go.jp/j/project/japanese/teach/tsushin/research/202503.html) · [Special morae](https://www.jpf.go.jp/j/project/japanese/teach/tsushin/research/031.html)
 - `ipa` is broad, machine-generated IPA with /ː/ for long vowels, /ɴ/ for the moraic nasal, and consonant doubling for the moraic obstruent. It omits devoicing, nasal assimilation and speaker-specific intonation. This project ships transcription data.
 - `pitch_status` is `provisional` unless a pronunciation uses the pitch example supplied with the request (`prompt_example`). Reading references establish terminology or readings, and do not verify the database's accent assignments. The preferred form is an editorial choice for game speech, without a measured frequency ranking.

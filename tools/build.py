@@ -82,6 +82,38 @@ def hira(kana):
     return "".join(chr(ord(c) - 96) if "ァ" <= c <= "ヶ" else c for c in kana)
 
 
+# Spell established Japanese word elements conventionally. A long mark in
+# a loanword or a mahjong-specific reading (リーチ, チー, チートイ) stays intact.
+READING_SPELLINGS = {
+    "ドージュン": "ドウジュン", "ドーコー": "ドウコウ",
+    "ショー": "ショウ", "キュー": "キュウ", "ジュー": "ジュウ",
+    "トーハイ": "トウハイ", "リューキョク": "リュウキョク", "トチュー": "トチュウ",
+    "シューキョク": "シュウキョク", "シューリョー": "シュウリョウ", "サンリョー": "サンリョウ",
+    "コーハイ": "コウハイ", "エンチョー": "エンチョウ",
+    "トーホク": "トウホク", "ホーテイ": "ホウテイ", "ホーキ": "ホウキ", "ホーラ": "ホウラ",
+    "カイホー": "カイホウ", "テンホー": "テンホウ", "チーホー": "チーホウ", "レンホー": "レンホウ",
+    "ツモホー": "ツモホウ", "トイトイホー": "トイトイホウ", "チャホー": "チャホウ",
+    "イッキツーカン": "イッキツウカン", "ショクツーカン": "ショクツウカン",
+    "アンコー": "アンコウ", "レンコー": "レンコウ", "ロートー": "ロウトウ",
+    "ムソー": "ムソウ", "リューイッショク": "リュウイッショク", "リューイーソー": "リュウイーソー",
+    "テンボー": "テンボウ", "ツミボー": "ツミボウ", "リーチボー": "リーチボウ",
+    "キョータクボー": "キョウタクボウ", "キョータク": "キョウタク", "ヒョージ": "ヒョウジ",
+    "ドラヒョー": "ドラヒョウ", "ジャントー": "ジャントウ",
+    "ユーコー": "ユウコウ", "ユーショー": "ユウショウ", "コーツ": "コウツ",
+    "フーロ": "フウロ", "セーサン": "セイサン", "テンスー": "テンスウ",
+    "イドー": "イドウ", "コーカイ": "コウカイ", "セーリツ": "セイリツ",
+    "カチョーフーゲツ": "カチョウフウゲツ", "フーカセツゲツ": "フウカセツゲツ",
+    "アリガトー": "アリガトウ", "ダイスーリン": "ダイスウリン",
+}
+READING_PATTERN = re.compile("|".join(sorted(READING_SPELLINGS, key=len, reverse=True)))
+
+
+def dictionary_reading(segments):
+    joined = "".join(segment["kana"] for segment in segments)
+    spelling = READING_PATTERN.sub(lambda match: READING_SPELLINGS[match[0]], joined)
+    return hira(spelling)
+
+
 def broad_ipa(parts):
     phonemes = [SOUNDS[m] for m in parts]
     result = []
@@ -114,7 +146,7 @@ def pronunciation(spec, rank, origin):
                          "downstep_kana": drop, "pitch": heights, "ipa": broad_ipa(parts)})
     return {
         "preferred": rank == 0,
-        "reading": override or " ".join(hira(x["kana"]) for x in segments),
+        "reading": override or dictionary_reading(segments),
         "pronunciation": " ".join(x["kana"] for x in segments),
         "accented_kana": " ".join(x["downstep_kana"] for x in segments),
         "ipa": "/" + " ".join(x["ipa"] for x in segments) + "/",
@@ -230,6 +262,8 @@ def load_entries():
         signatures = [(v["pronunciation"], v["accented_kana"]) for v in variants]
         if len(signatures) != len(set(signatures)):
             raise ValueError(f"Duplicate pronunciation and accent in {key}")
+        if any(not re.fullmatch(r"[ぁ-ゖー]+", v["reading"]) for v in variants):
+            raise ValueError(f"Missing or invalid dictionary kana reading in {key}")
         entries.append({"id": key, "label": label, "category": category,
                         "aliases": ALIASES.get(key, []), "reading_references": refs, "variants": variants})
     return entries
